@@ -101,4 +101,4 @@ Toàn diện: ở các tình huống còn lại đều quanh mức trung bình. 
 Biểu tượng của Ước Mãng Hoang. Trung tâm của [CH-05](../../main-story/chapter-05.md). Việc Bạch Uyên cầm ấn ở [CH-10](../../main-story/chapter-10.md) là bước hòa giải người – thú.
 
 ## 11. Bí mật và tin đồn
-Ước văn thứ nhất trên ấn không phải của một hồn thú. Đó là dấu tay của Diêu Quang, được Thú Đình lưu giữ và Linh Tê đời 41 khắc lại. Linh Hựu biết điều này nhưng chưa hiểu ý nghĩa, cho tới khi Thú Đình kể lại ký ức về Diêu Quang ở CH-05.
+Ước văn thứ nhất trên ấn không phải của một hồn thú. Đó là dấu tay của Diêu Quang, được Thú Đình lưu giữ; sứ giả của họ trao riêng cho Linh Tê đời 41 ở Hội Thề, không kèm lời dặn nào, và bà khắc lại lên ấn. Linh Hựu biết điều này nhưng chưa hiểu ý nghĩa, cho tới khi Thú Đình kể lại ký ức về Diêu Quang ở CH-05.

@@ -62,7 +62,7 @@ Con nhà thợ rèn ở một làng ven núi lửa phía tây Trung Nguyên.
 
 ## 8. Lịch sử cá nhân
 - **-62:** sinh ra. Khai Hồn được **Khai Thiên Chùy**, võ hồn đầu tiên được ghi nhận có thể rèn vật liệu cấp Nguyên Cốt.
-- **≈ -4 → -1 · Cốt Tranh ([EVT-007](../../world/timeline.md), chí cực [EVT-032](../../world/timeline.md)):** 12 đại cốt trồi lên từ tiền triệu ≈ −4 và lộ hẳn ở chí cực ≈ −1. Mọi thị tộc muốn bắt ông. Ông trốn vào miệng núi lửa ngủ, rồi cùng học giả **Mặc Sơ** đề xuất hòa ước: ông rèn cho tất cả, với điều kiện chia đều.
+- **≈ -4 → -1 · Cốt Tranh ([EVT-007](../../world/timeline.md), chí cực [EVT-032](../../world/timeline.md)):** 12 đại cốt trồi lên từ tiền triệu ≈ −4 và lộ hẳn ở chí cực ≈ −1. Mọi thị tộc muốn bắt ông. Ông trốn vào miệng núi lửa ngủ. Tới chí cực, khi các thị tộc bắt đầu sợ tiếng thì thầm từ thứ họ đang giành, ông trở lại Cốt Sơn cùng học giả **Mặc Sơ** và đề xuất hòa ước: ông rèn, với điều kiện chia đều và mỗi người giữ cốt phải được mọi bên chấp nhận. Trước khi chí cực qua, ông cắt một đoạn cốt thứ mười hai ở miệng Vực; Thạch Thủ Chân mang nó ra.
 - **HL 0 · Hội Thề Thập Nhị ([EVT-008](../../world/timeline.md)):** rèn 12 đại cốt trong 49 ngày theo **Luật Đồng Lượng**. Ông giữ cốt thứ tư, chiếc vòm sọ rỗng không ai muốn, làm **Thiên Công Đỉnh**.
 - **HL 0 – 60:** dựng Thiên Công Thành quanh miệng núi lửa; đặt luật "không động binh trong thành". Ông ghi **Thập Nhị Cốt Phổ** (12 cốt được khắc cùng một "tần số", thiết kế như **12 nút của một trận pháp** với Vô Danh Cốt ở trung tâm) và **Đỉnh Văn Lục** (về chiếc đỉnh và phép cân cốt).
 - **HL 141:** mất bên lò. Di huấn: *"Phủ không có chủ, chỉ có người giữ lửa."*
@@ -90,7 +90,7 @@ Tổ sư [SEC-04](../../factions/SEC-04-thien-cong-lo-phu.md).
 
 ## 15. Quan hệ
 - **Mặc Sơ** (không có file riêng): bạn và đồng tác giả Hội Thề.
-- 10 thủ lĩnh còn lại của Hội Thề ([world-history](../../world/world-history.md)).
+- 10 người giữ cốt còn lại của Hội Thề ([world-history](../../world/world-history.md)).
 
 ## 16. Mục tiêu cá nhân
 Chấm dứt Cốt Tranh mà không để ai độc quyền sức mạnh.

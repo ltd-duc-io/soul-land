@@ -46,7 +46,7 @@ summary: "Nguyên Cốt hình thuẫn của Huyền Thuẫn Tông; phòng thủ 
 | Người nhận chủ (từ 2001.03) | [Thạch Kiên](../../characters/supporting/CHR-102-thach-kien.md) |
 
 ## 2. Nguồn gốc
-Rèn từ **xương bả vai trái** của Nguyên Linh, chiếc xương phẳng và rộng nhất, che sau lưng trái tim. Thạch Thủ Chân là thủ lĩnh một thị tộc giữ đèo ở Cốt Sơn. Ông chọn hình thuẫn vì "xương này vốn đã che cho tim". Hội Thề giao cho ông thêm nhiệm vụ niêm phong đại cốt thứ 12, vì không ai phù hợp với việc "che chắn" hơn ông.
+Rèn từ **xương bả vai trái** của Nguyên Linh, chiếc xương phẳng và rộng nhất, che sau lưng trái tim. Thạch Thủ Chân là thủ lĩnh một thị tộc giữ đèo ở Cốt Sơn. Ông chọn hình thuẫn vì "xương này vốn đã che cho tim". Hội Thề giao cho ông thêm nhiệm vụ niêm phong đại cốt thứ 12, vì ở chí cực HL −1, chính ông là người chịu được tiếng gọi để mang nó ra khỏi miệng Vực.
 
 ## 3. Lịch sử
 - **HL 0 – 110 · Thạch Thủ Chân.** Lập Huyền Thuẫn Tông tại Trấn Nhạc Sơn, xây **Thủ Cốt Điện** để niêm phong Vô Danh Cốt. Năm 110, ông trao tay (con đường 1, [divine-weapons §1.1](../../systems/divine-weapons.md)) cho người kế; ông mất năm 212.

@@ -45,7 +45,7 @@ summary: "Nguyên Cốt hình kích của Phá Quân Thương Tông; đặc năn
 | Người nhận chủ (từ 2001.02) | [Mạnh Kình](../../characters/supporting/CHR-107-manh-kinh.md) |
 
 ## 2. Nguồn gốc
-Rèn từ **xương ống chân phải** của Nguyên Linh, đại cốt dày và nặng nhất. Trong Cốt Tranh, xương này phóng tia sét mỗi khi có người chạm vào. Mạnh Khiêu chỉ huy thị tộc Mạnh xuyên thủng ba phòng tuyến để giành nó. Ông chọn hình kích vì "chân là để tiến, kích là để phá đường". Công Dã Tử giữ độ đặc của xương làm lõi kích. Sức nặng ấy là nguồn gốc của nhược điểm khởi thế chậm.
+Rèn từ **xương ống chân phải** của Nguyên Linh, đại cốt dày và nặng nhất. Trong Cốt Tranh, xương này phóng tia sét mỗi khi có người chạm vào. Mạnh Khiêu chỉ huy thị tộc Mạnh xuyên thủng ba phòng tuyến để giành nó. Khi chia cốt, họ Mạnh được giữ khúc xương này, đổi lại không nhận thêm đất. Ông chọn hình kích vì "chân là để tiến, kích là để phá đường". Công Dã Tử giữ độ đặc của xương làm lõi kích. Sức nặng ấy là nguồn gốc của nhược điểm khởi thế chậm.
 
 ## 3. Lịch sử
 - **HL 0 – 72 · Mạnh Khiêu.** Thị tộc Mạnh không lập tông mà thành gia tộc võ tướng, phục vụ các Minh Chủ Hội Thề rồi phục vụ Đại Chiêu.

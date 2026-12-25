@@ -129,7 +129,7 @@ Không. Như mọi hồn thú cổ, ông coi Nguyên Cốt là "hài cốt của
 Giữ Ước Mãng Hoang. Thực hiện lời Diêu Quang: "người và thú cùng giữ cửa".
 
 ## 17. Bí mật
-1. Ông giữ ký ức về Diêu Quang và lời dặn của bà: *"Khi trái tim gọi lần nữa, hãy để mười hai bàn tay cùng giữ, đừng để một bàn tay nào giữ một mình."* Ông kể lại ở CH-05.
+1. Ông giữ ký ức về Diêu Quang và lời dặn của bà: *"Khi trái tim gọi lần nữa, hãy để mười hai bàn tay cùng giữ, đừng để một bàn tay nào giữ một mình."* Ở Hội Thề HL 0, ông dặn sứ giả giữ lại câu này, vì chưa tin một loài vừa đánh nhau để giành xương làm binh khí. Ông kể lại ở CH-05.
 2. Ông cảm nhận được tia Nguyên Tâm trong Tần Mặc ngay khi gặp; Hoàn Ấn không chỉ là món quà.
 3. Ông biết người và hồn thú cùng một nguồn hồn (S4) từ gần mười nghìn năm trước (lời Diêu Quang khoảng −7960), và giữ im lặng vì loài người khi đó chưa sẵn sàng nghe.
 

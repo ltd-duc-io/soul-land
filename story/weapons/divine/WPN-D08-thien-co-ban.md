@@ -45,7 +45,7 @@ summary: "Nguyên Cốt hình trận bàn của Thiên Cơ Lâu; bố trí trư�
 | Người nhận chủ (từ 2001.02) | [Tô Vấn (Mặc Vấn)](../../characters/supporting/CHR-101-to-van.md) |
 
 ## 2. Nguồn gốc
-Rèn từ **xương ức** của Nguyên Linh, tấm xương phẳng ở chính giữa lồng ngực, nơi các xương sườn quy tụ. Trong Cốt Tranh, mọi đường địa mạch quanh khúc xương này đều uốn theo hình nan quạt. Cơ Vô Lượng là mưu sĩ đã vẽ phương án chia đất cho Hội Thề. Ông chọn hình trận bàn: "xương này là nơi mọi đường gặp nhau, thì phải là nơi tính mọi đường".
+Rèn từ **xương ức** của Nguyên Linh, tấm xương phẳng ở chính giữa lồng ngực, nơi các xương sườn quy tụ. Trong Cốt Tranh, mọi đường địa mạch quanh khúc xương này đều uốn theo hình nan quạt. Cơ Vô Lượng là mưu sĩ đã vẽ phương án chia đất cho Hội Thề: các thị tộc buông cốt thì được đất. Ông không nhận phần nào cho họ Cơ, nên các bên chịu để ông giữ một cốt. Ông chọn hình trận bàn: "xương này là nơi mọi đường gặp nhau, thì phải là nơi tính mọi đường".
 
 ## 3. Lịch sử
 - **HL 0 – 80 · Cơ Vô Lượng.** Gia tộc Cơ là mưu sĩ lang thang, phục vụ nhiều thế lực, không lập tông. Ông là bạn thân của Mặc Sơ (Thái Hằng) và hỗ trợ ông thiết kế 12 nút của Cộng Minh Đài (mười một góc và tâm đài).

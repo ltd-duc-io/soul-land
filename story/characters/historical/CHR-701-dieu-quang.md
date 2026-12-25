@@ -65,15 +65,15 @@ Thợ săn của một bộ lạc sống trong hang thời Thú Kỷ, khi loài 
 ## 8. Lịch sử cá nhân
 - **≈ -8000 · Khai Hồn ([EVT-003](../../world/timeline.md)):** bị Hồn Triều cuốn xuống một khe đá Cốt Sơn. Ở gần Nguyên Tâm, hồn mảnh trong bà tỉnh dậy, trở thành **võ hồn đầu tiên** của loài người.
 - **-8000 → -7950:** học cách "đánh thức" hồn mảnh đang ngủ ở người khác. Bà tạc phương pháp lên **Diêu Quang Bia** gốc tại nơi nay là Khai Hồn Đàn. Từ đó mọi làng đều có bản sao bia.
-- **≈ -7960:** đi vào Mãng Hoang, ngồi giữa các hồn thú cổ ở Cổ Mộc Đình và nói với họ rằng **người và thú cùng một nguồn hồn**. Một số hồn thú cổ tự nguyện trao Hoàn Ấn cho bà. Đây là dạng sơ khai của Hiến Hoàn, về sau bị quên lãng và được Linh Tê tái phát hiện trong Nhân Thú Đại Chiến, ngay trước Ước Mãng Hoang (-2400).
-- **-7900 · Phong ấn ([EVT-004](../../world/timeline.md)):** hiểu rằng Hồn Triều kế tiếp sẽ xóa sổ văn minh non trẻ, bà đi xuống Vực Khởi Nguyên. Trong cộng minh với Nguyên Tâm, bà nhận Thần Hoàn, đạt Thần Cảnh, và dùng chính ý thức của mình làm phong ấn. Trước đó bà khắc lời gợi "mười hai hợp, một dẫn" ở tầng thứ tám của bia gốc, ai cũng đọc được, và khắc tầng thứ chín (chỉ đọc được khi cộng minh Nguyên Tâm), ghi cách gia cố phong ấn.
+- **≈ -7960:** đi vào Mãng Hoang, ngồi giữa các hồn thú cổ ở Cổ Mộc Đình và nói với họ rằng **người và thú cùng một nguồn hồn**. Ở loài người, bà chỉ nói điều này với vài học trò đầu tiên, và nó mất dần trong Nhân Thú Đại Chiến. Một số hồn thú cổ tự nguyện trao Hoàn Ấn cho bà. Đây là dạng sơ khai của Hiến Hoàn, về sau bị quên lãng và được Linh Tê tái phát hiện trong Nhân Thú Đại Chiến, ngay trước Ước Mãng Hoang (-2400).
+- **-7900 · Phong ấn ([EVT-004](../../world/timeline.md)):** bà hiểu rằng Hồn Triều kế tiếp sẽ xóa sổ văn minh non trẻ. Kỳ ấy còn khoảng chín trăm năm, nhưng một trăm năm đánh thức hồn mảnh cho người khác đã lấy gần hết thọ nguyên của bà (§9), và chưa học trò nào cộng minh được với Nguyên Tâm. Bà đi xuống Vực Khởi Nguyên khi còn đủ sức. Trong cộng minh với Nguyên Tâm, bà nhận Thần Hoàn, đạt Thần Cảnh, và dùng chính ý thức của mình làm phong ấn. Trước đó bà khắc lời gợi "mười hai hợp, một dẫn" ở tầng thứ tám của bia gốc, ai cũng đọc được, và khắc tầng thứ chín (chỉ đọc được khi cộng minh Nguyên Tâm), ghi cách gia cố phong ấn.
 - **-7900 → 2001.03:** tàn niệm ngân nhịp giữ phong ấn. Mỗi Hồn Triều bào mòn bà thêm.
 - **1998.11 ([EVT-112](../../world/timeline.md)):** Diêu Quang Bia cộng minh với Tần Mặc. Tầng thứ chín hé lộ một phần.
 - **2000.09 ([EVT-125](../../world/timeline.md)):** gặp nhóm Tần Mặc trong Mộng Cảnh: *"Ta là phong ấn. Ta đã ở đây gần một vạn năm. Ta sắp hết."* Bà thừa nhận phong ấn một người là sai lầm và gieo ý tưởng **Tân Ước**.
 - **2001.03 ([EVT-129](../../world/timeline.md)):** Thập Nhị Cộng Minh tiếp nhận gánh nặng phong ấn. Bà mỉm cười với Nhạc Linh rồi tan đi.
 
 ## 9. Võ hồn
-**Diêu Quang Tinh** (MS-41). Cơ chế **C08 Cộng Hưởng** ở cấp tối thượng: đánh thức hồn mảnh, nghe và đồng bộ dòng hồn của mọi sinh linh. Đây là võ hồn duy nhất có thể "nói chuyện" với Nguyên Tâm.
+**Diêu Quang Tinh** (MS-41). Cơ chế **C08 Cộng Hưởng** ở cấp tối thượng: đánh thức hồn mảnh, nghe và đồng bộ dòng hồn của mọi sinh linh. Đây là võ hồn duy nhất có thể "nói chuyện" với Nguyên Tâm. Cái giá: mỗi lần đánh thức hồn mảnh cho người khác, bà mất một phần thọ nguyên của chính mình.
 
 ## 10. Cảnh giới
 R10-T1 **Thần Cảnh**. Bà đạt Thần Cảnh ở chính khoảnh khắc trở thành phong ấn, nên chưa từng dùng sức mạnh ấy cho bản thân.
@@ -91,7 +91,7 @@ Không có công pháp thành văn. Phương pháp Khai Hồn của bà là nề
 - Vòng 9 · **Phong Ấn Chi Ca** · **Thần Hoàn** · cộng minh Nguyên Tâm → ý thức hóa nhịp ngân, giữ Nguyên Tâm "ngủ".
 
 ## 13. Thần binh / binh khí
-Không. Bà sống trước khi Nguyên Cốt được rèn. Chính phong ấn của bà khiến 12 đại cốt "rỉ" lên mặt đất ở Hồn Triều HL −1 (Cốt Tranh, tiền triệu ≈ −4).
+Không. Bà sống trước khi Nguyên Cốt được rèn. Chính phong ấn của bà khiến 12 đại cốt "rỉ" lên mặt đất: phần lớn sức triều bị chặn lại, dồn vào lớp xương quanh Vực, mỗi kỳ đẩy cốt lên một ít, tới kỳ thứ tám (Hồn Triều HL −1, tiền triệu ≈ −4) thì cốt lộ ra và gây Cốt Tranh.
 
 ## 14. Tông môn
 Không. Mọi tông môn đều coi bà là tổ chung của hồn sư.

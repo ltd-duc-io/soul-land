@@ -42,7 +42,7 @@ Một bàn tay người và một móng thú chạm nhau, lòng bàn tay áp và
 
 ## 3. Lịch sử hình thành
 - **−3000 → −2400:** trong Nhân Thú Đại Chiến ([EVT-005](../world/timeline.md)), một nhóm hồn sư bị thương được một bầy Cổ Mộc Linh Viên cứu. Người đứng đầu là **Linh Tê**. Bà phát hiện ra **Hiến Hoàn**: hồn thú cổ có thể tự nguyện trao Hoàn Ấn mà không chết ([soul-rings §3](../systems/soul-rings.md)).
-- **−2400 ([EVT-006](../world/timeline.md)):** Linh Tê làm trung gian ký **Ước Mãng Hoang**. Nhóm của bà trở thành **Vạn Linh Ước Sứ**, đóng ở rìa rừng làm sứ quán. Tông môn cổ nhất đại lục ra đời.
+- **−2400 ([EVT-006](../world/timeline.md)):** Linh Tê làm trung gian ký **Ước Mãng Hoang** giữa bảy hồn thú cổ và thủ lĩnh các thị tộc ven rừng. Các thị tộc ở xa theo dần, vì ai phạm Ước thì không được Ước Sứ xin Hiến Hoàn cho. Nhóm của bà trở thành **Vạn Linh Ước Sứ**, đóng ở rìa rừng làm sứ quán. Tông môn cổ nhất đại lục ra đời.
 - **Truyền danh "Linh Tê":** người đứng đầu Ước Sứ đời đời kế thừa danh hiệu **"Linh Tê"** thay tên thật khi lên ngôi. Người dự Hội Thề Thập Nhị năm HL 0 là **Linh Tê đời thứ 41**, tên thật **Phù Dung**. Bà nhận Nguyên Cốt thứ năm với hình thái vòng ấn, tức [Vạn Linh Ấn](../weapons/divine/WPN-D05-van-linh-an.md) ([EVT-008](../world/timeline.md)). Truyền thống danh hiệu chấm dứt ở đời 52 (HL 640); từ đó Cốc chủ dùng tên thật.
 - **HL 1003 ([EVT-013](../world/timeline.md)):** Ước Sứ trưởng **Mộc Sương** giữ vị trí D05 trên Cộng Minh Đài ([WPN-D05](../weapons/divine/WPN-D05-van-linh-an.md)); đệ tử Ước Sứ giữ vòng ngoài, ngăn hồn thú hoảng loạn tràn vào chiến trường. Ký Cấm Ước ([EVT-015](../world/timeline.md)).
 - **HL 1890 ([EVT-029](../world/timeline.md)):** năm [Linh Hựu](../characters/leaders/CHR-305-linh-huu.md) nhận chủ Vạn Linh Ấn, Thanh Hà Dược Cốc mở vườn thuốc lấn vào [Bách Thảo Nguyên](../world/world-map.md). Cốc phản đối nhân danh Thú Đình. Tranh chấp kéo dài tới nay.
@@ -116,7 +116,7 @@ Võ hồn **Thú** hiền hòa có cơ chế **Cộng Hưởng** và **Triệu H
 - **Kẻ thù:** [Hoàn Nguyên Giáo](FAC-02-hoan-nguyen-giao.md).
 
 ## 17. Bí mật của tông môn
-1. **Người và thú cùng nguồn hồn.** Linh Tê biết điều này từ những Cổ Mộc Linh Viên đã cứu bà, và đó là lý do bà tin Hiến Hoàn có thể tồn tại. Các đời Ước Lão giữ kín vì nếu loài người biết mình đang "ăn hồn của anh em", nền kinh tế săn hoàn sẽ sụp đổ và có thể dẫn tới chiến tranh mới ([S4](../main-story/story-overview.md)).
+1. **Người và thú cùng nguồn hồn.** Linh Tê biết điều này từ những Cổ Mộc Linh Viên đã cứu bà, và đó là lý do bà tin Hiến Hoàn có thể tồn tại. Ở Hội Thề HL 0, Linh Tê đời 41 thuật lời Thú Đình mà giấu chữ "chung" trong "xương của tổ tiên chung". Các đời Ước Lão giữ kín vì nếu loài người biết mình đang "ăn hồn của anh em", nền kinh tế săn hoàn sẽ sụp đổ và có thể dẫn tới chiến tranh mới ([S4](../main-story/story-overview.md)).
 2. Thú Đình giữ ký ức truyền khẩu về **"cô gái đi xuống"** (Diêu Quang). Theo đó, bà từng nói chuyện với hồn thú cổ trước khi xuống Vực, và hứa rằng "ngày nào đó người và thú sẽ cùng giữ cửa". Linh Hựu biết lời hứa này, và đó là lý do bà thuyết phục được Thú Đình cho Bạch Uyên cầm D05 ở CH-10.
 3. Cốc biết danh tính thật của "A Nguyệt" từ ngày đầu, và Linh Hựu nghi ngờ cái chết của Thục phi Mộc Thanh Dao (1995), đệ tử cũ của Cốc, là do tể tướng. Cốc chưa có chứng cứ.
 
