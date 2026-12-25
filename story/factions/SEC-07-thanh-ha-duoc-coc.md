@@ -46,7 +46,7 @@ Một lá sen nửa xanh (sinh) nửa tím (tử) nổi trên dòng sông. Áo �
 - **HL 1003:** người giữ cốt đời ấy tham gia Kiếp Hoàn Nguyên. Ông chữa trị cho cả hai phe sau trận chiến và ghi lại triệu chứng "vỏ rỗng" ở các đệ tử Thái Hằng bị dòng hồn hút cạn. Bản bệnh án này là **bằng chứng y học duy nhất** về hậu quả của Hoàn Nguyên.
 - **HL 1004:** ký Cấm Ước ([EVT-015](../world/timeline.md)). Phần Thư Lệnh cấm nói chuyện gia cố phong ấn, nên Ôn Lạc cất bệnh án vào Tàng Dược Các như một ca bệnh lạ, không ghi nguyên do.
 - **HL 1500 – 1800:** Dược Cốc phát triển **Dưỡng Hoàn**, nuôi linh thực kết hoàn cho võ hồn thực vật, và giữ công thức gốc **Tẩy Hoàn Đan** ([soul-rings §6.3](../systems/soul-rings.md)); trước Tân Ước chỉ Dược Cốc luyện được.
-- **HL 1890 – Tranh chấp Bách Thảo Nguyên** ([EVT-029](../world/timeline.md)): Dược Cốc mở rộng vườn thuốc vào thảo nguyên giáp Mãng Hoang. Ngự Thú Cốc và Thú Đình phản đối. Ba lần xung đột nhỏ để lại mối hiềm khích kéo dài.
+- **HL 1890 – Tranh chấp Bách Thảo Nguyên** ([EVT-029](../world/timeline.md)): Dược Cốc cần một vị thuốc chỉ mọc ở thảo nguyên giáp Mãng Hoang (§17) mà không dám nói ra vì sợ bị đòi giá. Họ chờ đúng lúc Ngự Thú Cốc đổi chủ rồi mở vườn thuốc vào đó, tính đặt mọi người trước chuyện đã rồi. Ngự Thú Cốc và Thú Đình phản đối. Ba lần xung đột nhỏ để lại mối hiềm khích kéo dài.
 - **HL ~1960:** ký khế ước với Đại Chiêu, phái **ngự y phó sứ** tới Thái Y Viện ở Chiêu Kinh. Kênh này về sau bị Trình Dĩ lợi dụng.
 
 ## 4. Người sáng lập

@@ -48,7 +48,7 @@ Một mai rùa đen mang hình núi. Chín vân đá xếp quanh một ô trốn
 - **HL 1010 →:** nhận Sắc Phong từ Đại Chiêu, đổi lấy quyền thu "thuế canh Cốt Sơn" từ mọi đoàn khai thác.
 - **HL 1450:** Mạch Triều làm Cốt Ma tràn ra cả hai phía Cốt Sơn. Tông dồn người giữ cửa bắc và xin triều đình chặn phía nam, nơi không có tông nào canh thường trực từ khi Thái Hằng bị diệt. Không thấy trận ở bãi cát, chỉ nghe Kiếm Các kể lại, tông đứng về phía Kiếm Các trong Huyết Sa Chi Biến ([EVT-019](../world/timeline.md)), dù trưởng lão đời ấy nghi ngờ lời buộc tội Hạ Hầu Viêm. Từ đó Đao Môn coi Huyền Thuẫn là kẻ đồng lõa.
 - **HL 1720 – 1722** ([EVT-020](../world/timeline.md)): phong ấn rò rỉ làm Cốt Ma nổi loạn trước khi băng đóng ở Hàn Khẩu. Tông giữ cửa bắc suốt hai năm nên không lên ải giúp họ Mạnh. Tông chủ đời ấy ngờ nút chặn dưới Vực đang lung lay, nhưng nói ra là lộ chuyện năm 1003, nên chỉ báo triều đình rằng Cốt Ma tràn.
-- **HL 1994:** hôn ước giữa Thạch Kiên và Lạc Thanh Y ([EVT-030](../world/timeline.md)) để củng cố liên minh với Kiếm Các.
+- **HL 1994:** hôn ước giữa Thạch Kiên và Lạc Thanh Y ([EVT-030](../world/timeline.md)). Từ đêm 1983 ô vân thứ 13 nóng lên, Thạch Trấn Nhạc biết nút chặn lại lung lay. Ông tăng tuần thủ Cốt Sơn, mất con trai Thạch Lũy ở đó năm 1990, rồi tìm cách buộc chặt Kiếm Các để có người giữ cửa cùng khi Hồn Triều tới. Như tổ tiên năm 1720, ông không nói lý do thật.
 
 ## 4. Người sáng lập
 **Thạch Thủ Chân** (≈ -45 → HL 212). Người đá thô mộc, không biết chữ, nhưng là người duy nhất trong Hội Thề **từ chối** nhận thêm quyền lực khi được đề nghị. Ông nói: "Ta giữ một thứ là đủ nặng rồi." Di huấn của ông là chín điều của Thủ Cốt Điện, nay vẫn đọc vào lễ nhập môn.

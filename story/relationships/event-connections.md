@@ -32,10 +32,10 @@ Sự kiện ảnh hưởng nhiều tuyến truyện được đánh dấu ★ (�
 | 1860 | EVT-022 Vô Tướng kế vị Giáo chủ | EVT-016 | EVT-027, EVT-028, EVT-101, EVT-120 | CHR-201, FAC-02 |  |
 | 1890 | ★ EVT-029 Tranh chấp Bách Thảo Nguyên | EVT-006, EVT-010 | EVT-114 | CHR-305, SEC-05, SEC-07, FAC-03 |  |
 | 1958 | EVT-023 Lạc Kinh Hồng bị loại khỏi kế vị | EVT-009 | EVT-030, EVT-102, EVT-118 | CHR-203, CHR-301, CHR-401, SEC-01 |  |
-| 1983 | ★ EVT-024 Bắc Cương Địa Chấn – phong ấn rò rỉ, Vô Danh Cốt nứt | EVT-013 | EVT-025, EVT-101 | CHR-001, CHR-108, CHR-201, CHR-406, CHR-603, CHR-801, WPN-D12 |  |
+| 1983 | ★ EVT-024 Bắc Cương Địa Chấn – phong ấn rò rỉ, Vô Danh Cốt nứt | EVT-013 | EVT-025, EVT-030, EVT-101 | CHR-001, CHR-108, CHR-201, CHR-406, CHR-603, CHR-801, WPN-D12 |  |
 | 1989 | EVT-025 Tần Mặc Khai Hồn – Không Hồn | EVT-024 | EVT-105 | CHR-001, CHR-108, CHR-603 |  |
 | 1990 | EVT-027 Lệ Thừa Chu bái tướng, mật ước với Giáo | EVT-022 | EVT-026, EVT-111 | CHR-201, CHR-202, CHR-310, FAC-01, FAC-02 |  |
-| 1994 | EVT-030 Hôn ước Lạc – Thạch | EVT-023 | EVT-122 | CHR-002, CHR-102, CHR-301, CHR-306, SEC-01, SEC-06 |  |
+| 1994 | EVT-030 Hôn ước Lạc – Thạch | EVT-023, EVT-024 | EVT-122 | CHR-002, CHR-102, CHR-301, CHR-306, SEC-01, SEC-06 |  |
 | 1996 | EVT-026 Công chúa Chiêu Nguyệt trốn khỏi cung | EVT-027 | EVT-104 | CHR-004, CHR-202, CHR-305, CHR-310, CHR-404, FAC-01 |  |
 | 1997.11 | EVT-028 Hạ Hầu Tranh phản môn | EVT-019, EVT-022 | EVT-103, EVT-126 | CHR-204, CHR-302, CHR-003, CHR-502, SEC-02, FAC-02 |  |
 | 1998.03 | ★ EVT-101 Thảm sát Sương Khẩu | EVT-024, EVT-022, EVT-021 | EVT-105, EVT-108 | CHR-001, CHR-108, CHR-107, CHR-406, CHR-603, FAC-02, SEC-03, CHR-503 | CH-01 |

@@ -71,7 +71,7 @@ Bộ tộc du mục Xích Sa, cùng tộc gốc với Hạ Hầu Liệt. Mồ c�
 - **1900:** vào Đao Môn. Từ nhỏ đã được giao lau chùi **Bia Lưu Đày**, nên thuộc lòng 312 tên khắc trên bia và câu chuyện của từng người.
 - **1932:** mất thị lực khi một mình xuống Lò Huyết Nham cứu ba đệ tử bị kẹt trong dung nham trào. Từ đó ông "nhìn" bằng dấu độc của võ hồn và rung động mặt đất.
 - **1955:** làm Chấp Pháp trưởng lão. Truyền khẩu Huyết Sa ông nhận từ người giữ bia đời trước: *"Viêm không phản bội. Viêm đã viết một lá thư. Lá thư ở trong tay họ Lạc."* Không có bằng chứng, nên ông chỉ truyền lại bài ca, còn câu cuối thì giữ riêng, chưa bao giờ dùng để buộc tội.
-- **1997.11:** Hạ Hầu Tranh, người ông dạy quân luật, phản môn ([EVT-028](../../world/timeline.md)).
+- **1997.11:** Hạ Hầu Tranh, người ông dạy quân luật, phản môn ([EVT-028](../../world/timeline.md)). Đao khách của ông đuổi theo qua Xích Sa tới cuối đông mà mất dấu.
 - **1998.03:** chủ trì xét xử Hạ Hầu Liệt ([EVT-103](../../world/timeline.md)). Ông không kết tội vì không có chứng cứ; khi Môn chủ cho Liệt đi truy huynh với điều kiện có người giám sát, ông cử Sa Lâm.
 
 ## 9. Võ hồn

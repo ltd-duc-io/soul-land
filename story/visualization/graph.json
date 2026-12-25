@@ -1,8 +1,8 @@
 {
  "stats": {
-  "generated": "2026-12-25T03:47:57.144Z",
+  "generated": "2026-12-25T07:07:30.182Z",
   "nodes": 190,
-  "edges": 1931,
+  "edges": 1932,
   "byType": {
    "character": 50,
    "faction": 3,
@@ -2347,7 +2347,7 @@
    "era": "hien-tai",
    "chapter": null,
    "multi": true,
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "EVT-025",
@@ -2380,7 +2380,7 @@
    "era": "hien-tai",
    "chapter": null,
    "multi": false,
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "EVT-026",
@@ -8893,6 +8893,12 @@
   },
   {
    "s": "EVT-023",
+   "t": "EVT-030",
+   "type": "cause",
+   "label": "dẫn tới"
+  },
+  {
+   "s": "EVT-024",
    "t": "EVT-030",
    "type": "cause",
    "label": "dẫn tới"

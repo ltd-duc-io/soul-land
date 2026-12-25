@@ -125,7 +125,7 @@ Phong ấn rò rỉ, năng lượng tràn theo Bắc Mạch làm eo Hàn Khẩu 
 | Sự kiện | Hệ quả trực tiếp trong cốt truyện |
 |---|---|
 | EVT-022 Vô Tướng kế vị (1860) | [Mặc Thanh Hằng](../characters/antagonists/CHR-201-mac-thanh-hang.md) bắt đầu 140 năm chuẩn bị cho Hồn Triều HL 2000 |
-| EVT-029 Tranh chấp Bách Thảo Nguyên (1890) | Căng thẳng SEC-05 – SEC-07, bị Giáo lợi dụng ở CH-05 |
+| EVT-029 Tranh chấp Bách Thảo Nguyên (1890) | Dược Cốc chọn đúng lúc Vạn Linh Cốc để tang chủ cũ để lấn đất; căng thẳng SEC-05 – SEC-07, bị Giáo lợi dụng ở CH-05 |
 | EVT-023 Lạc Kinh Hồng bị loại (1958) | Mầm phản bội trong SEC-01 (CH-06) |
 | EVT-024 Bắc Cương Địa Chấn (1983): phong ấn rò rỉ lần thứ hai, Vô Danh Cốt nứt ở thành Vực (LOC-20) | Một tia Nguyên Tâm thoát qua vết nứt, theo Bắc Mạch lên Sương Khẩu và cấy vào Tần Mặc sơ sinh (D12 không mất cốt tủy, vết nứt tự liền); Khâu Bá giả chết cùng đứa trẻ và ẩn ở Sương Khẩu |
 | EVT-025 Khai Hồn Không Hồn (1989) | Tần Mặc bị coi là "phế hồn", kẹt ở R1-T9 |
@@ -133,6 +133,12 @@ Phong ấn rò rỉ, năng lượng tràn theo Bắc Mạch làm eo Hàn Khẩu 
 | EVT-030 Hôn ước Lạc – Thạch (1994) | Ràng buộc chính trị của Thanh Y và Thạch Kiên |
 | EVT-026 Chiêu Nguyệt trốn cung (1996) | Công chúa ẩn danh ở SEC-05 |
 | EVT-028 Hạ Hầu Tranh phản môn (1997) | Hạ Hầu Liệt bị nghi ngờ; mối quan hệ huynh đệ là trục bi kịch |
+
+**Sau đêm 1983 (EVT-024 → EVT-030).** Ở phía Giáo, Ách cho trùng xét cả đứa trẻ còn sống trong làng; Liễm Tức của Khâu Bá che được, nên hắn tin túp lều cháy. Vô Tướng vẫn ngờ, và năm 1990 cho thả năng lượng triều dọc Bắc Cương để dò lần nữa: một làng bị Tuyết Lang xóa sổ, không gì đáp lại. Ở phía những người canh giữ, có hai bên hiểu chuyện gì vừa xảy ra và cả hai đều im. Thạch Trấn Nhạc biết nút chặn dưới Vực lung lay, nhưng nói ra là lộ chuyện năm 1003; ông tăng tuần thủ, mất con trai năm 1990, rồi năm 1994 dùng hôn ước buộc Kiếm Các đứng cùng mình khi Hồn Triều tới. Cơ Huyền biết phong ấn rò và Giáo mất một Tế Tự ở phương bắc, nhưng muốn các tông tin thì phải khai gốc Thái Hằng; năm 1993 bà cài Tô Vấn vào Giáo.
+
+**Từ cuộc trốn cung tới chén thuốc (EVT-026).** Lệ Thừa Chu nghi Vạn Linh Cốc ngay năm 1996, nhưng Linh Hựu viện Ước không cho lục soát, còn hắn đã rao là công chúa đang tĩnh dưỡng. Đường cưới đóng lại, hắn đổi sang đường nhiếp chính: đưa Trình Dĩ vào đầu độc vua từ 1997, và tìm giết người thừa kế. Vân Hạc nghi ngự y ấy, thử thuốc mà không ra độc, rồi bị cấm vào nội điện. Đầu 1998, Tể tướng lần theo thư của Cầm Vân Khanh và biết "A Nguyệt" là ai; cùng lúc, Vân Hạc quyết định gọi nàng về.
+
+**Bốn tháng sau đêm phản môn (EVT-028).** Tranh mang theo tấm bản đồ đoàn lưu vong vẽ năm 1451, thứ Giáo cần để tìm Lạc Nhật. Đao Môn đuổi theo qua Xích Sa tới cuối đông thì mất dấu, vì Hắc Y Vệ đã đón hắn ở rìa sa mạc. Toán truy đuổi về tay không, và nghi ngờ đổ lên Hạ Hầu Liệt.
 
 Cốt truyện chính (HL 1998 → 2001) xem [main-story/story-overview.md](../main-story/story-overview.md).
 

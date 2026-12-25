@@ -83,7 +83,7 @@ Trưởng tử của hoàng đế đời trước. Võ hồn Chiêu Dương Hoà
 - **1992:** thái tử Tiêu Dực chết trong một "tai nạn săn bắn". Ông khóc một tháng rồi giao toàn bộ chính sự cho Tể tướng.
 - **1995:** Thục phi chết vì "ngã ngựa". Ông không cho điều tra.
 - **1996:** nghe lời Tể tướng ép gả công chúa cho Lệ Tử Khang. Công chúa trốn cung ([EVT-026](../../world/timeline.md)).
-- **1997:** Tể tướng tiến cử Trình Dĩ làm ngự y riêng. Ông bắt đầu bệnh lạ.
+- **1997:** Tể tướng tiến cử Trình Dĩ làm ngự y riêng. Ông bắt đầu bệnh lạ. Vân Hạc xin thử thuốc mà không tìm ra độc; Tể tướng bóng gió rằng Quốc sư đã xúi công chúa bỏ đi, nay lại muốn cắt thuốc của vua. Ông đang giận chuyện mất con nên cấm Vân Hạc vào nội điện.
 - **1998.10:** Tể tướng nhân danh ông ban Chiếu Thập Nhị Quy Triều ([EVT-111](../../world/timeline.md)). Ông không còn đủ tỉnh táo để biết.
 - **1998.12:** băng hà.
 

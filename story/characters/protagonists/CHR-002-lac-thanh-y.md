@@ -83,7 +83,7 @@ Con gái duy nhất của Các chủ [Lạc Thiên Hành](../leaders/CHR-301-lac
 ## 8. Lịch sử cá nhân
 - **1987:** Khai Hồn, Hồn Căn Ưu (T5). Chú [Lạc Kinh Hồng](../antagonists/CHR-203-lac-kinh-hong.md) dạy thế kiếm đầu tiên; cô sùng bái chú. Cùng năm, cha gửi cô cho [Ninh Thu Thủy](../elders/CHR-401-ninh-thu-thuy.md) làm đệ tử thân truyền.
 - **1990:** mẹ mất; từ đó sư phụ gần như thay mẹ nuôi dạy cô.
-- **1994 – EVT-030:** hôn ước với [Thạch Kiên](../supporting/CHR-102-thach-kien.md) để củng cố liên minh Kiếm Các – Huyền Thuẫn sau những lời xì xào về Kinh Hồng.
+- **1994 – EVT-030:** hôn ước với [Thạch Kiên](../supporting/CHR-102-thach-kien.md) để củng cố liên minh Kiếm Các – Huyền Thuẫn sau những lời xì xào về Kinh Hồng (không ai rõ chú cô lấy đâu ra Cổ Hoàn 68 000 năm để lên R8 năm 1990). Người mở lời là Thạch Trấn Nhạc, vì Cốt Sơn không yên.
 - **1998.03 – EVT-102:** thắng thí luyện Vấn Kiếm Đài nhờ Lâm Tiểu Mãn phát hiện thanh kiếm đấu cấp Linh được cấp cho cô đã bị tôi lạnh có chủ ý, rạn bên trong; cô đổi sang Thanh Phong Kiếm của mình. Trở thành ứng viên Thiếu Các chủ.
 
 ## 9. Võ hồn

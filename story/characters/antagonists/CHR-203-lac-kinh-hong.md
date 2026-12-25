@@ -84,11 +84,11 @@ Con thứ của Các chủ Lạc Vân Tiêu, em trai Lạc Thiên Hành 9 tuổi
 - **1930:** nhận Phong Lôi Kiếm cấp Thánh khi mới 51 tuổi, kỷ lục của tông khi ấy.
 - **1952:** trong một trận Vấn Kiếm với kiếm khách Tây Lương, đối thủ đã buông kiếm đầu hàng nhưng hắn vẫn chém. Kiếm Các che giấu vụ việc.
 - **1958 – Bị loại khỏi kế vị** ([EVT-023](../../world/timeline.md)). Lạc Vân Tiêu chọn Thiên Hành, người kém tài hơn nhưng có kiếm tâm. Lời phán: *"Kiếm của Kinh Hồng sắc hơn, nhưng không có vỏ. Nó không biết dừng."* Đêm đó hắn chặt đốt ngón tay.
-- **1960:** bổ nhiệm Đại trưởng lão như một sự an ủi. Cùng năm hắn săn trái phép một con Bạch Hồng Điểu 29 000 năm trong thâm vực Mãng Hoang (vi phạm Ước Mãng Hoang). Tông môn ém nhẹm.
+- **1960:** bổ nhiệm Đại trưởng lão như một sự an ủi. Cùng năm hắn săn trái phép một con Bạch Hồng Điểu 29 000 năm trong thâm vực Mãng Hoang (vi phạm Ước Mãng Hoang). Vạn Linh Cốc đòi người; Thiên Hành trả lời là không có chuyện ấy, và tông môn ém nhẹm.
 - **1971 – Phát hiện bí mật Huyết Sa.** Khi chỉnh lý Tàng Kiếm Lâu, hắn tìm thấy trong sổ kho của Các chủ đời trước dòng ghi chép về một hộp sắt ở tầng chín, niêm phong ấn Lạc Kinh Vân, chứa "thư Hạ Hầu Viêm và bản tự thú" ([EVT-019](../../world/timeline.md)). Hắn **chưa từng mở niêm phong**: chỉ Các chủ được mở, và phá niêm sẽ để lại dấu. Nhưng chỉ cần biết hộp tồn tại và nó chứa gì, hắn đoán ra sự thật. Hắn **không công bố**, mà giữ điều đó như một vũ khí: nếu cần, một lời tố giác đúng lúc sẽ hủy hoại danh tiếng của Thiên Hành và cả họ Lạc.
 - **1985 – Chiêu mộ.** Một "kiếm khách vô danh" (Vô Tướng cải dạng) đánh hòa với hắn trong 300 chiêu rồi nói: *"Ngươi bị trói trong một tông môn xây trên dối trá. Hồn Triều sắp đến. Ai đứng cạnh Nguyên Tâm lúc chí cực sẽ nhận Thần Hoàn."* Hắn không tin giáo lý Hoàn Nguyên. Hắn tin Thần Hoàn, và tin rằng mình sẽ lợi dụng Giáo.
-- **1990:** nhận quà đầu tiên của Giáo: một Cổ Hoàn hệ Phong 68 000 năm từ kho Thái Hằng (vòng 7).
-- **1994:** ủng hộ hôn ước Lạc – Thạch để đưa Thanh Y rời khỏi Thiên Phong Sơn trong tương lai.
+- **1990:** nhận quà đầu tiên của Giáo: một Cổ Hoàn hệ Phong 68 000 năm từ kho Thái Hằng (vòng 7). Hắn nói lấy được từ một mộ kiếm vô danh. Trong Các có người xì xào, nhưng Thiên Hành không tra tiếp.
+- **1994:** ủng hộ hôn ước Lạc – Thạch để đưa Thanh Y rời khỏi Thiên Phong Sơn trong tương lai: theo môn quy cũ, con gái gả sang tông khác thì mất quyền kế vị.
 - **1998–2001:** xem Theo dõi theo chương.
 
 ## 9. Võ hồn

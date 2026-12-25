@@ -79,12 +79,12 @@ Con gái một gia đình thợ săn ở rìa Mãng Hoang. Năm 6 tuổi, bị l
 - **1828:** Khai Hồn, Vạn Thú Đồ Đằng Cực phẩm.
 - **1850:** làm Ước Lão Ngoại Giao, đi sứ Thú Đình.
 - **1880:** lần đầu được mời vào Cổ Mộc Đình; nhận Cổ Hoàn của một ước thú cổ đã mất.
-- **1890:** kế vị Cốc chủ, nhận chủ Vạn Linh Ấn. Cùng năm, Dược Cốc mở vườn thuốc lấn vào Bách Thảo Nguyên ([EVT-029](../../world/timeline.md)); bà phản đối nhân danh Thú Đình.
+- **1890:** kế vị Cốc chủ, nhận chủ Vạn Linh Ấn. Cốc còn để tang Cốc chủ đời trước thì Dược Cốc mở vườn thuốc lấn vào Bách Thảo Nguyên ([EVT-029](../../world/timeline.md)). Khi bà ra tới nơi, vườn đã thành chuyện đã rồi; bà phản đối nhân danh Thú Đình, và không quên họ đã chọn đúng lúc ấy.
 - **1913 – Hồn Danh:** nạn săn trộm khiến một đợt thú triều nổi lên ở trung vực. Bà vào rừng một mình 40 ngày thương thuyết; [Thương Ngô](CHR-311-thuong-ngo.md) rời thâm vực ra gặp bà, thú triều rút mà không đổ máu. Ông đưa bà về Cổ Mộc Đình, lần mời thứ hai.
-- **1960:** sau vụ Lạc Kinh Hồng săn trộm Bạch Hồng Điểu, bà vào Cổ Mộc Đình lần thứ ba để tạ lỗi thay loài người. Thú Đình chấp nhận lời tạ lỗi, nhưng Xích Vẫn ghi nhớ.
+- **1960:** sau vụ Lạc Kinh Hồng săn trộm Bạch Hồng Điểu, bà gửi thư đòi Kiếm Các giao người theo Ước. Lạc Thiên Hành đáp không có chuyện ấy. Bà chỉ có lời kể của hồn thú, thứ không tông nào chịu nhận làm chứng, nên tự vào Cổ Mộc Đình lần thứ ba để tạ lỗi thay loài người. Thú Đình chấp nhận lời tạ lỗi, nhưng Xích Vẫn ghi nhớ.
 - **1965 → 1980:** dạy Mộc Thanh Dao, đệ tử giỏi giao cảm nhất của Cốc trong một thế kỷ. Năm 1980 Thanh Dao được gả vào cung, sau là Thục phi.
 - **1995:** Thục phi chết vì "ngã ngựa". Bà không tin.
-- **1996:** nhận công chúa Chiêu Nguyệt vào Cốc dưới tên "A Nguyệt" ([EVT-026](../../world/timeline.md)).
+- **1996:** nhận công chúa Chiêu Nguyệt vào Cốc dưới tên "A Nguyệt" ([EVT-026](../../world/timeline.md)). Vài tuần sau, sứ giả của Tể tướng tới hỏi. Bà đáp trong Cốc chỉ có đệ tử, không có công chúa, và viện Ước Mãng Hoang không cho lục soát.
 - **1998.12:** sau chính biến, từ chối giao người cho sứ giả tể tướng, viện dẫn "Ước trên Sắc Phong".
 - **1998–2001:** xem Theo dõi theo chương.
 

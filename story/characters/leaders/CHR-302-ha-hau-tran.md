@@ -84,7 +84,7 @@ Hậu duệ trực hệ của [Hạ Hầu Viêm](../historical/CHR-705-ha-hau-vi
 - **1987:** dẫn đội tuần tra tìm thấy đứa trẻ duy nhất sống sót của bộ Xích Lang, đặt tên Liệt vì nó cắn tay ông; nhận nuôi ngược ý trưởng lão.
 - **1990:** lập Tranh làm thiếu tông chủ.
 - **1995:** bác kiến nghị đòi minh oan của Tranh.
-- **1997.11:** Tranh phản môn, trộm Xích Nham Ma Đao ([EVT-028](../../world/timeline.md)). Ông đóng cửa ba ngày.
+- **1997.11:** Tranh phản môn, trộm Xích Nham Ma Đao ([EVT-028](../../world/timeline.md)). Ông đóng cửa ba ngày, rồi sai đao khách Chấp Pháp đường đuổi theo. Cuối đông họ về tay không, nói như có người báo trước đường đi. Cả môn nhìn sang Liệt, và ông không còn cách nào tránh một phiên xử.
 - **1998–2001:** xem Theo dõi theo chương.
 
 ## 9. Võ hồn

@@ -107,7 +107,7 @@ Huyền Âm Các. Ở CH-05, cô là người đầu tiên nhận ra giai điệ
 Đưa gia đình trở lại kinh thành → giúp bạn lấy lại ngai → hoàn thành khúc nhạc mà Huyền Âm Các giữ suốt 1 500 năm mà không biết để làm gì.
 
 ## 17. Bí mật
-Cô từng gửi thư cho Chiêu Nguyệt suốt hai năm (1996–1998) mà không biết bạn ở đâu, nhờ một cung nữ cũ của Thục phi tìm cách chuyển giúp. Người của Lệ Thừa Chu chặn thư, bám theo đường chuyển thư của cung nữ ấy và tìm ra Vạn Linh Cốc (EVT-104). Cô biết điều này khi hồ sơ phủ Tể tướng bị thu ở CH-08, và mang cảm giác tội lỗi.
+Cô từng gửi thư cho Chiêu Nguyệt suốt hai năm (1996–1998) mà không biết bạn ở đâu, nhờ một cung nữ cũ của Thục phi tìm cách chuyển giúp. Người của Lệ Thừa Chu chặn thư, bám theo đường chuyển thư của cung nữ ấy tới tận Vạn Linh Cốc. Hắn nghi nơi này từ 1996 mà không có bằng chứng; lá thư cho hắn biết "A Nguyệt" chính là công chúa (EVT-104). Cô biết điều này khi hồ sơ phủ Tể tướng bị thu ở CH-08, và mang cảm giác tội lỗi.
 
 ## 18. Những biến cố quan trọng
 - **EVT-114 (CH-05):** quan sát viên Huyền Âm Các ở Hội nghị Vạn Linh. Nhận ra giai điệu Nhạc Linh ngân trên Ước Thạch giống đoạn mở đầu Âm Quyển (gợi S8).

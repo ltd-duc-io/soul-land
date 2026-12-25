@@ -79,12 +79,12 @@ Trưởng tử của Các chủ đời 37 Lạc Vân Tiêu. Võ hồn Cửu Thi�
 - **1876:** Khai Hồn. Bị so sánh với em trai từ năm 1885, khi Kinh Hồng Khai Hồn gây chấn động.
 - **1925:** nhận Phong Lôi Kiếm cấp Thánh ở tuổi 55.
 - **1958 – kế vị** ([EVT-023](../../world/timeline.md)): cha chọn ông thay Kinh Hồng với lời phán *"Kinh Hồng cầm kiếm để thắng, Thiên Hành cầm kiếm để giữ."* Ông nhận chủ Thiên Phong Kiếm. Đêm đó ông đến tìm em trai, nhưng Kinh Hồng không mở cửa.
-- **1960:** phong Kinh Hồng làm Đại trưởng lão, mong hàn gắn.
+- **1960:** phong Kinh Hồng làm Đại trưởng lão, mong hàn gắn. Cùng năm, Linh Hựu gửi thư đòi giao Kinh Hồng vì săn trộm Bạch Hồng Điểu. Ông hỏi, em chối, và ông trả lời Vạn Linh Cốc là không có chuyện ấy dù trong lòng không tin.
 - **1972 – Hồn Danh:** một đợt thú triều tràn từ Bắc Lĩnh xuống chân Thiên Phong Sơn. Ông giữ đèo một mình ba ngày đêm để dân dưới núi kịp sơ tán. Thiên địa ghi nhận; ông đột phá R9.
 - **1980:** cưới Diệp Lam, một kiếm khách tán tu. **1981:** Lạc Thanh Y ra đời.
 - **1987:** gửi Thanh Y 6 tuổi cho [Ninh Thu Thủy](../elders/CHR-401-ninh-thu-thuy.md) làm đệ tử thân truyền.
 - **1990:** Diệp Lam mất vì bạo bệnh. Ông càng ít nói hơn.
-- **1994:** ký hôn ước Lạc – Thạch với [Thạch Trấn Nhạc](CHR-306-thach-tran-nhac.md) ([EVT-030](../../world/timeline.md)), một phần vì Kinh Hồng ủng hộ mạnh.
+- **1994:** ký hôn ước Lạc – Thạch với [Thạch Trấn Nhạc](CHR-306-thach-tran-nhac.md) ([EVT-030](../../world/timeline.md)), một phần vì Kinh Hồng ủng hộ mạnh. Trấn Nhạc chỉ nói "Cốt Sơn không yên". Ông nhận lời để giữ đồng minh lâu đời nhất, đúng lúc trong Các đang xì xào về vòng 7 của Kinh Hồng. Ông đã hỏi em, được đáp là lấy từ một mộ kiếm vô danh, và dừng ở đó.
 - **1997:** gạch tên [Lâm Tiểu Mãn](../disciples/CHR-501-lam-tieu-man.md) khỏi danh sách loại sau khi đọc báo cáo của Ninh Thu Thủy.
 - **1998–2001:** xem Theo dõi theo chương.
 
@@ -133,9 +133,9 @@ Các chủ đời 38 của [SEC-01](../../factions/SEC-01-thien-phong-kiem-cac.m
 Giữ Kiếm Các nguyên vẹn và trao lại cho người xứng đáng. Sau 1999: trả món nợ 550 năm với Đao Môn.
 
 ## 17. Bí mật
-1. Ông từng nghi Kinh Hồng chém người đầu hàng năm 1952, nhưng chọn ém nhẹm "vì danh dự họ Lạc". Ông chưa từng nói ra; ở CH-10, chính ông phải lấy thân chặn kiếm của em trai.
+1. Ông từng nghi Kinh Hồng chém người đầu hàng năm 1952, nhưng chọn ém nhẹm "vì danh dự họ Lạc". Năm 1960 ông lại che cho em trước Vạn Linh Cốc trong vụ Bạch Hồng Điểu. Ông chưa từng nói ra; ở CH-10, chính ông phải lấy thân chặn kiếm của em trai.
 2. Ông biết chiếc hộp niêm phong trong Tàng Kiếm Lâu tồn tại, nhưng không biết nội dung.
-3. Ông biết võ hồn của Thanh Y chỉ là biến thể nhẹ Phong Ngân Kiếm, không đủ chuẩn kế vị theo môn quy cũ. Từ 1996 ông âm thầm soạn bản sửa môn quy để người kế vị được xét bằng thí luyện thay vì huyết mạch, nhưng chưa dám công bố.
+3. Ông biết võ hồn của Thanh Y chỉ là biến thể nhẹ Phong Ngân Kiếm, không đủ chuẩn kế vị theo môn quy cũ; môn quy ấy còn ghi con gái gả sang tông khác thì mất quyền kế vị, điều ông chỉ nghĩ tới sau khi đã ký hôn ước 1994. Từ 1996 ông âm thầm soạn bản sửa môn quy để người kế vị được xét bằng thí luyện thay vì huyết mạch hay hôn sự, nhưng chưa dám công bố.
 
 ## 18. Những biến cố quan trọng
 1958 kế vị (EVT-023) · 1972 Hồn Danh · 1994 hôn ước ([EVT-030](../../world/timeline.md)) · 1998.03 thí luyện ([EVT-102](../../world/timeline.md)) · 1998.10 từ chối khéo Chiếu Thập Nhị Quy Triều ([EVT-111](../../world/timeline.md)) · 1999.06 chân tướng Huyết Sa ([EVT-117](../../world/timeline.md)) · 1999.07 bị đánh lén (EVT-118), đình chiến ([EVT-119](../../world/timeline.md)) · 2000.01 Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)) · 2001.03 Vực Khởi Nguyên ([EVT-128](../../world/timeline.md)).

@@ -100,4 +100,4 @@ Khắc chế Huyết Nguyệt Đao và Thiên Phong Kiếm; thua Thiên Công Đ
 Bị cướp ở [CH-07](../../main-story/chapter-07.md) (TP5, phe chính nghĩa thua thật sự). Trung tâm của sự chuộc lỗi của Thạch Kiên. Được đoạt lại ở [CH-10](../../main-story/chapter-10.md).
 
 ## 11. Bí mật và tin đồn
-Ô vân thứ 13 trên mặt thuẫn là một dấu ấn trống. Đó từng là "khóa" nối D06 với Vô Danh Cốt, để thuẫn luôn cảm ứng được cốt thứ 12. Từ năm 1003, ô này lạnh. Năm 1983, nó nóng lên trong một đêm (Bắc Cương Địa Chấn, [EVT-024](../../world/timeline.md)), và Thạch Trấn Nhạc ghi chuyện đó vào nhật ký mà không hiểu vì sao.
+Ô vân thứ 13 trên mặt thuẫn là một dấu ấn trống. Đó từng là "khóa" nối D06 với Vô Danh Cốt, để thuẫn luôn cảm ứng được cốt thứ 12. Từ năm 1003, ô này lạnh. Năm 1983, nó nóng lên trong một đêm (Bắc Cương Địa Chấn, [EVT-024](../../world/timeline.md)), và Thạch Trấn Nhạc hiểu rằng nút chặn dưới Vực vừa lung lay. Ông chỉ ghi vào nhật ký, vì nói ra là lộ chuyện năm 1003.

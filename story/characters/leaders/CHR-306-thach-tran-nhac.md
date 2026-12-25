@@ -76,8 +76,8 @@ Huyết thống trực hệ của tổ sư Thạch Thủ Chân, thị tộc đá
 - **1830:** nhận Huyền Vũ Trọng Giáp Thuẫn, làm Thủ Vệ trưởng.
 - **1858 – Hồn Danh:** hồn thú Cốt Sơn nổi loạn vì một đợt địa chấn, tràn về cửa Trấn Nhạc. Ông giữ cửa 12 ngày không lùi một bước, rồi hạ con đầu đàn Cốt Sơn Thạch Long Quy và hấp thụ hồn hoàn của nó (vòng 8). Đột phá R9.
 - **1880:** kế vị Tông chủ, nhận chủ Huyền Quy Thuẫn. Tông chủ tiền nhiệm truyền cho ông bí mật năm 1003.
-- **1983:** đêm Bắc Cương Địa Chấn ([EVT-024](../../world/timeline.md)), ô vân thứ 13 trên mặt thuẫn nóng lên. Ông ghi vào nhật ký mà không hiểu vì sao.
-- **1994:** sắp đặt hôn ước giữa cháu nội Thạch Kiên và Lạc Thanh Y ([EVT-030](../../world/timeline.md)), củng cố liên minh với Kiếm Các.
+- **1983:** đêm Bắc Cương Địa Chấn ([EVT-024](../../world/timeline.md)), ô vân thứ 13 trên mặt thuẫn nóng lên. Ông hiểu ngay: nút chặn dưới Vực vừa lung lay, như tổ tiên từng ngờ năm 1720. Nói ra là lộ chuyện năm 1003, nên ông chỉ ghi vào nhật ký và lặng lẽ tăng tuần thủ ở Cốt Sơn. **1990:** con trai ông, Thạch Lũy, chết trong một chuyến tuần thủ ấy khi chặn Cốt Ma.
+- **1994:** sắp đặt hôn ước giữa cháu nội Thạch Kiên và Lạc Thanh Y ([EVT-030](../../world/timeline.md)). Hồn Triều sắp tới, con trai đã mất, và ông biết một mình Huyền Thuẫn không giữ nổi cửa. Ông cần Kiếm Các đứng cùng, nhưng chỉ nói với Lạc Thiên Hành rằng "Cốt Sơn không yên".
 - **1999.09:** đồng ý cho Thiên Cơ Lâu dùng Trấn Nhạc Sơn làm bẫy, rồi tử trận khi bẫy bị lộ.
 
 ## 9. Võ hồn
@@ -125,7 +125,7 @@ Giữ cửa Cốt Sơn và giữ bí mật năm 1003 cho tới khi tìm được
 ## 17. Bí mật
 1. **Năm 1003, Huyền Thuẫn để mất Vô Danh Cốt.** Cốt không bị Thái Hằng lấy đi như sử sách viết. Nó nằm lại trong Thủ Cốt Điện; xung kích của Kiếp Hoàn Nguyên đánh vỡ điện và hút nó xuống Vực Khởi Nguyên. Khi đó tông chủ Thạch Bàn Vân đang cầm D06 chắn xung kích trên Cộng Minh Đài và chết vì kiệt lực; Thạch Viễn, đệ tử canh điện sống sót duy nhất, về sau kế vị và lập lệ chỉ truyền sự thật cho tông chủ ([CH-07](../../main-story/chapter-07.md)).
 2. Thạch bản trong Thủ Cốt Điện chứa hồ sơ định vị Vô Danh Cốt. Ông biết Giáo sẽ nhắm vào nó.
-3. Ông đoán được ô vân thứ 13 nóng lên năm 1983 có liên quan tới cốt thứ 12, nhưng không nói với ai.
+3. Ông biết ô vân thứ 13 nóng lên năm 1983 nghĩa là Vô Danh Cốt vừa chịu một cú chấn dưới Vực, nhưng không nói với ai, kể cả Kiếm Các khi bàn hôn ước. Ông không biết có thứ gì đã thoát ra.
 
 ## 18. Những biến cố quan trọng
 1858 Hồn Danh · 1880 kế vị, nhận D06 · 1983 ô vân nóng · 1994 hôn ước (EVT-030) · 1999.09 Huyền Thuẫn thất thủ, tử trận ([EVT-120](../../world/timeline.md)).

@@ -101,7 +101,7 @@ Trinh sát [SEC-03](../../factions/SEC-03-pha-quan-thuong-tong.md), bách phu đ
 Không để làng nào ở Bắc Cương chết như làng mình. Tìm ra nguyên nhân thật của đàn Tuyết Lang dị biến năm 1990.
 
 ## 17. Bí mật
-Năm 1990, cô thấy một bóng người đeo mặt nạ trắng đứng trên đồi nhìn đàn sói tràn vào làng. Cô kể nhưng không ai tin, vì cô mới 10 tuổi. Ở CH-01, khi thấy mặt nạ của Hắc Y Vệ, cô nhận ra ngay. Đàn sói năm 1990 là thí nghiệm "dẫn dụ hồn thú bằng năng lượng triều" của Hoàn Nguyên Giáo.
+Năm 1990, cô thấy một bóng người đeo mặt nạ trắng đứng trên đồi nhìn đàn sói tràn vào làng. Cô kể nhưng không ai tin, vì cô mới 10 tuổi. Ở CH-01, khi thấy mặt nạ của Hắc Y Vệ, cô nhận ra ngay. Đàn sói năm 1990 là thí nghiệm "dẫn dụ hồn thú bằng năng lượng triều" của Hoàn Nguyên Giáo. Nó còn một mục đích cô không biết: Vô Tướng muốn xem ở Bắc Cương có "vật chứa" nào còn sống mà đáp lại năng lượng ấy không.
 
 ## 18. Những biến cố quan trọng
 1990 (mất làng) · [EVT-101](../../world/timeline.md) · [EVT-108](../../world/timeline.md) · [EVT-123](../../world/timeline.md) · [EVT-128](../../world/timeline.md).

@@ -82,7 +82,7 @@ Sinh trong dòng Mặc ở tầng sâu nhất Thiên Cơ Lâu. Lâu chủ đời
 - **1900:** kế vị Lâu chủ đời 19, nhận chủ Thiên Cơ Bàn.
 - **1921 – Hồn Danh:** thôi diễn trước trận đại địa chấn Vạn Tượng 40 ngày, ép thành sơ tán 200 000 dân. Đột phá R9.
 - **1981:** Hắc Y của Giáo ám sát cha mẹ Tô Vấn, người dòng Mặc trong Lâu. Bà nhận nuôi cậu bé 7 tuổi và đổi họ để giấu.
-- **1993:** cài Tô Vấn vào Giáo dưới vỏ "kẻ buôn tin tham lam"; kế hai mang bắt đầu.
+- **1993:** cài Tô Vấn vào Giáo dưới vỏ "kẻ buôn tin tham lam"; kế hai mang bắt đầu. Gốc của kế này là đêm địa chấn 1983 ([EVT-024](../../world/timeline.md)): bà đọc ra trên trận bàn rằng phong ấn vừa rò, nhưng không biết thứ gì còn đang chặn nó. Tai mắt của Lâu báo Giáo sai hai Tế Tự lên bắc mà chỉ một người trở về. Bà không dám báo cho các tông, vì muốn họ tin thì phải nói mình là ai. Muốn biết Giáo tìm gì ở Bắc Cương, bà cần một người ở bên trong.
 - **1998–2001:** xem Theo dõi theo chương.
 
 ## 9. Võ hồn
