@@ -159,6 +159,6 @@ Sống. Chém Lạc Kinh Hồng ở rìa Vực, khép lại vết nhơ 550 năm 
 | Chương | Vai trò |
 |---|---|
 | [CH-01](../../main-story/chapter-01.md) | Xét Liệt; cho Liệt đi truy Tranh, kèm Sa Lâm giám sát |
-| [CH-06](../../main-story/chapter-06.md) | Dẫn đao khách lên Thiên Phong Sơn; đoạn hậu cho Thiên Hành; cắm đao đình chiến |
+| [CH-06](../../main-story/chapter-06.md) | Dẫn đao khách lên Thiên Phong Sơn; đoạn hậu cho Thiên Hành; cắm đao đình chiến; gạch tên Tranh khỏi sổ môn và nhận ba mạng người Kiếm Các ở Lạc Nhật là nợ của Đao Môn |
 | [CH-08](../../main-story/chapter-08.md) | Bỏ phiếu phá Cấm Ước: "Đao Môn không trốn khi người khác giữ cửa" |
 | [CH-10](../../main-story/chapter-10.md) | Trao D02 cho Liệt; chém Lạc Kinh Hồng |

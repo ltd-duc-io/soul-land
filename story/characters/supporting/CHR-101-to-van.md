@@ -122,7 +122,7 @@ Hoàn thành nhiệm vụ của Lâu → tìm ra mình là ai ngoài nhiệm v�
 - **EVT-107/108:** công bố Hồn Triều; tiếp cận Tần Mặc ở đấu giá.
 - **EVT-109/110:** dựng trận hộ pháp để Tần Mặc hấp thụ Cổ Hoàn; giữ nửa tàn quyển.
 - **EVT-112/113:** dẫn Tần Mặc vào Khai Hồn Đàn; mở đường thoát khi chính biến.
-- **EVT-120/121:** Huyền Thuẫn thất thủ; Cơ Huyền buộc phải kể thân phận dòng Mặc cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn thú nhận vai trò của mình.
+- **EVT-120/121:** Huyền Thuẫn thất thủ; Cơ Huyền buộc phải kể thân phận dòng Mặc cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn thú nhận vai trò của mình. Đêm ấy hắn nói dối Vô Tướng rằng mình và Thạch Kiên tới muộn, nên Giáo không biết có di mệnh. Với Tần Mặc, hắn nhận hết chuyện con chim giấy, nửa thư khố và việc báo về Lâu, và nói còn một điều hắn chỉ ngờ về Khâu Bá.
 - **EVT-125:** máu Mặc là một trong các chìa khóa mở Mộng Cảnh.
 - **EVT-129:** cầm Thiên Cơ Bàn trong nghi thức.
 
@@ -154,7 +154,7 @@ Lấy lại họ **Mặc**. Được chọn làm người kế vị Thiên Cơ L
 | CH-02 | Công bố Hồn Triều, tiếp cận nhóm | R5-T3 |
 | CH-03 | Dẫn đường Lạc Nhật; trận hộ pháp | R5-T4 |
 | CH-04 | Khai Hồn Đàn; mở đường thoát | R5-T6 |
-| CH-07 | Thất thủ Huyền Thuẫn; thú nhận | R5-T8 |
+| CH-07 | Kéo Thạch Kiên tới bên ông; nói dối Vô Tướng để giữ di mệnh; thú nhận | R5-T8 |
 | CH-08 | Trình tàn quyển Lạc Nhật (mảnh thứ nhất) ở Hội Nghị Thiên Công | R5-T9 |
 | CH-09 | Mở Mộng Cảnh; Cổ Hoàn Thái Hằng | R6-T1 |
 | CH-10 | Cầm Thiên Cơ Bàn | R6-T1 |

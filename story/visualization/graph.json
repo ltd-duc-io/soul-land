@@ -1,8 +1,8 @@
 {
  "stats": {
-  "generated": "2026-12-25T07:46:56.096Z",
+  "generated": "2026-12-25T08:43:30.131Z",
   "nodes": 190,
-  "edges": 1938,
+  "edges": 1944,
   "byType": {
    "character": 50,
    "faction": 3,
@@ -128,7 +128,7 @@
    "sect": "SEC-02",
    "status": "alive",
    "species": "human",
-   "degree": 25
+   "degree": 27
   },
   {
    "id": "CHR-503",
@@ -784,7 +784,7 @@
    "sect": "FAC-03",
    "status": "alive",
    "species": "beast",
-   "degree": 34
+   "degree": 35
   },
   {
    "id": "CHR-107",
@@ -827,7 +827,7 @@
    "founded": 1010,
    "rank": "(chính thể)",
    "emblem": "Kim ô sải cánh ôm một ấn ngọc vuông",
-   "degree": 72
+   "degree": 73
   },
   {
    "id": "FAC-02",
@@ -860,7 +860,7 @@
    "founded": 12,
    "rank": "Thượng Tông",
    "emblem": "Thanh kiếm xuyên ba vòng gió",
-   "degree": 71
+   "degree": 72
   },
   {
    "id": "SEC-02",
@@ -1052,7 +1052,7 @@
     "S5: Huyết Sa Chi Biến là vu oan do Lạc Kinh Vân dựng lên",
     "Lạc Kinh Hồng là nội gián của Hoàn Nguyên Giáo"
    ],
-   "degree": 25
+   "degree": 26
   },
   {
    "id": "CH-07",
@@ -1069,7 +1069,7 @@
     "S7: Thiên Cơ Lâu là chi sống sót của Thái Hằng, Tô Vấn và Cơ Huyền mang họ Mặc",
     "Ký hiệu nhạc phổ trong tàn quyển trỏ tới Huyền Âm Các"
    ],
-   "degree": 25
+   "degree": 27
   },
   {
    "id": "CH-08",
@@ -2608,7 +2608,7 @@
    "era": "hien-tai",
    "chapter": "CH-06",
    "multi": true,
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "EVT-118",
@@ -2620,7 +2620,7 @@
    "era": "hien-tai",
    "chapter": "CH-06",
    "multi": true,
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "EVT-119",
@@ -2632,7 +2632,7 @@
    "era": "hien-tai",
    "chapter": "CH-06",
    "multi": true,
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "EVT-120",
@@ -2644,7 +2644,7 @@
    "era": "hien-tai",
    "chapter": "CH-07",
    "multi": true,
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "EVT-121",
@@ -3964,6 +3964,18 @@
   {
    "s": "CHR-502",
    "t": "EVT-109",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "CHR-502",
+   "t": "EVT-117",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "CHR-502",
+   "t": "EVT-119",
    "type": "participates",
    "label": "tham gia"
   },
@@ -9769,6 +9781,12 @@
    "label": "dẫn tới"
   },
   {
+   "s": "EVT-118",
+   "t": "EVT-120",
+   "type": "cause",
+   "label": "dẫn tới"
+  },
+  {
    "s": "EVT-120",
    "t": "LOC-07",
    "type": "at",
@@ -11419,6 +11437,12 @@
    "label": "xuất hiện"
   },
   {
+   "s": "FAC-01",
+   "t": "CH-06",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
    "s": "CH-07",
    "t": "CH-08",
    "type": "next",
@@ -11503,6 +11527,12 @@
    "label": "xuất hiện"
   },
   {
+   "s": "CHR-106",
+   "t": "CH-07",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
    "s": "CHR-703",
    "t": "CH-07",
    "type": "appears",
@@ -11528,6 +11558,12 @@
   },
   {
    "s": "SEC-05",
+   "t": "CH-07",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
+   "s": "SEC-01",
    "t": "CH-07",
    "type": "appears",
    "label": "xuất hiện"

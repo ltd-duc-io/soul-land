@@ -81,9 +81,9 @@ Sinh khoảng HL −27 000 ở Xích Uyên Đầm, vào đầu thời Thú Kỷ,
 - **≈ -12000 → -8000:** sống sót qua những Hồn Triều cuối cùng trước phong ấn Diêu Quang. Hắn nhớ "cô gái người đi xuống" và ngày mặt đất bỗng yên.
 - **-3000 → -2400 · Nhân Thú Đại Chiến** ([EVT-005](../../world/timeline.md)): bạn đời của hắn, Lam Vẫn (Lam Lân Giao 98 000 năm tu), bị một liên quân hồn sư giết năm -2700 để lấy hồn hoàn gần Tinh Hoàn. Hắn truy sát liên quân đó trong 40 năm.
 - **-2400 · Ước Mãng Hoang** ([EVT-006](../../world/timeline.md)): hắn bỏ phiếu chống. Thú Đình theo Thương Ngô chọn hòa bình. Hắn tuân theo vì lời thề Thú Đình, nhưng không bao giờ chấp nhận.
-- **-2400 → 1998:** đứng đầu phe chủ chiến trong Thú Đình. Ghi nhận mọi vi phạm, trong đó có vụ **Lạc Kinh Hồng săn trộm Bạch Hồng Điểu năm 1960**, mà loài người không bồi thường.
+- **-2400 → 1998:** đứng đầu phe chủ chiến trong Thú Đình. Ghi nhận mọi vi phạm, trong đó có vụ **Lạc Kinh Hồng săn trộm Bạch Hồng Điểu năm 1960**, mà loài người không bồi thường. Hắn đem vụ này ra ở Hội nghị Vạn Linh.
 - **1997:** Ách đến Xích Uyên Đầm với lời mời của Giáo: *"Hoàn Nguyên sẽ thu hồi mọi hồn mảnh loài người đã cướp trong hồn hoàn của chúng. Hồn sư sẽ suy yếu. Rừng sẽ lấy lại đất."* Đây là lời nói dối nửa vời: Hoàn Nguyên xóa cả hồn thú.
-- **1999:** Thanh Khê, phản Thú Đình (EVT-114, EVT-115).
+- **1999:** Thanh Khê, phản Thú Đình (EVT-114, EVT-115). Giáo nộp cho hắn năm Hắc Y Vệ gọi là những kẻ giết đàn thú non; hắn giết cả năm trước mặt bầy. Tháng 7, Lạc Kinh Hồng cũng chạy sang Giáo; hắn chịu để yên vì Vô Tướng hứa giao kẻ ấy cho hắn ở ngày Hoàn Nguyên.
 - **2001:** chết.
 
 ## 9. Võ hồn → Bản hồn
@@ -134,7 +134,7 @@ Xóa bỏ Ước Mãng Hoang, trả Bách Thảo Nguyên và Vân Trạch đông
 -2700 Lam Vẫn chết ([EVT-005](../../world/timeline.md)) · -2400 Ước Mãng Hoang ([EVT-006](../../world/timeline.md)) · 1997 gặp Ách · 1999.03 Thanh Khê ([EVT-114](../../world/timeline.md)) · 1999.04 phản Thú Đình ([EVT-115](../../world/timeline.md)) · 2001.03 chết ([EVT-128](../../world/timeline.md)).
 
 ## 19. Quá trình phát triển
-Hắn không thay đổi cho đến khoảnh khắc cuối. Ở Thanh Khê (CH-05), hắn dẫn thú triều tấn công vì tin loài người tàn sát hồn thú non; khi Chiêu Nguyệt và Tần Mặc chứng minh đó là Phệ Hồn Trùng của Giáo, hắn **vẫn** chọn chiến tranh: "Kẻ giết là ai không quan trọng. Chừng nào chúng còn săn hoàn, chuyện này còn lặp lại." Khi sắp chết, Thương Ngô nói cho hắn biết Hoàn Nguyên sẽ xóa cả Lam Vẫn khỏi ký ức của thế giới (nếu còn gì của nàng tồn tại trong hồn hải). Hắn chết với nỗi hoài nghi mà hắn không kịp giải quyết.
+Hắn không thay đổi cho đến khoảnh khắc cuối. Ở Thanh Khê (CH-05), hắn ngửi thấy mùi trùng ngay đêm ấy mà vẫn dẫn thú triều tấn công; khi Chiêu Nguyệt và Tần Mặc chứng minh đó là Phệ Hồn Trùng của Giáo, hắn **vẫn** chọn chiến tranh và nói với bầy rằng chứng cứ do loài người bày ra. Với Thương Ngô, hắn đáp: "Kẻ giết là ai không quan trọng. Chừng nào chúng còn săn hoàn, chuyện này còn lặp lại." Khi sắp chết, Thương Ngô nói cho hắn biết Hoàn Nguyên sẽ xóa cả Lam Vẫn khỏi ký ức của thế giới (nếu còn gì của nàng tồn tại trong hồn hải). Hắn chết với nỗi hoài nghi mà hắn không kịp giải quyết.
 
 ## 20. Kết cục
 Chết tại Vực Khởi Nguyên (HL 2001.03) trong trận đấu với Thương Ngô ([story-overview §8.1](../../main-story/story-overview.md)). Thân xác hắn hóa thành một hồ nước nóng ở rìa Cốt Sơn. Thú Đình **không lấy hồn hoàn của hắn**: hồn mảnh của hắn được phép tan về đất, nghi lễ dành cho đồng loại. Sau Tân Ước, nơi đó trở thành một Linh Mạch hệ Thủy/Hỏa.

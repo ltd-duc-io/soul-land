@@ -111,7 +111,7 @@ Chứng minh Dược Cốc vô tội ở Thanh Khê → bắt Trình Dĩ → ch�
 Cô từng tìm thấy trong phòng Trình Dĩ một bình độc lạ mang ấn mặt nạ trắng (1997). Cô đã đổ nó đi và không báo, vì sợ mẹ trục xuất hắn. Bình độc cùng loại sau này giết hoàng đế.
 
 ## 18. Những biến cố quan trọng
-- **EVT-114:** tại Thanh Khê, nhận ra kim châm trên xác hồn thú là hàng giả, sai kỹ pháp Thanh Hà. Chứng cứ giúp vạch trần âm mưu vu khống. Tín vật Dược Cốc ở hiện trường lại là đồ thật bị đánh cắp; cô lờ mờ nghĩ tới Trình Dĩ nhưng không dám nói.
+- **EVT-114:** tại Thanh Khê, nhận ra kim châm trên xác hồn thú là hàng giả, sai kỹ pháp Thanh Hà. Chứng cứ giúp vạch trần âm mưu vu khống. Tín vật Dược Cốc ở hiện trường lại là đồ thật bị đánh cắp; thuộc lô cấp cho ngự y ở kinh. Trước đó, nghe Chiêu Nguyệt tố Trình Dĩ, cô chỉ nhận với mẹ rằng mình cũng từng ngờ hắn, còn bình độc năm 1997 thì vẫn giấu.
 - **EVT-116:** đề xuất điều khoản Dưỡng Hoàn chia sẻ cho Ước tái lập.
 - **EVT-122:** đưa bệnh án "vỏ rỗng" năm 1003 của Dược Cốc làm chứng cứ bổ trợ ở Hội Nghị.
 - **EVT-124:** cùng mẹ và Cầm Vân Khanh truy Trình Dĩ tới Mê Vụ Trạch, hóa giải độc sương. Trình Dĩ thú nhận đã đầu độc hoàng đế và đưa tín vật cho Giáo, rồi bị bắt sống.

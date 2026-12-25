@@ -121,7 +121,7 @@ Tôn chỉ ngầm: **canh chừng Hoàn Nguyên Giáo, bảo tồn mảnh nghi t
 ## 17. Bí mật của tông môn
 1. **Thiên Cơ Lâu là chi sống sót của Thái Hằng Tông** (S7): Lâu chủ dòng Mặc, biểu tượng ẩn lưỡi liêm.
 2. **"Thứ Tự Thập Nhị"**: mảnh tri thức thứ hai về nghi thức. Hai mảnh kia là tàn quyển Lạc Nhật và Âm Quyển của Huyền Âm Các.
-3. **Kế "hai mang"**: Tô Vấn được cài vào Giáo, cung cấp tin thật nhưng vô hại để lấy lòng tin. Cơ Huyền định dụ Giáo vào bẫy tại Trấn Nhạc Sơn, nhưng Hàn Thất đã báo trước cho Giáo, khiến bẫy thành mồi và Huyền Thuẫn thất thủ ([EVT-120](../world/timeline.md)).
+3. **Kế "hai mang"**: Tô Vấn được cài vào Giáo, cung cấp tin thật nhưng vô hại để lấy lòng tin. Cơ Huyền định dụ Giáo vào bẫy tại Trấn Nhạc Sơn, và để Hàn Thất, người bà ngờ từ 1997, nghe một tin lệch. Hắn đếm vật liệu trận mà đoán ra ngày thật rồi báo trước cho Giáo, khiến bẫy thành mồi và Huyền Thuẫn thất thủ ([EVT-120](../world/timeline.md)).
 4. Cơ Huyền và Mặc Thanh Hằng từng gặp nhau khoảng HL 1850, khi Cơ Huyền mới 20 tuổi còn Thanh Hằng chưa kế vị Giáo chủ. Đó là cuộc gặp duy nhất giữa hai nhánh. Mỗi người đều cố thuyết phục người kia, và cả hai đều thất bại.
 
 ## 18. Vai trò trong cốt truyện chính
@@ -136,7 +136,7 @@ Thiên Cơ Lâu là **người dẫn đường ngầm** của cốt truyện: ph
 | CH-02 | Lâu Bảng công bố Hồn Triều tiền triệu ([EVT-107](../world/timeline.md)). Cơ Huyền cho lệnh bài Lạc Nhật lên sàn đấu giá để xem ai trả giá. Tô Vấn tiếp cận Tần Mặc tại đấu giá Cổ Hoàn, nơi một tín vật Thái Hằng được rao bán | Gợi S1 |
 | CH-03 | Tô Vấn dẫn đường vào Lạc Nhật Cổ Thành, lập trận hộ pháp giúp Tần Mặc hấp thụ Cổ Hoàn, thu giữ một nửa tàn quyển | S1; gợi S7 |
 | CH-04 | Lâu viện cớ đo triều để giữ Thiên Cơ Bàn và cảnh báo các tông bằng giấy không ký tên ([EVT-111](../world/timeline.md)). Tô Vấn đưa Tần Mặc vào Khai Hồn Đàn. Phùng chưởng quầy mở đường hầm giúp cả nhóm thoát khỏi chính biến | Liên kết FAC-01 |
-| CH-07 | Kế hai mang phản tác dụng → Huyền Thuẫn thất thủ. Tiểu Hồ lật tẩy Hàn Thất. Cơ Huyền kể riêng gốc Thái Hằng cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn lộ tên Mặc Vấn ([EVT-121](../world/timeline.md)). Người chơi chọn có tin Tô Vấn hay không | S6, S7; phản bội |
+| CH-07 | Kế hai mang phản tác dụng → Huyền Thuẫn thất thủ. Tiểu Hồ lật tẩy Hàn Thất. Thạch Kiên tới đòi người, Cơ Huyền nhận lỗi rồi kể riêng gốc Thái Hằng cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn lộ tên Mặc Vấn ([EVT-121](../world/timeline.md)). Người chơi chọn có tin Tô Vấn hay không | S6, S7; phản bội |
 | CH-08 | Cơ Huyền trình "Thứ Tự Thập Nhị" tại [EVT-122](../world/timeline.md), xin lỗi Huyền Thuẫn trước Thập Nhị Minh | Phá Cấm Ước |
 | CH-09 | Tô Vấn dùng máu Mặc góp phần mở Diêu Quang Mộng Cảnh | S10 |
 | CH-10 | Cơ Huyền cùng Linh Hựu cầm chân Vô Tướng. Tô Vấn nhận chủ Thiên Cơ Bàn ở tổng động viên và giữ vị trí D08 trong nghi thức | Tân Ước |

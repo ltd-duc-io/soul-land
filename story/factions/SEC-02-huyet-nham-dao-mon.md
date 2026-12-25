@@ -65,7 +65,7 @@ Một lưỡi đao đỏ cắm sâu vào vách đá. Ý nghĩa: "bị đuổi t�
 
 ## 7. Nhân vật chủ chốt
 - [**Hạ Hầu Liệt**](../characters/protagonists/CHR-003-ha-hau-liet.md): con nuôi của Môn chủ, xuất thân du mục Xích Sa. Bị nghi đồng lõa sau khi Tranh phản môn; xin đi truy bắt anh để chứng minh lòng trung thành ([EVT-103](../world/timeline.md)).
-- [**Hạ Hầu Tranh**](../characters/antagonists/CHR-204-ha-hau-tranh.md): trưởng tử, kẻ phản môn. Đao Môn vẫn giữ tên Tranh trong sổ môn với dấu "chờ xử", vì Môn chủ không nỡ gạch.
+- [**Hạ Hầu Tranh**](../characters/antagonists/CHR-204-ha-hau-tranh.md): trưởng tử, kẻ phản môn. Đao Môn giữ tên Tranh trong sổ môn với dấu "chờ xử", vì Môn chủ không nỡ gạch, cho tới lễ đình chiến 1999.07.
 
 ## 8. Đệ tử nổi bật
 - [**Sa Lâm**](../characters/disciples/CHR-502-sa-lam.md): đệ tử nội môn, thân truyền của Cốt Đà, được thầy cử đi theo giám sát Liệt; vừa là đối thủ, vừa là bạn thân của cậu.
@@ -135,7 +135,7 @@ Xem [cultivation-techniques §3](../systems/cultivation-techniques.md).
 | [CH-03](../main-story/chapter-03.md) | Liệt và Sa Lâm đi cùng nhóm Tần Mặc, Thanh Y vào cổ thành; Sa Lâm đứng ra bảo lãnh để trại Đao Môn cho người Kiếm Các qua. Tranh đánh gục Liệt trong ba chiêu nhưng tha mạng cậu; Sa Lâm kéo Liệt ra và không thi hành lệnh của Cốt Đà ([EVT-109](../world/timeline.md)). Liệt và Thanh Y lần đầu tự chọn đứng cùng một phía. Sau trận, tin đồn "Đao Môn giết đệ tử Kiếm Các" bắt đầu lan | Giáo, Kiếm Các |
 | [CH-04](../main-story/chapter-04.md) | Đao Môn đáp Chiếu Thập Nhị Quy Triều bằng thư thách thức ([EVT-111](../world/timeline.md)). Liệt truy Tranh tới Chiêu Kinh, chặn hậu cho nhóm trong chính biến, rồi về Huyết Nham báo tin | Hoàng triều |
 | (giữa CH-04 – CH-05) | Tin đồn Đao Môn giết đoàn Kiếm Các lan khắp Tây Lương; phe chủ chiến (Ô Liệt Sa) ép Môn chủ hành động | Kiếm Các |
-| [CH-06](../main-story/chapter-06.md) | Hạ Hầu Trấn dẫn 100 đao khách tới Thiên Phong Sơn đòi đấu Vấn Kiếm. Cốt Đà làm chứng truyền khẩu; bức thư được tìm thấy ([EVT-117](../world/timeline.md)). Khi Lạc Kinh Hồng đánh lén, Hạ Hầu Trấn **đứng ra chặn phía sau** Lạc Thiên Hành, đúng theo truyền thống đoạn hậu ([EVT-118](../world/timeline.md)). Đình chiến ([EVT-119](../world/timeline.md)) | Kiếm Các |
+| [CH-06](../main-story/chapter-06.md) | Hạ Hầu Trấn dẫn 100 đao khách tới Thiên Phong Sơn đòi đấu Vấn Kiếm; Tể tướng ngầm mở đường cho họ đi. Cốt Đà làm chứng truyền khẩu; bức thư được tìm thấy ([EVT-117](../world/timeline.md)). Khi Lạc Kinh Hồng đánh lén, Hạ Hầu Trấn **đứng ra chặn phía sau** Lạc Thiên Hành, đúng theo truyền thống đoạn hậu ([EVT-118](../world/timeline.md)). Ở lễ đình chiến ([EVT-119](../world/timeline.md)), ông gạch tên Tranh khỏi sổ môn và nhận ba mạng người Kiếm Các ở Lạc Nhật là nợ của Đao Môn | Kiếm Các |
 | [CH-08](../main-story/chapter-08.md) | Hạ Hầu Trấn bỏ phiếu phá Cấm Ước ([EVT-122](../world/timeline.md)). Sau khi Chiêu Kinh được giải phóng, Chiêu Nguyệt ra chiếu **minh oan Hạ Hầu Viêm, hủy chiếu trục xuất 1451** | Hoàng triều |
 | [CH-09](../main-story/chapter-09.md) | Liệt đối mặt Tranh ở Thái Hằng Di Chỉ; Tranh chết khi che cho Liệt khỏi đòn của Ách ([EVT-126](../world/timeline.md)). Tên Tranh được khắc lên Bia Lưu Đày với dấu "đoạn hậu" | Giáo |
 | [CH-10](../main-story/chapter-10.md) | Ở tổng động viên 2001.02, Hạ Hầu Trấn trao nhận chủ Huyết Nguyệt Đao cho Liệt; trong trận, ông chém Lạc Kinh Hồng ([EVT-128](../world/timeline.md)). Hậu truyện: Liệt được chọn kế vị; Đao Môn ở lại Huyết Nham Hiệp nhưng mở phân đường ở phế tích Hắc Thạch Bảo | Thập Nhị Hội |

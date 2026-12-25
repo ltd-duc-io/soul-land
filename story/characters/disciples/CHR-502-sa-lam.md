@@ -27,7 +27,7 @@ relations:
   - {to: CHR-302, kind: superior}
   - {to: CHR-002, kind: rival, note: "đối thủ đao – kiếm ở Lạc Nhật Cổ Thành"}
   - {to: SEC-02, kind: member}
-events: [EVT-028, EVT-103, EVT-106, EVT-109, EVT-126, EVT-127, EVT-128]
+events: [EVT-028, EVT-103, EVT-106, EVT-109, EVT-117, EVT-119, EVT-126, EVT-127, EVT-128]
 chapters: [CH-01, CH-02, CH-03, CH-06, CH-09, CH-10]
 status_end: alive
 summary: "Đệ tử thân truyền của Cốt Đà ở Chấp Pháp đường Đao Môn, được cử theo dõi Hạ Hầu Liệt; người từng ngưỡng mộ Hạ Hầu Tranh và chứng kiến cái chết của hắn."
@@ -71,7 +71,7 @@ Con của hai đệ tử Đao Môn tử trận trong một chuyến hộ tiêu �
 - **1997.11:** Tranh phản môn ([EVT-028](../../world/timeline.md)). Cô là người phát hiện phòng hắn trống và báo động.
 - **1998.03:** được Cốt Đà cử theo dõi Hạ Hầu Liệt trong chuyến truy huynh ([EVT-103](../../world/timeline.md)), với lệnh "nếu nó gặp Tranh mà không ra tay, coi nó là đồng lõa: xử nó tại chỗ, rồi mang dấu của Tranh về cho ta". Ông dặn riêng thêm: gặp kẻ đeo mặt nạ trắng thì đừng đánh, báo về.
 - **1998.09:** ở Lạc Nhật Cổ Thành ([EVT-109](../../world/timeline.md)), chứng kiến Liệt lao vào Tranh, bị đánh bại rồi được **tha**. Lòng thương của Tranh có thể bị coi là bằng chứng đồng lõa, nhưng cô không ra tay với Liệt, và từ đó bắt đầu nghi ngờ chính lệnh của mình. Cô nói thẳng lệnh ấy cho Liệt nghe, để cậu đuổi tiếp, rồi một mình về chịu phạt trước Cốt Đà. Hấp thụ một Cổ Hoàn trong thành, lên R4.
-- **1999.06–07:** đi cùng đoàn Đao Môn tới Thiên Phong Sơn; đấu ngang Thanh Y trong một trận thử đao – kiếm trước khi sự thật Huyết Sa lộ ra.
+- **1999.05–07:** đi cùng đoàn Đao Môn tới Thiên Phong Sơn; đấu ngang Thanh Y trong một trận thử đao – kiếm trước khi sự thật Huyết Sa lộ ra. Đêm trước lễ công bố, cô đưa lá thư của Tranh cho Liệt; ở lễ đình chiến, cô làm chứng về trận Lạc Nhật.
 - **2000.10:** chứng kiến trận huynh đệ Hạ Hầu ([EVT-126](../../world/timeline.md)) và cái chết của Tranh. Cô gửi thi thể về trước; sau EVT-127, cô tự mang lời cuối của Tranh về cho Hạ Hầu Trấn.
 
 ## 9. Võ hồn

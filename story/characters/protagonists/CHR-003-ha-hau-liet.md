@@ -140,7 +140,7 @@ Huyết Nham Đao Môn. Cậu thể hiện giá trị "sống sót, huynh đệ"
 - **EVT-108:** đánh nhau với Thanh Y ở đấu giá trước khi Hắc Y tấn công cả hai.
 - **EVT-109:** đối đầu Tranh (R6) ở Lạc Nhật. Thua tan tác; Tranh tha mạng cậu. Đây là manh mối đầu tiên cho thấy Tranh chưa mất hết.
 - **EVT-113:** lần theo Tranh tới Chiêu Kinh; giúp nhóm Tần Mặc thoát khỏi chính biến.
-- **EVT-117 → 119:** cùng Cốt Đà và Thanh Y làm sáng tỏ Huyết Sa; cùng Thanh Y chặn Hắc Y Vệ dưới Kiếm Thê (EVT-118); đứng cạnh Thanh Y trước cha nuôi khi bức thư được công bố.
+- **EVT-117 → 119:** cùng Cốt Đà và Thanh Y làm sáng tỏ Huyết Sa; cùng Thanh Y chặn Hắc Y Vệ dưới Kiếm Thê (EVT-118); đứng cạnh Thanh Y trước cha nuôi khi bức thư được công bố. Đêm trước lễ, nhận lá thư của Tranh từ Sa Lâm và thú nhận với Cốt Đà; ở lễ, làm chứng về trận Lạc Nhật rồi nhìn cha gạch tên anh.
 - **EVT-126:** quyết chiến với Tranh ở Thái Hằng Di Chỉ. Cậu không thể thắng (R5-T1 so với R7-T1). Khi Ách tới định giết cậu để trừng phạt sự do dự của Tranh, Tranh lấy thân chắn, đánh trọng thương Ách rồi chết trong tay em.
 - **EVT-127:** vừa mất anh, kiệt sức sau trận giữ cửa cùng Sa Lâm, cậu không kịp ngăn Vô Tướng và Lạc Kinh Hồng bắt Tần Mặc. Món nợ này dẫn cậu xông vào vị trí D06 ở CH-10.
 - **EVT-129:** cầm Huyết Nguyệt Đao trong nghi thức.

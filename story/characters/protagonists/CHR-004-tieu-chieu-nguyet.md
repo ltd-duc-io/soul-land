@@ -96,6 +96,7 @@ Con gái duy nhất của hoàng đế [Tiêu Hoằng](../leaders/CHR-310-tieu-h
 - **1996 – EVT-026:** Lệ Thừa Chu ép gả cô cho cháu trai Lệ Tử Khang. [Vân Hạc](../elders/CHR-404-van-hac.md) bí mật đưa cô trốn tới Vạn Linh Cốc, quê sư môn của mẹ. Triều đình công bố công chúa "tĩnh dưỡng ở hành cung".
 - **1996:** vòng 2 từ một Thanh Mộc Tước bị kẻ săn trộm giết trong vùng cấm. Cô tới quá muộn để cứu nó, và [Ô Cốt Bà](../elders/CHR-405-o-cot-ba.md) dạy cô nhận hồn hoàn của nó "để cái chết không vô nghĩa".
 - **1998.04 – EVT-104:** sát thủ giả làm thợ săn lần ra cô; Ô Cốt Bà và bầy linh thú bảo vệ cô.
+- **1999:** bị treo thưởng khắp Vân Trạch. Tối đầu hội nghị Vạn Linh, cô nói với Ôn Tố Tâm rằng Trình Dĩ đầu độc cha mình; bà chưa tin, vì cô không có chứng cứ. Tới lễ ký bổ ước, bà hứa sẽ tự tay đưa hắn về để hỏi.
 
 ## 9. Võ hồn
 [MS-04 Nguyệt Hoa Linh Lộc](../../systems/martial-souls.md): liên kết đồng đội và hồn thú, chia sẻ hồi phục. Từ R3 cô dùng được Hồn Ngữ sơ khai với hồn thú. Đây là thiên phú then chốt ở CH-05. Điểm yếu là tự vệ kém.

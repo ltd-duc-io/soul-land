@@ -160,8 +160,8 @@ Thương Tông nhận cậu làm **ký danh đệ tử**: có thân phận, đư
 - **EVT-109/110 Lạc Nhật Cổ Thành:** hấp thụ Cổ Hoàn Mặc Lan dưới trận hộ pháp của Tô Vấn; thấy ký ức nghi thức. Cậu cũng thấy Tô Vấn giấu mình hai chuyện: vì sao anh khựng lại khi nghe tên võ hồn của ông (CH-02), và lá thư anh gửi trong đêm sau trận.
 - **EVT-112 Bia cộng minh:** làm tầng thứ chín của bia gốc bùng lên; trong ảo ảnh, Diêu Quang nói với cậu "Mười hai hợp. Một dẫn. Tim yên." Vân Hạc đọc được một phần tầng chín và cho biết cậu mang tia Nguyên Tâm.
 - **EVT-113 Chính biến:** thoát khỏi Chiêu Kinh cùng Chiêu Nguyệt qua địa đạo của Phùng chưởng quầy.
-- **EVT-114–116 Thanh Khê:** truy dấu Phệ Hồn Trùng, chứng minh vụ thảm sát là do Giáo; nhận Hoàn Ấn Thương Ngô.
-- **EVT-121:** chọn tin Tô Vấn.
+- **EVT-114–116 Thanh Khê:** truy dấu Phệ Hồn Trùng, chứng minh vụ thảm sát là do Giáo; kể với Thương Ngô người phụ nữ cậu thấy trong bia gốc; nhận Hoàn Ấn của ông.
+- **EVT-121:** nghe Thạch Kiên kể năm 1003 thì nhận ra ngọn núi vỡ trong ảo ảnh là Trấn Nhạc Sơn; ngân giai điệu của Nhạc Linh giúp Cơ Huyền đọc ra nhạc phổ trong tàn quyển. Hỏi thẳng Tô Vấn về con chim giấy, nghe anh nhận hết, và chọn tin. Còn điều anh ngờ về ông mình, cậu bảo bao giờ chắc hãy nói.
 - **EVT-125 Mộng Cảnh:** gặp tàn niệm Diêu Quang; biết cái giá của Hoàn Nguyên và khả năng của Tân Ước.
 - **EVT-127:** bị Vô Tướng bắt.
 - **EVT-128/129:** từ cửa Vực, chạm vào D12 trước Vô Tướng và nhận chủ theo con đường 4: suốt bốn tháng bị giam ở rìa Vực, cậu là vật dẫn cho nghi thức cưỡng ép Thái Hằng của Giáo, nên cốt đã đồng nhịp với cậu ([divine-weapons §1.1](../../systems/divine-weapons.md)); cho Vô Tướng thấy sự thật; nắm nhịp nghi thức. Khi vị trí D11 trống, cậu bước lên để lấp, nhưng Vô Tướng đứng vào trước và chết thay cậu. Phong ấn được gia cố.
@@ -198,7 +198,7 @@ Liên kết cốt truyện chính: Tần Mặc là **lý do** Giáo khởi độ
 | CH-03 | Thám hiểm Lạc Nhật; hấp thụ Cổ Hoàn; giữ nửa tàn quyển | R3-T1 |
 | CH-04 | Chạm bia gốc, làm Diêu Quang Bia cộng minh; biết mình mang tia Nguyên Tâm; thoát chính biến | R3-T6 |
 | CH-05 | Điều tra Thanh Khê; nhận Hoàn Ấn Thương Ngô | R4-T1 |
-| CH-06 | Phần phụ: luyện tập ở Vạn Linh Cốc rồi tới Vạn Tượng Thành theo lời mời của Tô Vấn | R4-T2 |
+| CH-06 | Phần phụ: luyện tập ở Vạn Linh Cốc; Tô Vấn mời tới Vạn Tượng Thành giúp đọc các trang ký hiệu, Vân Hạc đưa đi, Bạch Uyên theo cùng | R4-T2 |
 | CH-07 | Ở Vạn Tượng Thành khi Huyền Thuẫn thất thủ; chọn tin Tô Vấn | R4-T3 |
 | CH-08 | Làm chứng tại Hội Nghị Thiên Công | R4-T5 |
 | CH-09 | Mở Mộng Cảnh; bị bắt | R4-T6 |

@@ -111,7 +111,7 @@ Chấp Pháp trưởng lão của [SEC-02](../../factions/SEC-02-huyet-nham-dao-
 Trước khi chết, nhìn thấy tên Hạ Hầu Viêm được rửa sạch và Đao Môn được trở về Trung Nguyên. Giữ Đao Môn không bị nghiền nát lần nữa.
 
 ## 17. Bí mật
-Ông thuộc lòng nguyên văn bài ca truyền khẩu của Đao Môn, kể lại đúng lời Hạ Hầu Viêm viết trong bức thư. Cả môn biết bài ca và biết từng có một bức thư; điều ông giữ riêng, giấu cả Hạ Hầu Trấn, là thư **vẫn còn trong tay họ Lạc**, vì sợ tông chủ sẽ đem quân đánh Thiên Phong Sơn khi không có bằng chứng. Ngoài ra, ông đã nhận ra dấu hiệu Hạ Hầu Tranh tiếp xúc với người lạ mặt nạ trắng từ HL 1996, nhưng chỉ cảnh cáo riêng thay vì báo lên. Đó là sai lầm ông tự trừng phạt.
+Ông thuộc lòng nguyên văn bài ca truyền khẩu của Đao Môn, kể lại đúng lời Hạ Hầu Viêm viết trong bức thư. Cả môn biết bài ca và biết từng có một bức thư; điều ông giữ riêng, giấu cả Hạ Hầu Trấn, là thư **vẫn còn trong tay họ Lạc**, vì sợ tông chủ sẽ đem quân đánh Thiên Phong Sơn khi không có bằng chứng. Ngoài ra, ông đã nhận ra dấu hiệu Hạ Hầu Tranh tiếp xúc với người lạ mặt nạ trắng từ HL 1996, nhưng chỉ cảnh cáo riêng thay vì báo lên. Đó là sai lầm ông tự trừng phạt, tới đêm trước lễ đình chiến 1999.07 mới nói ra với Liệt, Sa Lâm và Hạ Hầu Trấn.
 
 ## 18. Những biến cố quan trọng
 [EVT-103](../../world/timeline.md) · [EVT-117](../../world/timeline.md) · [EVT-118](../../world/timeline.md) · [EVT-119](../../world/timeline.md) · [EVT-128](../../world/timeline.md).
@@ -146,5 +146,5 @@ Sống. Trong Tân Ước Kỷ, ông khắc thêm một dòng lên Bia Lưu Đà
 | Chương | Vai trò |
 |---|---|
 | CH-01 | Xét xử Liệt, cử Sa Lâm theo dõi |
-| CH-06 | Theo tông chủ tới Thiên Phong Sơn; làm chứng Huyết Sa; cùng chặn Lạc Kinh Hồng |
+| CH-06 | Theo tông chủ tới Thiên Phong Sơn; làm chứng Huyết Sa; thú nhận chuyện năm 1996; cùng chặn Lạc Kinh Hồng |
 | CH-10 | Đối đầu Lạc Kinh Hồng cùng Hạ Hầu Trấn và Ninh Thu Thủy; dấu độc của ông khóa đường Hư Bộ của Kinh Hồng |

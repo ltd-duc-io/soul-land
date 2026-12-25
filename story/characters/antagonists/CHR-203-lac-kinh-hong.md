@@ -89,6 +89,7 @@ Con thứ của Các chủ Lạc Vân Tiêu, em trai Lạc Thiên Hành 9 tuổi
 - **1985 – Chiêu mộ.** Một "kiếm khách vô danh" (Vô Tướng cải dạng) đánh hòa với hắn trong 300 chiêu rồi nói: *"Ngươi bị trói trong một tông môn xây trên dối trá. Hồn Triều sắp đến. Ai đứng cạnh Nguyên Tâm lúc chí cực sẽ nhận Thần Hoàn."* Hắn không tin giáo lý Hoàn Nguyên. Hắn tin Thần Hoàn, và tin rằng mình sẽ lợi dụng Giáo.
 - **1990:** nhận quà đầu tiên của Giáo: một Cổ Hoàn hệ Phong 68 000 năm từ kho Thái Hằng (vòng 7). Hắn nói lấy được từ một mộ kiếm vô danh. Trong Các có người xì xào, nhưng Thiên Hành không tra tiếp.
 - **1994:** ủng hộ hôn ước Lạc – Thạch để đưa Thanh Y rời khỏi Thiên Phong Sơn trong tương lai: theo môn quy cũ, con gái gả sang tông khác thì mất quyền kế vị.
+- **1999:** đầu năm, đêm nào hắn cũng giở lại cuốn sổ kho, tính tố giác chiếc hộp đúng ngày quyết đấu để hủy thanh danh của anh. Chính thói quen ấy chỉ đường cho Thanh Y. Ở lễ công bố, hắn dâng chén rượu có trùng; anh hỏi hắn có gì muốn nói không, hắn đáp không. Trốn tới Mê Vụ Trạch, hắn vẽ cho Vô Tướng đường lên Trấn Nhạc Sơn. Xích Vẫn, kẻ nhớ đích danh hắn từ năm 1960, cũng ở phe ấy; Vô Tướng giữ hai bên cách xa nhau.
 - **1998–2001:** xem Theo dõi theo chương.
 
 ## 9. Võ hồn

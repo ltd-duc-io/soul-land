@@ -191,7 +191,7 @@ Hồ lớn, giữa hồ có đảo **Huyền Âm**, trụ sở [SEC-09](../facti
 Thảo nguyên linh dược giáp Mãng Hoang Lâm. SEC-07 muốn mở rộng vườn thuốc; SEC-05 và Thú Đình coi đây là vùng đệm của hồn thú ăn cỏ. Hai bên **cạnh tranh tài nguyên**.
 
 ### LOC-29 · Thanh Khê Trấn
-Thị trấn buôn bán giữa người và vùng đệm Mãng Hoang. Nơi xảy ra thảm sát hồn thú bị vu cho loài người ([EVT-114](timeline.md), CH-05).
+Trấn chợ trong vùng đệm Mãng Hoang, cách Vạn Linh Cốc nửa ngày đường, nơi linh thú thồ hàng đi chung lối với người. Khách phía người của Hội nghị Vạn Linh trọ ở đây. Nơi xảy ra thảm sát hồn thú bị vu cho loài người ([EVT-114](timeline.md), CH-05).
 
 ---
 

@@ -74,7 +74,7 @@ Con nhà buôn thuốc nhỏ ở Vân Trạch. Năm 12 tuổi vào Dược Cốc
 - **1997:** Lệ Thừa Chu tiến cử hắn làm **ngự y riêng** của hoàng đế, hứa cho hắn "quyền nghiên cứu độc không giới hạn" trong kho dược cung đình. Hắn chế **Tiêu Hồn Tán**, độc mãn tính chỉ để lại mùi lan rất nhạt, và trộn từng liều nhỏ vào thuốc bổ của hoàng đế.
 - **1998.11:** Chiêu Nguyệt ngửi thấy "mùi lan lạ" trong thuốc của cha (CH-04). Ông bỏ thuốc theo lời nàng, tới ngày thứ ba độc phát; hắn cho uống lại và được tin là người cứu mạng. Hắn báo Tể tướng rằng công chúa đã về.
 - **1998.12:** nghe hoàng đế nhận lời hạ chiếu dời ấn, hắn đổi sang liều cuối; hoàng đế băng hà trong đêm 12/12 ([EVT-113](../../world/timeline.md)). Hắn ở lại kinh làm ngự y cho triều đình do Tể tướng nắm.
-- **1999.03:** cung cấp tín vật Dược Cốc cho Ách để vu cho Cốc trong thảm sát Thanh Khê ([EVT-114](../../world/timeline.md)).
+- **1999.03:** cung cấp tín vật Dược Cốc cho Ách để vu cho Cốc trong thảm sát Thanh Khê ([EVT-114](../../world/timeline.md)). Ôn Tố Tâm đọc được số khắc trên tín vật và gọi hắn về; Lệ Thừa Chu trả lời thay rằng ngự y không rời ấu chúa được.
 - **2000.03:** Chiêu Kinh thất thủ vào tay liên quân; hắn trốn về phía tây nam. Hồ sơ trong phủ Tể tướng để lộ hướng đi.
 - **2000.04:** bị Ôn Tố Tâm khống chế, Ôn Dư đối thoại và Cầm Vân Khanh dùng âm công phá sương ở cửa Mê Vụ Trạch ([EVT-124](../../world/timeline.md)). Hắn thú nhận việc đầu độc và nguồn gốc tín vật Thanh Khê; việc truy bắt hắn làm lộ tổng đàn Giáo.
 

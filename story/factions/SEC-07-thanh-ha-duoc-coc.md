@@ -115,7 +115,7 @@ Võ hồn Thực vật chiếm khoảng 55%: Cửu Diệp Thanh Liên (MS-22), �
 - Xem [faction-relationships](../relationships/faction-relationships.md).
 
 ## 17. Bí mật của tông môn
-1. **Có nội gián** (Trình Dĩ): bí mật mà chính cốc chủ không biết cho tới CH-08.
+1. **Có nội gián** (Trình Dĩ): cốc chủ nghe Chiêu Nguyệt tố từ CH-05 mà chưa tin, và không gọi được hắn về; tới CH-08 mới có chứng cứ.
 2. **Bệnh án "vỏ rỗng" HL 1003** trong Tàng Dược Các mô tả người bị dòng hồn hút cạn. Nó trùng khớp với điều Diêu Quang tiết lộ ở CH-09, và được Ôn Dư đưa ra ở Hội Nghị Thiên Công như một chứng cứ bổ trợ cho thấy Hoàn Nguyên nguy hiểm.
 3. **Lý do thật của việc giành Bách Thảo Nguyên:** "Hồi Hồn Thảo", vị chính của Hồi Hồn Đan, thuốc duy nhất làm dịu Hồn Phệ (có giới hạn, xem [soul-rings §6.4](../systems/soul-rings.md)), chỉ mọc trên đất có hồn thú ăn cỏ sinh sống. Dược Cốc giấu điều này vì sợ Thú Đình đòi giá. Khi công khai ở CH-05, nó lại trở thành cơ sở cho thỏa thuận chung.
 
@@ -129,7 +129,7 @@ Dược Cốc là **vết nứt kép**: nội gián Trình Dĩ dẫn tới cái 
 | Chương | Nhịp | Giao điểm |
 |---|---|---|
 | CH-04 | Đáp chiếu thu cốt rằng Thanh Mộc Châm đang nằm trên người bệnh ([EVT-111](../world/timeline.md)). Trình Dĩ, ngự y riêng, hạ độc Hoàng đế Tiêu Hoằng bằng Tiêu Hồn Tán, độc mãn tính chế từ võ hồn Hủ Cốt Lan ([EVT-113](../world/timeline.md)). Lệ Thừa Chu đổ tội cho Chiêu Nguyệt | TP3 |
-| CH-05 | Ôn Tố Tâm và Ôn Dư tới Vạn Linh Cốc dự hội nghị Bách Thảo Nguyên. Tín vật Dược Cốc bị gài tại hiện trường thảm sát Thanh Khê ([EVT-114](../world/timeline.md)). Ôn Dư nhận ra kim châm là hàng giả, nhưng tín vật lại là đồ thật; cô lờ mờ nghĩ tới Trình Dĩ mà không dám nói. Dược Cốc công khai bí mật Hồi Hồn Thảo; Ước tái lập ([EVT-116](../world/timeline.md)) với điều khoản chia ba Bách Thảo Nguyên | Tranh tài nguyên → liên minh |
+| CH-05 | Ôn Tố Tâm và Ôn Dư tới Vạn Linh Cốc dự hội nghị Bách Thảo Nguyên. Tín vật Dược Cốc bị gài tại hiện trường thảm sát Thanh Khê ([EVT-114](../world/timeline.md)). Trước đó Chiêu Nguyệt đã tố Trình Dĩ với Ôn Tố Tâm. Ôn Dư nhận ra kim châm là hàng giả, nhưng tín vật lại là đồ thật, thuộc lô cấp cho ngự y ở kinh. Ôn Tố Tâm gọi Trình Dĩ về, Tể tướng không cho. Dược Cốc công khai bí mật Hồi Hồn Thảo; Ước tái lập ([EVT-116](../world/timeline.md)) với điều khoản chia ba Bách Thảo Nguyên | Tranh tài nguyên → liên minh |
 | CH-08 | Ôn Tố Tâm bỏ phiếu phá Cấm Ước ([EVT-122](../world/timeline.md)) vì món nợ ở Thanh Khê. Sau trận Chiêu Kinh, bà, Ôn Dư và Cầm Vân Khanh truy Trình Dĩ tới Mê Vụ Trạch và bắt sống hắn ([EVT-124](../world/timeline.md)); cuộc truy bắt làm lộ tổng đàn của Giáo. Bà nhận trách nhiệm về hắn trước Thập Nhị Minh | Phản bội; chứng cứ S3 |
 | CH-10 | Ôn Dư nhận chủ Thanh Mộc Châm ở tổng động viên 2001.02 và giữ vị trí D07 trong nghi thức; Dược Cốc lập trạm cứu thương lớn nhất chiến trường | Tân Ước |
 | Hậu truyện | Trình Dĩ bị giam ở Độc Đầm, chế giải dược cho nạn nhân Đoạt Hoàn để chuộc tội. Tông lập "Thanh Hà Y Đạo Hội" mở cho mọi tông | Tân Ước Kỷ |

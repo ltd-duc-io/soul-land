@@ -32,7 +32,7 @@ relations:
   - {to: CHR-405, kind: ally, note: "đối ứng của Ô Cốt Bà: quen nhau từ khi Ô Cốt Bà làm sứ giả thú ngữ của Cốc (thập niên 1950)"}
   - {to: CHR-108, kind: ally, note: "đối ứng của Khâu Bá: chưa từng gặp; bà cứu đứa trẻ mà ông chết để bảo vệ"}
 events: [EVT-105, EVT-106, EVT-114, EVT-116, EVT-126, EVT-127, EVT-128, EVT-129]
-chapters: [CH-01, CH-02, CH-05, CH-09, CH-10]
+chapters: [CH-01, CH-02, CH-05, CH-07, CH-09, CH-10]
 status_end: alive
 summary: "Tuyết Linh Miêu 32 000 năm, sứ giả phương bắc của Thú Đình; trao vòng hồn đầu tiên cho Tần Mặc và đổi lại 2 000 năm tu vi."
 ---
@@ -115,6 +115,7 @@ Bà đã từng nghe nhịp đập ấy một lần. Đêm Kiếp Hoàn Nguyên 
 - **CH-05:** tìm tới Tần Mặc ở Vạn Linh Cốc. Làm đặc sứ của Thương Ngô và cầu nối Hồn Ngữ ở Hội nghị Vạn Linh.
 - **EVT-114:** tại Thanh Khê, ngửi thấy mùi Phệ Hồn Trùng, đúng thứ mùi trên xác ở Sương Khẩu. Bằng chứng chỉ thẳng vào Giáo chứ không phải Dược Cốc.
 - **EVT-116:** đứng ra bảo lãnh cho phía loài người khi Ước được tái lập.
+- **CH-07:** theo Tần Mặc tới Vạn Tượng Thành nhưng ở lại khu rừng phía đông, vì trong thành người ta bán hồn hoàn; cứ ba đêm cậu ra gặp bà một lần.
 - **EVT-126:** giữ cửa Mộng Cảnh ở Thái Hằng Di Chỉ cùng Liệt và Sa Lâm, chặn cánh trái khi Tranh dẫn Hắc Y Vệ tới.
 - **EVT-127:** khi nhóm ra khỏi mộng, lao vào cản Lạc Kinh Hồng để mở đường cho Tần Mặc. Kinh Hồng Nhất Kiếm xuyên qua vai bà; bà phải đốt tu vi tự cứu (khoảng 4 000 năm), tụt xuống ≈R7-T1. Thương tích của bà khiến Thương Ngô quyết định đích thân dự trận chí cực.
 - **CH-10:** được Ôn Dư và Chiêu Nguyệt chữa đủ để tham chiến. Ở tổng động viên 2001.02, Linh Hựu trao Vạn Linh Ấn; Thương Ngô chấp thuận: "Không phải hài cốt. Là di vật." Bà giữ vị trí D05 trong nghi thức ([EVT-129](../../world/timeline.md)).
@@ -147,5 +148,6 @@ Sứ giả thường trú của Thú Đình tại Thập Nhị Hội ở Thiên 
 | CH-01 | Hoàn Ấn cho Tần Mặc | ≈R7-T4 → ≈R7-T3 tạm thời sau Hiến Hoàn (`realm_start` ghi mức trước Hiến Hoàn) |
 | CH-02 | Băng Tuyền Bí Cảnh | ≈R7-T4 |
 | CH-05 | Hội nghị Vạn Linh; tái lập Ước | ≈R7-T4 |
+| CH-07 | Canh ngoài Vạn Tượng Thành | ≈R7-T4 |
 | CH-09 | Trọng thương khi Tần Mặc bị bắt | ≈R7-T1 |
 | CH-10 | Được chữa; cầm Vạn Linh Ấn | ≈R7-T1 |

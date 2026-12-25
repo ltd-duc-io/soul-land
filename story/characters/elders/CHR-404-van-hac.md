@@ -153,5 +153,6 @@ Sống. Thoái chức Quốc sư sau lễ đăng cơ của Chiêu Nguyệt (HL 2
 | CH-01 | Gửi thư mật cho Chiêu Nguyệt |
 | CH-04 | Đưa Chiêu Nguyệt vào cung; chứng kiến bia cộng minh; biết Tể tướng nhắm Chiêu Thiên Ấn nhưng phải chờ chiếu mới được dời; đêm chính biến bỏ Thái Miếu để cứu nàng; dùng *Hạc Quy Thiên Ngoại* cứu nhóm khỏi chính biến |
 | CH-05 | Dưỡng thương ở Vạn Linh Cốc (tới 1999.06); không dự hội nghị |
+| (CH-06) | Khỏi thương; tháng 7 đưa Tần Mặc tới Vạn Tượng Thành rồi quay về với Chiêu Nguyệt |
 | CH-08 | Chỉ huy Chiêu Kinh chi chiến cùng Mạnh Hàn Sương |
 | CH-10 | Hạ Ách; trao nhận chủ Chiêu Thiên Ấn cho Chiêu Nguyệt |

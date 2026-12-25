@@ -83,7 +83,7 @@ Sinh trong dòng Mặc ở tầng sâu nhất Thiên Cơ Lâu. Lâu chủ đời
 - **1921 – Hồn Danh:** thôi diễn trước trận đại địa chấn Vạn Tượng 40 ngày, ép thành sơ tán 200 000 dân. Đột phá R9.
 - **1981:** Hắc Y của Giáo ám sát cha mẹ Tô Vấn, người dòng Mặc trong Lâu. Bà nhận nuôi cậu bé 7 tuổi và đổi họ để giấu.
 - **1993:** cài Tô Vấn vào Giáo dưới vỏ "kẻ buôn tin tham lam"; kế hai mang bắt đầu. Gốc của kế này là đêm địa chấn 1983 ([EVT-024](../../world/timeline.md)): bà đọc ra trên trận bàn rằng phong ấn vừa rò, nhưng không biết thứ gì còn đang chặn nó. Tai mắt của Lâu báo Giáo sai hai Tế Tự lên bắc mà chỉ một người trở về. Bà không dám báo cho các tông, vì muốn họ tin thì phải nói mình là ai. Muốn biết Giáo tìm gì ở Bắc Cương, bà cần một người ở bên trong.
-- **1998–2001:** xem Theo dõi theo chương. Tháng 7/1998, bà cho lệnh bài Lạc Nhật lên sàn đấu giá để xem ai trả giá; nghe Tô Vấn báo về Khâu Bá, bà hiểu người thứ hai năm 1983 đã tìm được thứ Giáo tìm. Tháng 10, bà cảnh báo các tông về chiếu thu cốt bằng giấy không ký tên.
+- **1998–2001:** xem Theo dõi theo chương. Tháng 7/1998, bà cho lệnh bài Lạc Nhật lên sàn đấu giá để xem ai trả giá; nghe Tô Vấn báo về Khâu Bá, bà hiểu người thứ hai năm 1983 đã tìm được thứ Giáo tìm. Tháng 10, bà cảnh báo các tông về chiếu thu cốt bằng giấy không ký tên. Cũng từ mùa đông ấy bà đoán Giáo sẽ nhắm vào Thủ Cốt Điện, mà tới tháng 8/1999 mới báo cho Huyền Thuẫn, vì nói sớm là phải nhận mình đọc được chữ Thái Hằng.
 
 ## 9. Võ hồn
 **MS-23 Thiên Cơ Tinh Bàn**: bàn đá tròn khắc chu thiên tinh tú, quay chậm trên lòng bàn tay. Cơ chế Thôi Diễn: dự đoán hành động đối thủ, né tránh, chỉ điểm yếu cho đồng đội. Bà hiếm khi ra đòn; bà làm cho đối thủ chỉ còn những nước đi sai.
@@ -132,7 +132,7 @@ Ngăn Hoàn Nguyên lặp lại, bằng mọi giá. Sau CH-07: đưa dòng Mặc
 
 ## 17. Bí mật
 1. **Thiên Cơ Lâu là chi sống sót của Thái Hằng**; bà và Tô Vấn mang họ Mặc (S7, [CH-07](../../main-story/chapter-07.md)).
-2. Bà thấy dấu hiệu bất thường ở Hàn Thất từ 1997 nhưng giữ hắn lại để làm kênh tin giả. Bà tính sai: hắn là kênh của Giáo, không phải của bà.
+2. Bà thấy dấu hiệu bất thường ở Hàn Thất từ 1997 nhưng giữ hắn lại để làm kênh tin giả. Tháng 8/1999, bà để hắn nghe rằng trận ở Trấn Nhạc Sơn sau rằm mới xong. Bà tính sai: vật liệu trận đi qua tay hắn, nên hắn đếm ra ngày thật và báo cho Giáo. Khi các trưởng lão nghi Tô Vấn, bà im, rồi nhận hết trước Thạch Kiên.
 3. Từ 1990, bà đã thấy trong thôi diễn một nhánh mà Thanh Hằng tự hy sinh ở vị trí D11, xác suất dưới 3%. Bà không nói với ai, và không tin nó cho tới khi nó xảy ra.
 4. **Kế hoạch cho D11 ở CH-10.** Liên minh có 11 cốt nếu giành lại D06 và D10; D11 nằm trong tay Vô Tướng. Bà lập hai phương án:
    - **Phương án A:** bà và Mặc Vấn giành Diệt Hồn Liêm ngay trên Cộng Minh Đài, đồng thời thuyết phục Vô Tướng bằng sự thật S10 (Hoàn Nguyên xóa mọi cá thể) mà Mặc Vấn mang từ Mộng Cảnh về. Nhánh 3% nằm trong phương án này: nếu Vô Tướng tin, chính bà ta sẽ đứng vào vị trí D11.
@@ -163,6 +163,6 @@ Sống. Chính bà đề nghị Thập Nhị Hội bầu người dẫn **luân 
 | Chương | Vai trò |
 |---|---|
 | [CH-02](../../main-story/chapter-02.md) | Treo Lâu Bảng đặc biệt công bố Hồn Triều |
-| [CH-07](../../main-story/chapter-07.md) | Dựng bẫy Trấn Nhạc Sơn và thất bại; kể sự thật Thái Hằng cho Tần Mặc, Tô Vấn, Thạch Kiên |
+| [CH-07](../../main-story/chapter-07.md) | Dựng bẫy Trấn Nhạc Sơn và thất bại; nhận lỗi với Thạch Kiên; nhận ra nhạc phổ trong tàn quyển; kể sự thật Thái Hằng cho Tần Mặc, Tô Vấn, Thạch Kiên |
 | [CH-08](../../main-story/chapter-08.md) | Trình "Thứ Tự Thập Nhị"; công khai gốc Thái Hằng; xin lỗi Huyền Thuẫn |
 | [CH-10](../../main-story/chapter-10.md) | Trao D08 cho Tô Vấn ở buổi tổng động viên tháng 2 (thiết kế Tân Ước); vào trận với Bát Môn Trận Kỳ; theo phương án A cùng Mặc Vấn nhắm vào D11 và cùng Linh Hựu cầm chân Vô Tướng |

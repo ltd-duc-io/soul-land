@@ -128,6 +128,7 @@ Giữ y đạo trung lập. Sau CH-08: chuộc lỗi cho Dược Cốc, và cứ
 1. **Hồi Hồn Thảo**, vị chính của Hồi Hồn Đan, thuốc làm dịu Hồn Phệ ([soul-rings §6.4](../../systems/soul-rings.md)), chỉ mọc trên đất có hồn thú ăn cỏ. Đây là lý do thật của việc Dược Cốc giành Bách Thảo Nguyên. Bà giấu Thú Đình suốt 24 năm làm Cốc chủ, rồi tự công khai ở CH-05.
 2. Bà biết chính quyết định từ chối của mình năm 1993 đã đẩy Trình Dĩ đi. Bà chưa từng nói điều đó với ai, kể cả Ôn Dư.
 3. Bệnh án "vỏ rỗng" HL 1003 trong Tàng Dược Các do bà đọc từ năm 1960, nhưng chưa từng liên hệ với Hồn Triều.
+4. Từ hội nghị Vạn Linh (1999.03) bà đã nghe Chiêu Nguyệt tố Trình Dĩ. Bà không tin, rồi nhận ra tín vật ở Thanh Khê thuộc lô cấp cho hắn. Bà gọi hắn về; Lệ Thừa Chu giữ hắn lại. Bà chờ có đường vào kinh để tự hỏi hắn.
 
 ## 18. Những biến cố quan trọng
 1975 kế vị · 1993 từ chối phá Ước · 1994 Trình Vi chết · 1999.03 Thanh Khê ([EVT-114](../../world/timeline.md)) · 1999.04 ký bổ ước ([EVT-116](../../world/timeline.md)) · 2000.01 bỏ phiếu phá Cấm Ước ([EVT-122](../../world/timeline.md)) · 2000.04 bắt sống Trình Dĩ ([EVT-124](../../world/timeline.md)), rồi nhận lỗi về hắn trước Thập Nhị Minh · 2001.02 trao D07 (tổng động viên).
@@ -153,6 +154,6 @@ Sống. Ở CH-10, bà dựng Cửu Diệp Hồi Sinh Trận ở hậu tuyến c
 ## Theo dõi theo chương
 | Chương | Vai trò |
 |---|---|
-| [CH-05](../../main-story/chapter-05.md) | Dự Hội nghị Vạn Linh; đề nghị chia vùng; cùng Ôn Dư chứng minh kim châm ở Thanh Khê là hàng giả; công khai Hồi Hồn Thảo |
+| [CH-05](../../main-story/chapter-05.md) | Dự Hội nghị Vạn Linh; đề nghị chia vùng; nghe lời tố Trình Dĩ mà chưa tin; cùng Ôn Dư chứng minh kim châm ở Thanh Khê là hàng giả; công khai Hồi Hồn Thảo |
 | [CH-08](../../main-story/chapter-08.md) | Bỏ phiếu phá Cấm Ước; truy tới Mê Vụ Trạch, khống chế Trình Dĩ; sau đó nhận trách nhiệm về hắn trước Thập Nhị Minh |
 | [CH-10](../../main-story/chapter-10.md) | Trao D07 cho Ôn Dư; dựng y trận ở hậu tuyến |

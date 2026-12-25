@@ -26,7 +26,7 @@ relations:
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: neutral, score: 0}
 events: [EVT-009, EVT-013, EVT-014, EVT-015, EVT-019, EVT-020, EVT-023, EVT-030, EVT-102, EVT-106, EVT-109, EVT-111, EVT-117, EVT-118, EVT-119, EVT-122, EVT-128, EVT-129, EVT-130]
-chapters: [CH-01, CH-02, CH-03, CH-04, CH-06, CH-08, CH-09, CH-10]
+chapters: [CH-01, CH-02, CH-03, CH-04, CH-06, CH-07, CH-08, CH-09, CH-10]
 summary: "Kiếm phái danh giá nhất Trung Nguyên, sống bằng danh dự – và giấu một lời vu oan 550 năm."
 ---
 
@@ -136,7 +136,8 @@ Kiếm Các là **vết nứt phản bội trong lòng phe chính thống**. M�
 | [CH-03](../main-story/chapter-03.md) | Ở Lạc Nhật Cổ Thành, đoàn Kiếm Các bị Hắc Y phục kích đúng lối rẽ riêng mà chỉ thư báo về hội đồng có ghi; chấp sự Viên Hữu Chính và 2 đệ tử chết. Thanh Y hiểu trong hội đồng có nội gián | Hoàn Nguyên Giáo, Đao Môn |
 | [CH-04](../main-story/chapter-04.md) | Thanh Y trình ba dấu vết đều chỉ về Kinh Hồng; Lạc Thiên Hành hỏi riêng em rồi bảo nàng giữ kín. Huyền Thuẫn giục cưới, ông xin hoãn. Ông từ chối khéo Chiếu Thập Nhị Quy Triều ([EVT-111](../world/timeline.md)) | Hoàng triều |
 | (giữa CH-04 – CH-05) | Tin đồn Kinh Hồng tung từ 1998.09 (thiếu tông chủ Đao Môn giết người Kiếm Các ở Lạc Nhật) lan rộng, Thanh Y không bác được vì Tranh đúng là kẻ chỉ huy; phe trưởng lão đòi trả thù | Đao Môn |
-| [CH-06](../main-story/chapter-06.md) | Hạ Hầu Trấn dẫn quân tới thách đấu. Thanh Y và Lâm Tiểu Mãn lẻn vào tầng chín Tàng Kiếm Lâu ([EVT-117](../world/timeline.md)). Trong lễ công bố bức thư ở Vấn Kiếm Đài, Kinh Hồng bỏ Phệ Hồn Trùng vào chén rượu thề của Các chủ rồi ra tay đoạt Thiên Phong Kiếm và thất bại ([EVT-118](../world/timeline.md)). Thiên Hành trọng thương; ở lễ đình chiến, ông ngồi trên cáng đọc to bức thư, cúi đầu tạ tội trước Hạ Hầu Trấn, rồi trao nhận chủ cho Thanh Y. **Kiếm – Đao đình chiến** ([EVT-119](../world/timeline.md)) | Đao Môn, Giáo |
+| [CH-06](../main-story/chapter-06.md) | Hạ Hầu Trấn dẫn quân tới thách đấu. Lần theo cuốn sổ kho Kinh Hồng giở mỗi đêm, Thanh Y và Lâm Tiểu Mãn lẻn vào tầng chín Tàng Kiếm Lâu ([EVT-117](../world/timeline.md)). Thiên Hành quyết công bố, và vẫn để em dâng rượu thề để cho em cơ hội cuối. Trong lễ công bố bức thư ở Vấn Kiếm Đài, Kinh Hồng bỏ Phệ Hồn Trùng vào chén rượu thề của Các chủ rồi ra tay đoạt Thiên Phong Kiếm và thất bại ([EVT-118](../world/timeline.md)). Thiên Hành trọng thương; ở lễ đình chiến, ông ngồi trên cáng đọc to bức thư, cúi đầu tạ tội trước Hạ Hầu Trấn, rồi trao nhận chủ cho Thanh Y. **Kiếm – Đao đình chiến** ([EVT-119](../world/timeline.md)) | Đao Môn, Giáo |
+| [CH-07](../main-story/chapter-07.md) | Kiếm Các báo các tông đồng minh rằng Kinh Hồng đã phản. Theo thư xin của Thạch Trấn Nhạc, Tề Nhạc dẫn hai mươi kiếm khách tới Trấn Nhạc Sơn, muộn một ngày vì Giáo tới sớm; họ ở lại giữ cửa bắc | Huyền Thuẫn |
 | [CH-08](../main-story/chapter-08.md) | Thanh Y thay mặt Kiếm Các bỏ phiếu phá Cấm Ước. Hôn ước Lạc – Thạch được hủy thuận tình | Mọi tông |
 | [CH-09](../main-story/chapter-09.md) | Phần phụ: Thanh Y chỉ huy phòng thủ Thiên Phong Sơn, diệt Lôi Vũ Ưng của phe Xích Vẫn | Giáo, phe Xích Vẫn |
 | [CH-10](../main-story/chapter-10.md) | Thiên Hành (trọng thương), Ninh Thu Thủy và Hạ Hầu Trấn vây Lạc Kinh Hồng; Kinh Hồng chết dưới đao Đao Môn. Thanh Y cầm D01 trong nghi thức. Hậu truyện: Thanh Y là Thiếu Các chủ, Ninh Thu Thủy nhiếp chính. Kiếm Các bãi bỏ điều luật "cấm giao du với Đao Môn" và mở lại tuyển đệ tử Hạ phẩm | [EVT-128](../world/timeline.md), [EVT-130](../world/timeline.md) |

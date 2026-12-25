@@ -78,7 +78,7 @@ Huyết thống trực hệ của tổ sư Thạch Thủ Chân, thị tộc đá
 - **1880:** kế vị Tông chủ, nhận chủ Huyền Quy Thuẫn. Tông chủ tiền nhiệm truyền cho ông bí mật năm 1003.
 - **1983:** đêm Bắc Cương Địa Chấn ([EVT-024](../../world/timeline.md)), ô vân thứ 13 trên mặt thuẫn nóng lên. Ông hiểu ngay: nút chặn dưới Vực vừa lung lay, như tổ tiên từng ngờ năm 1720. Nói ra là lộ chuyện năm 1003, nên ông chỉ ghi vào nhật ký và lặng lẽ tăng tuần thủ ở Cốt Sơn. **1990:** con trai ông, Thạch Lũy, chết trong một chuyến tuần thủ ấy khi chặn Cốt Ma.
 - **1994:** sắp đặt hôn ước giữa cháu nội Thạch Kiên và Lạc Thanh Y ([EVT-030](../../world/timeline.md)). Hồn Triều sắp tới, con trai đã mất, và ông biết một mình Huyền Thuẫn không giữ nổi cửa. Ông cần Kiếm Các đứng cùng, nhưng chỉ nói với Lạc Thiên Hành rằng "Cốt Sơn không yên". **1998:** từ khi Lâu Bảng báo chí cực, ông hai lần gửi thư giục cưới sớm; Thiên Hành xin hoãn.
-- **1999.09:** đồng ý cho Thiên Cơ Lâu dùng Trấn Nhạc Sơn làm bẫy, rồi tử trận khi bẫy bị lộ.
+- **1999.08:** ô vân thứ 13 lại nóng lên. Ông đồng ý cho Thiên Cơ Lâu dùng Trấn Nhạc Sơn làm bẫy, với điều kiện không ai bước qua cửa Thủ Cốt Điện, và lặng lẽ xin Kiếm Các hai mươi tay kiếm. **1999.09:** tử trận khi bẫy bị lộ.
 
 ## 9. Võ hồn
 **MS-21 Trấn Nhạc Thạch Quy**: rùa đá khổng lồ mang hình núi trên lưng, nhập thân thành giáp đá. Cơ chế Phản Chấn: đỡ đòn, khiêu khích, dội sát thương về kẻ tấn công. Đối thủ càng mạnh, ông càng nguy hiểm.
@@ -134,7 +134,7 @@ Giữ cửa Cốt Sơn và giữ bí mật năm 1003 cho tới khi tìm được
 Cả đời ông là người giữ: giữ cửa, giữ thuẫn, giữ bí mật. Chỉ ở giây phút cuối, ông chọn buông điều cuối cùng: kể sự thật cho cháu và dặn "đừng giấu nữa".
 
 ## 20. Kết cục
-Tử trận đêm 12 tháng 9 HL 1999, ba ngày trước đêm rằm mà cái bẫy chờ sẵn, đứng chắn cửa Thủ Cốt Điện sau nửa đêm giao chiến với Vô Tướng có Ách trợ chiến. Ông chết đứng, thân hóa đá ngay trước ngưỡng cửa. Huyền Quy Thuẫn và thạch bản bị cướp. Lời trăng trối với Thạch Kiên gồm hai phần. Phần thứ nhất là di mệnh, nói trước mặt Tô Vấn: *"Huyền Quy Thuẫn từ nay là của cháu. Ở đâu cháu chạm được vào nó, nó sẽ nhận cháu."* Phần thứ hai là bí mật năm 1003 và lời dặn: *"Đừng giấu nữa. Chúng ta đã giấu đủ lâu."*
+Tử trận đêm 12 tháng 9 HL 1999, ba ngày trước đêm rằm mà cái bẫy chờ sẵn, đứng chắn cửa Thủ Cốt Điện sau nửa đêm giao chiến với Vô Tướng có Ách trợ chiến. Kiệt lực, ông đánh sập cửa ngoài để có một tuần trà nói chuyện với cháu, rồi chết đứng, thân hóa đá ngay trước ngưỡng cửa. Huyền Quy Thuẫn và thạch bản bị cướp. Lời trăng trối với Thạch Kiên gồm hai phần. Phần thứ nhất là di mệnh, nói trước mặt Tô Vấn: *"Huyền Quy Thuẫn từ nay là của cháu. Ở đâu cháu chạm được vào nó, nó sẽ nhận cháu."* Phần thứ hai là bí mật năm 1003 và lời dặn: *"Đừng giấu nữa. Chúng ta đã giấu đủ lâu."*
 
 ---
 

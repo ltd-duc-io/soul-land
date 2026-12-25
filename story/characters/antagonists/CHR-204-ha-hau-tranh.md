@@ -56,7 +56,7 @@ summary: "Trưởng tử Đao Môn biết tổ tiên mình bị vu oan, căm gh�
 | Kết cục | Chết tại Thái Hằng Di Chỉ (HL 2000.10), che cho Hạ Hầu Liệt |
 
 ## 2. Tên và danh xưng
-Hạ Hầu Tranh, tự Bá Hùng. Trong Giáo mang mật danh **"Huyết Hùng"**. Đệ tử Đao Môn từng gọi "đại sư huynh"; sau khi hắn phản môn, các trưởng lão đòi xóa tên hắn, nhưng cha hắn chỉ ghi dấu "chờ xử" cạnh tên trong sổ môn ([SEC-02 §7](../../factions/SEC-02-huyet-nham-dao-mon.md)).
+Hạ Hầu Tranh, tự Bá Hùng. Trong Giáo mang mật danh **"Huyết Hùng"**. Đệ tử Đao Môn từng gọi "đại sư huynh"; sau khi hắn phản môn, các trưởng lão đòi xóa tên hắn, nhưng cha hắn chỉ ghi dấu "chờ xử" cạnh tên trong sổ môn, tới lễ đình chiến 1999.07 mới tự tay gạch ([SEC-02 §7](../../factions/SEC-02-huyet-nham-dao-mon.md)).
 
 ## 3. Tuổi
 35 (sinh HL 1963).
@@ -140,6 +140,7 @@ Xóa bỏ thế giới đã vu oan và lưu đày Đao Môn. Bên dưới: đư�
 ## 19. Quá trình phát triển
 Người anh tốt → kẻ phản môn đầy lý tưởng → kẻ đồng lõa bị Hồn Phệ ăn mòn → giây phút tỉnh táo cuối cùng. Ở CH-06 (1999.07), khi bức thư Hạ Hầu Viêm được công bố và Kiếm Các tạ tội, mục tiêu bề mặt của hắn sụp đổ: bất công đã được sửa **mà không cần Hoàn Nguyên**. Vậy vì sao hắn vẫn theo Giáo đánh Huyền Thuẫn hai tháng sau?
 - **Đoạt Hoàn đã có từ 1999.06.** Hắn đã phế võ hồn một mật thám vô tội. Với Đao Môn, đó là tội chết; minh oan cho Hạ Hầu Viêm không xóa được tội của chính hắn.
+- **Cái tên đã bị gạch.** Cũng ở lễ ấy, cha hắn gạch tên hắn khỏi sổ môn vì ba mạng người ở Lạc Nhật. Đao Môn được minh oan, và trong Đao Môn không còn chỗ cho hắn.
 - **Hồn Phệ và trùng mẹ.** Hồn Phệ làm chấp niệm của hắn cứng lại thay vì lắng xuống, còn trùng mẹ của Ách khiến việc rời Giáo đồng nghĩa với chết.
 - **Chấp niệm về mẹ.** Mẹ hắn chết năm 1970, khi hắn 7 tuổi, trong một nhiệm vụ đánh thuê ở Xích Sa mà Đao Môn chỉ phải nhận vì bị lưu đày khỏi Trung Nguyên. Lời tạ tội của Kiếm Các không trả lại bà. Hắn tự nhủ: "Họ xin lỗi Hạ Hầu Viêm. Ai xin lỗi mẹ ta?" Vô Tướng nuôi đúng câu hỏi ấy.
 

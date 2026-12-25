@@ -143,5 +143,5 @@ Sống. Nhiếp chính Kiếm Các trong Tân Ước Kỷ, mở rộng tuyển �
 | Chương | Vai trò |
 |---|---|
 | CH-01 | Giám sát thí luyện, nhận tin kiếm đấu của Thanh Y bị tôi lạnh có chủ ý |
-| CH-06 | Xác nhận hộp niêm phong; làm chứng; cùng Cốt Đà vây Kinh Hồng |
+| CH-06 | Xác nhận hộp niêm phong; làm chứng; đứng canh sau lưng Kinh Hồng ở lễ; cùng Cốt Đà vây hắn |
 | CH-10 | Đối đầu Kinh Hồng ở rìa Vực, giữ chân cho Hạ Hầu Trấn ra đòn; hậu truyện: nhiếp chính |

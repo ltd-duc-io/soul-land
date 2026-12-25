@@ -27,7 +27,7 @@ relations:
   - {to: FAC-03, kind: territorial, score: -30, note: "Vi phạm vùng săn"}
 prehistory_events: [EVT-008, EVT-013, EVT-014, EVT-015]
 events: [EVT-018, EVT-019, EVT-020, EVT-021, EVT-026, EVT-027, EVT-104, EVT-111, EVT-113, EVT-123, EVT-128, EVT-129, EVT-130]
-chapters: [CH-01, CH-02, CH-04, CH-05, CH-08, CH-10]
+chapters: [CH-01, CH-02, CH-04, CH-05, CH-06, CH-08, CH-10]
 summary: "Hoàng triều thống trị Trung Nguyên và Bắc Cương, kiểm soát tông môn bằng Sắc Phong; bị chính Tể tướng của mình bán cho Hoàn Nguyên Giáo."
 ---
 
@@ -155,6 +155,7 @@ Hoàng triều là **vết nứt chính trị** của cốt truyện. Chính bi�
 |---|---|---|
 | CH-01 | Sát thủ của Tể tướng, giả làm thợ săn, truy lùng Chiêu Nguyệt tại Vạn Linh Cốc ([EVT-104](../world/timeline.md)). Linh Hựu báo tin hoàng đế, mắc bệnh lạ từ năm trước, đã trở nặng; thư mật của Vân Hạc hẹn nàng tới Vạn Tượng Thành | Mở tuyến Chiêu Nguyệt |
 | CH-04 | Chiếu "Thập Nhị Quy Triều" ([EVT-111](../world/timeline.md)) đòi các tông nộp thần binh về kinh. Chiêu Nguyệt bí mật vào cung. Tần Mặc cộng minh Diêu Quang Bia. Hoàng đế băng hà; Lệ Thừa Chu chính biến, lập ấu chúa Tiêu Diễn, vu tội Chiêu Nguyệt ([EVT-113](../world/timeline.md)) | TP2, TP3 |
+| CH-05 – CH-06 | Lệ Thừa Chu treo thưởng công chúa khắp Vân Trạch nhưng bị Ước chặn ngoài Mãng Hoang; giữ Trình Dĩ ở kinh; mở đường cho Đao Môn lên Thiên Phong Sơn; khi hai tông đình chiến, ra cáo thị gọi lá thư Hạ Hầu Viêm là đồ giả ([EVT-119](../world/timeline.md)) | Truy nã; Kiếm – Đao |
 | CH-08 | Liên quân Thương Tông, Huyền Âm Các và Vân Hạc theo Chiêu Nguyệt đánh chiếm lại Chiêu Kinh ([EVT-123](../world/timeline.md)). Lệ Thừa Chu bị bắt. Chiêu Nguyệt làm nhiếp chính, công bố hồ sơ năm 1450 và minh oan cho Đao Môn | Phục quốc; Kiếm – Đao |
 | CH-10 | Chiêu Nguyệt nhận chủ Chiêu Thiên Ấn (Vân Hạc trao). Sau nghi thức, bà bãi bỏ Sắc Phong ([EVT-130](../world/timeline.md)) | Tân Ước |
 | Hậu truyện | Nữ đế Chiêu Nguyệt; Lệ Thừa Chu lưu đày lao dịch ở Bắc Cương; ấu chúa Tiêu Diễn được nuôi dạy như một thân vương | Tân Ước Kỷ |

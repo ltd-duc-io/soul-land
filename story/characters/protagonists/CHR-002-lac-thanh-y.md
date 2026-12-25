@@ -142,9 +142,9 @@ Thiên Phong Kiếm Các. Cô là hiện thân của giá trị "danh dự, ki�
 - **EVT-102:** thắng Vấn Kiếm Đài dù bị phá hoại.
 - **EVT-106:** dẫn đội Kiếm Các tới rìa Lạc Nhật Cổ Thành vừa lộ ra, nhưng không vào được vì thiếu lệnh bài mặt trời khuyết.
 - **EVT-109:** ở Lạc Nhật, đội Kiếm Các bị Hắc Y phục kích đúng tuyến đường bí mật; chấp sự Viên Hữu Chính và 2 đệ tử Kiếm Các chết. Lối rẽ ấy chỉ cô, Viên Hữu Chính và hội đồng trưởng lão biết, nên cô nhận ra có nội gián.
-- **EVT-117:** cùng Lâm Tiểu Mãn tìm thấy thư của Hạ Hầu Viêm và lời thú tội của Lạc Kinh Vân trong Tàng Kiếm Lâu.
-- **EVT-118:** Kinh Hồng đoạt kiếm. Cha cô trọng thương; Lâm Tiểu Mãn chặn Hắc Y Vệ định bắt cô làm con tin.
-- **EVT-119:** tại lễ đình chiến, cha cô ngồi cáng đọc to bức thư cô tìm được và cúi đầu tạ tội thay tổ tiên trước Hạ Hầu Trấn. Đình chiến. Cha trao nhận chủ Thiên Phong Kiếm cho cô.
+- **EVT-117:** lần theo dòng sổ kho chú cô giở mỗi đêm, tưởng sẽ gặp thư từ với Giáo, cùng Lâm Tiểu Mãn tìm thấy thư của Hạ Hầu Viêm và lời thú tội của Lạc Kinh Vân trong Tàng Kiếm Lâu.
+- **EVT-118:** cô xin cha đừng để chú lại gần, cha chỉ chịu cho Ninh Thu Thủy đứng sau lưng ông ta. Kinh Hồng đoạt kiếm. Cha cô trọng thương; Lâm Tiểu Mãn chặn Hắc Y Vệ định bắt cô làm con tin.
+- **EVT-119:** tại lễ đình chiến, cha cô ngồi cáng đọc to bức thư cô tìm được và cúi đầu tạ tội thay tổ tiên trước Hạ Hầu Trấn. Cô cùng Liệt và Sa Lâm làm chứng về trận Lạc Nhật. Đình chiến. Cha trao nhận chủ Thiên Phong Kiếm cho cô.
 - **EVT-122:** đại diện Kiếm Các bỏ phiếu phá Cấm Ước; hủy hôn với Thạch Kiên.
 - **EVT-129:** cầm D01 trong nghi thức Tân Ước.
 
@@ -177,9 +177,9 @@ Thiếu Các chủ dưới sự nhiếp chính của Ninh Thu Thủy cho đến 
 | CH-02 | Ở Vạn Tượng Thành, đụng độ Liệt; chiến đấu cùng nhóm ở đấu giá | R3-T7 |
 | CH-03 | Mất đồng môn ở Lạc Nhật; giữ nửa tàn quyển | R3-T8 |
 | CH-04 | Phần phụ: về Thiên Phong Sơn trình cha ba dấu vết đều chỉ về chú; cha hỏi riêng em rồi bảo cô giữ kín, nên cô quyết tự tìm chứng cứ. Cha từ chối Chiếu Thập Nhị Quy Triều | R3-T8 |
-| CH-05 | Phần phụ: ở lại Thiên Phong Sơn, theo dõi Lạc Kinh Hồng khi tin đồn Lạc Nhật lan rộng | R3-T9 |
+| CH-05 | Phần phụ: ở lại Thiên Phong Sơn, theo dõi Lạc Kinh Hồng, chép được dòng sổ kho về chiếc hộp ở tầng chín | R3-T9 |
 | CH-06 | Bức thư, Kinh Hồng phản, nhận chủ D01, đình chiến | R4-T2 |
-| CH-07 | Phần phụ: ổn định Kiếm Các; Ninh Thu Thủy luyện cho nàng chế độ Cộng Minh của D01 | R4-T3 |
+| CH-07 | Phần phụ: ổn định Kiếm Các; Ninh Thu Thủy luyện cho nàng chế độ Cộng Minh của D01; cử Tề Nhạc đi giúp Huyền Thuẫn, tới muộn một ngày | R4-T3 |
 | CH-08 | Đại diện Kiếm Các tại Hội Nghị; hủy hôn | R4-T4 |
 | CH-09 | Phần phụ: chỉ huy phòng thủ Thiên Phong Sơn, diệt Lôi Vũ Ưng (cất hồn hoàn) | R4-T6 |
 | CH-10 | Giành D10 cùng Chiêu Nguyệt; cắt xích giải cứu Tần Mặc; cầm D01 | R4-T8 |
