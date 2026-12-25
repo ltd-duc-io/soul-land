@@ -48,7 +48,7 @@ Một người trẻ có thiên phú hiếm được thế giới chú ý. Thiê
 
 ## 6. Ví dụ kịch bản
 **Canon:** [Lạc Thanh Y](../../characters/protagonists/CHR-002-lac-thanh-y.md) thắng thí luyện kế vị ([EVT-102](../../world/timeline.md)) và lên Lâu Bảng là một thể hiện kịch bản của WE-04.
-**Động (HL 2003):** cô bé 6 tuổi ở Sương Khẩu (LOC-02, đã tái thiết) thức tỉnh **Băng Liên** Cực phẩm, Hồn Căn Tuyệt, trước bản sao Diêu Quang Bia mà [Hà Bà](../../characters/npcs/CHR-603-ha-ba.md) trông coi. SEC-03 có quyền ưu tiên vì là bảo hộ của làng; SEC-07 và SEC-09 cũng gửi sứ giả. Nếu người chơi từng cứu làng ở CH-01, gia đình cô bé ưu tiên tông của người chơi.
+**Động (HL 2003):** cô bé 6 tuổi ở Sương Khẩu (LOC-02, đã tái thiết) thức tỉnh **Băng Liên** Cực phẩm, Hồn Căn Tuyệt, trước bản sao Diêu Quang Bia mà [Hà Bà](../../characters/npcs/CHR-603-ha-ba.md) trông coi. Đêm thảm sát 1998.03 ([EVT-101](../../world/timeline.md)) cô mới khoảng một tuổi. Hắc Y Vệ lục tới tận nôi rồi bỏ đi, vì Giáo có luật không giết trẻ dưới sáu tuổi ([FAC-02 §14](../../factions/FAC-02-hoan-nguyen-giao.md)). Cô là đứa trẻ đầu tiên của đêm ấy tới tuổi đứng trước bia, và Hà Bà hỏi cô đúng câu bà từng hỏi Tần Mặc. SEC-03 có quyền ưu tiên vì là bảo hộ của làng; SEC-07 và SEC-09 cũng gửi sứ giả. Nếu người chơi từng cứu làng ở CH-01, gia đình cô bé ưu tiên tông của người chơi.
 
 ## 7. Ràng buộc
 - Thiên tài vẫn tuân tốc độ tu luyện và quan ải; nhanh hơn trung bình 30–40% là trần thực tế ([cultivation-realms §2](../../systems/cultivation-realms.md)).

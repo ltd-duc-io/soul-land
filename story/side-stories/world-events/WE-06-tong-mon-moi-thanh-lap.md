@@ -45,7 +45,7 @@ Một tông môn mới xuất hiện và phải tìm chỗ đứng. Tông của 
 
 ## 6. Ví dụ kịch bản
 **Canon:** Phá Quân Thương Tông được phong lập sau Bắc Cương Băng Kiếp ([EVT-021](../../world/timeline.md)). Tân Ước ([EVT-130](../../world/timeline.md)) mở làn sóng lập tông vì thay Sắc Phong bằng Thập Nhị Hội.
-**Động (HL 2003):** cựu đệ tử chân truyền Kiếm Các xuất sư, lập "Lưu Vân Kiếm Phái" ở Ngọa Long Lĩnh với profile S01 cải biên. SEC-01 gửi lễ vật (Xuất Sư); tông người chơi lân cận có thể kết minh hoặc cạnh tranh Linh Mạch.
+**Động (HL 2003):** người được Kiếm Các cử trông Thạch Lâm Kiếm Trủng từ năm trước ([WE-01 §7](WE-01-bi-canh-xuat-hien.md)), một cựu đệ tử chân truyền, xin xuất sư để ở lại hẳn bên mộ. Dân quanh đồi bị thổ phỉ quấy nhiễu tìm tới xin học kiếm, và ông lập "Lưu Vân Kiếm Phái" ở Ngọa Long Lĩnh với profile S01 cải biên. Trước Tân Ước ông sẽ phải xin Sắc Phong của triều đình; nay chỉ cần Kiếm Các đứng ra bảo lãnh trước Thập Nhị Hội. SEC-01 gửi lễ vật (Xuất Sư); tông người chơi lân cận có thể kết minh hoặc cạnh tranh Linh Mạch.
 
 ## 7. Ràng buộc
 - Mọi tông mới phải có profile binh khí hợp lệ (như §3) và không trùng tên/biểu tượng.

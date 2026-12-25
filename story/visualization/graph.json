@@ -1,6 +1,6 @@
 {
  "stats": {
-  "generated": "2026-12-25T09:04:35.378Z",
+  "generated": "2026-12-25T09:16:13.086Z",
   "nodes": 190,
   "edges": 1951,
   "byType": {
@@ -1199,7 +1199,7 @@
    "name": "Phản bội",
    "file": "side-stories/world-events/WE-09-phan-boi.md",
    "category": "politics",
-   "trigger": "NPC đệ tử hoặc trưởng lão vào nhánh Phản bội theo đúng điều kiện ở disciple-management §5 (đệ tử) và §7.3 (trưởng lão), HOẶC đủ điều kiện đảo chính nội bộ hay người giữ Nguyên Cốt bỏ tông (§2), HOẶC đồng minh phá hiệp ước, HOẶC FAC-02 cài gián điệp (trước Tân Ước)",
+   "trigger": "NPC đệ tử hoặc trưởng lão vào nhánh Phản bội theo đúng điều kiện ở disciple-management §5 (đệ tử) và §7.3 (trưởng lão), HOẶC đủ điều kiện đảo chính nội bộ hay người giữ Nguyên Cốt bỏ tông (§2), HOẶC đồng minh phá hiệp ước, HOẶC FAC-02 cài gián điệp (trước Tân Ước), HOẶC tàn dư Giáo mạo danh một tông để mua chuộc (sau Tân Ước)",
    "degree": 17
   },
   {

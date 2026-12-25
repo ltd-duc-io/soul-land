@@ -48,7 +48,7 @@ Một binh khí cổ, một nguyên liệu hiếm hoặc một điểm Triều T
 - Tin đồn "Nguyên Cốt thứ 13" làm quan hệ của bên bị lừa với bên tung tin −20 khi vỡ lở.
 
 ## 6. Ví dụ kịch bản
-Năm HL 2002, thợ mỏ Tinh Thiết Khoáng Mạch (LOC-27) đào trúng **"Liệt Diễm Trường Đao"**, đao Thánh-2 của một đội trưởng Đao Môn thời Huyết Sa (HL 1450), cùng một mảnh giáp khắc chữ Hạ Hầu. SEC-02 coi là thánh vật; SEC-04 viện quyền khai thác. Người chơi có thể: (a) trao cho SEC-02, mở sự kiện tưởng niệm Hạ Hầu Viêm ([CHR-705](../../characters/historical/CHR-705-ha-hau-viem.md)); (b) bán cho SEC-04; (c) giữ cho mình (Tư khí, cả hai tông −10).
+Năm HL 2002, thợ mỏ Tinh Thiết Khoáng Mạch (LOC-27) đào trúng **"Liệt Diễm Trường Đao"**, đao Thánh-2 của Đao Môn, cùng một mảnh giáp khắc chữ Hạ Hầu và một bộ xương ngồi quay mặt ra cửa hang. Đó là một đội trưởng từng theo Hạ Hầu Viêm ([CHR-705](../../characters/historical/CHR-705-ha-hau-viem.md)). Năm 1451, trên đường lưu vong, ông ở lại một mình chặn quân truy sát của triều đình cho đoàn người đi tiếp. Không ai trong đoàn biết ông sống hay chết, nên Bia Lưu Đày không có tên ông. SEC-02 coi thanh đao là thánh vật; SEC-04 viện quyền khai thác. Người chơi có thể: (a) trao cho SEC-02, và ở Lễ Khắc Bia năm ấy Cốt Đà cho khắc thêm một cái tên sau 312 tên cũ, với dấu "đoạn hậu"; (b) bán cho SEC-04; (c) giữ cho mình (Tư khí, cả hai tông −10).
 
 ## 7. Ràng buộc cân bằng
 - **Tuyệt đối không tạo Nguyên Cốt mới** và không trao Nguyên Cốt làm phần thưởng.

@@ -53,7 +53,7 @@ Một thế lực chấm dứt tồn tại. Đây là sự kiện `major` trong 
 
 ## 6. Ví dụ kịch bản
 **Canon:** Thảm sát Sương Khẩu ([EVT-101](../../world/timeline.md)) là phiên bản cấp làng: hai phần ba dân chết, một phần người sống sót về Thiết Bích Quan, số còn lại cùng Hà Bà dựng lại làng thành tiền đồn.
-**Động (HL 2005):** "Hắc Phong Trại", một Dã Tông trên Ngọa Long Lĩnh chuyên cướp đoàn buôn, bị liên quân Vân Trạch tiêu diệt. Người chơi có thể cứu đám đệ tử trẻ bị ép theo trại (Gắn bó cao), hoặc phát hiện trại từng là chân rết của tàn dư Hoàn Nguyên Giáo (mở WE-10).
+**Động (HL 2005):** "Hắc Phong Trại", một Dã Tông trên Ngọa Long Lĩnh chuyên cướp đoàn buôn, bị liên quân Vân Trạch tiêu diệt. Trại vốn là đám thổ phỉ hụt mộ kiếm năm 2002 ([WE-01 §7](WE-01-bi-canh-xuat-hien.md)). Chúng lớn nhanh vì có kẻ lạ cho tiền và dạy công pháp, đổi lại trại phải cất giúp mấy rương sổ sách. Người chơi có thể cứu đám đệ tử trẻ bị ép theo trại (Gắn bó cao), hoặc lần ra kẻ lạ ấy là tàn dư Hoàn Nguyên Giáo, và các rương là sổ sách của một phân đàn cũ (mở WE-10).
 
 ## 7. Ràng buộc
 - **Khóa vĩnh viễn (sau Tân Ước):** thế lực giữ Nguyên Cốt không thể bị tiêu diệt bằng chiến tranh; nếu tự sụp đổ thì cốt về Thập Nhị Hội ([divine-weapons §5.1](../../systems/divine-weapons.md)).

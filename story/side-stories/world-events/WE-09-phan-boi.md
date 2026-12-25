@@ -3,7 +3,7 @@ id: WE-09
 type: world-event
 name: "Phản bội"
 category: politics
-trigger: "NPC đệ tử hoặc trưởng lão vào nhánh Phản bội theo đúng điều kiện ở disciple-management §5 (đệ tử) và §7.3 (trưởng lão), HOẶC đủ điều kiện đảo chính nội bộ hay người giữ Nguyên Cốt bỏ tông (§2), HOẶC đồng minh phá hiệp ước, HOẶC FAC-02 cài gián điệp (trước Tân Ước)"
+trigger: "NPC đệ tử hoặc trưởng lão vào nhánh Phản bội theo đúng điều kiện ở disciple-management §5 (đệ tử) và §7.3 (trưởng lão), HOẶC đủ điều kiện đảo chính nội bộ hay người giữ Nguyên Cốt bỏ tông (§2), HOẶC đồng minh phá hiệp ước, HOẶC FAC-02 cài gián điệp (trước Tân Ước), HOẶC tàn dư Giáo mạo danh một tông để mua chuộc (sau Tân Ước)"
 frequency: "Mỗi tick, NPC đủ điều kiện: 3%; nếu thế lực đối địch chủ động mua chuộc: 8%; trước Tân Ước FAC-02 có 1 hành động 'cài người' mỗi 6 tick"
 factions: [FAC-02, SEC-01, SEC-02, SEC-07, SEC-08, FAC-01, FAC-03]
 locations: [LOC-06, LOC-10, LOC-18, LOC-05, LOC-13]
@@ -15,6 +15,8 @@ chapters: [CH-01, CH-04, CH-05, CH-06, CH-07]
 
 ## 1. Mô tả
 Một người hoặc một thế lực quay lưng: đệ tử Phản Tông, trưởng lão bán tin, đồng minh xé hiệp ước. Phản bội là nguồn chính của cớ chiến và thù hận nhiều thế hệ. Trong cốt truyện chính, phản bội là chủ đề lặp lại (EVT-028, EVT-113, EVT-115, EVT-118, EVT-120).
+
+**Tàn dư Hoàn Nguyên Giáo (sau Tân Ước).** Phần lớn tín đồ đã tan rã. Một nhóm nhỏ không chịu tin rằng Giáo chủ tự bước vào ô Diệt Hồn Liêm; với họ, liên minh đã hại bà rồi bịa ra câu chuyện ấy ([CH-10](../../main-story/chapter-10.md)). Họ không còn Nguyên Cốt, không còn cường giả, và kỳ triều sau còn cách gần một nghìn năm. Việc duy nhất họ làm được là khiến mười hai bên thôi tin nhau, để tới kỳ ấy không còn đủ người cùng ngân cốt. Vì vậy họ không tự xưng tên: họ nuôi thổ phỉ ([WE-05 §6](WE-05-the-luc-bi-tieu-diet.md)), giết người rồi đổ cho tông khác ([WE-07 §6](WE-07-chien-tranh-the-luc.md)), và mượn danh tông này đi mua người của tông kia (§6).
 
 ## 2. Các dạng
 | Dạng | Điều kiện | Hệ quả trực tiếp |
@@ -49,7 +51,7 @@ Một người hoặc một thế lực quay lưng: đệ tử Phản Tông, tr�
 
 ## 6. Ví dụ kịch bản
 **Canon:** [Hạ Hầu Tranh](../../characters/antagonists/CHR-204-ha-hau-tranh.md) phản môn ([EVT-028](../../world/timeline.md)); Xích Vẫn phản Thú Đình ([EVT-115](../../world/timeline.md)); [Lạc Kinh Hồng](../../characters/antagonists/CHR-203-lac-kinh-hong.md) đoạt kiếm ([EVT-118](../../world/timeline.md)); [Trình Dĩ](../../characters/disciples/CHR-504-trinh-di.md) bỏ Thanh Hà Dược Cốc theo Giáo; Hàn Thất, Chấn Tọa Thiên Cơ Lâu, bán tin cho Giáo ([EVT-120](../../world/timeline.md)).
-**Động (HL 2007):** một trưởng lão Tàng Kinh của tông người chơi (Tham vọng 80, Quan hệ với tông chủ −35, mục tiêu "Tri thức") bị Huyền Âm Các hứa cho xem bí truyền âm luật đổi lấy bí truyền của tông. Dấu hiệu: hay rời tông vào ban đêm, Trung thành tụt 4 điểm mỗi tháng. Người chơi có thể chặn, cảm hóa bằng cách mua tài liệu tương đương, hoặc dùng y làm kênh tin giả.
+**Động (HL 2007):** một trưởng lão Tàng Kinh của tông người chơi (Tham vọng 80, Quan hệ với tông chủ −35, mục tiêu "Tri thức") được một người tự xưng là sứ giả Huyền Âm Các hứa cho xem bí truyền âm luật, đổi lấy bí truyền của tông. Người ấy thật ra là tàn dư Hoàn Nguyên Giáo (§1). Mấy trang âm luật y đưa ra làm tin chỉ chép từ lớp dạy Âm Quyển mà Huyền Âm Các mở cho mọi tông. Nếu vụ mua bán vỡ lở, người chơi sẽ quay sang thù Huyền Âm Các, đúng điều Giáo muốn. Dấu hiệu: vị trưởng lão hay rời tông vào ban đêm, Trung thành tụt 4 điểm mỗi tháng. Người chơi có thể chặn, cảm hóa bằng cách mua tài liệu tương đương, hoặc dùng y làm kênh tin giả. Đem mấy trang ấy hỏi [Tịch Dao](../../characters/leaders/CHR-309-tich-dao.md) hay [Cầm Vân Khanh](../../characters/supporting/CHR-104-cam-van-khanh.md) thì trò mạo danh lộ ngay, và Huyền Âm Các cùng người chơi giăng bẫy bắt kẻ đưa tin.
 
 ## 7. Ràng buộc
 - Phản bội không tước Lớp 1 (cảnh giới, hồn hoàn). Bí truyền chỉ bị xóa khi thua người thi hành "Phế Pháp".

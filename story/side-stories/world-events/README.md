@@ -55,6 +55,7 @@ Mỗi thế lực có **hai mục tiêu có trọng số**; bảng dưới là n
 | Giữ hòa âm | Liên minh mềm, biểu diễn cung đình | SEC-09 |
 | Tập quyền (trước Tân Ước) / củng cố ngai vàng (sau Tân Ước) | Trước: siết Sắc Phong, thu thuế, chiêu mộ tông. Sau: vận động phiếu ở Thập Nhị Hội, giao thương, liên hôn | FAC-01 |
 | Hoàn Nguyên | Thu thập Nguyên Cốt, gài nội gián, dụ dỗ kẻ bất mãn | FAC-02 (trước Tân Ước) |
+| Chia rẽ Thập Nhị Hội | Nuôi thổ phỉ, giết người rồi đổ cho tông khác, mạo danh để mua chuộc ([WE-09 §1](WE-09-phan-boi.md)) | Tàn dư FAC-02 (sau Tân Ước); chỉ là nhóm nhỏ, không có cấp tông |
 | Chinh phạt | Tuyên chiến, buộc làm chư hầu, cướp người | Tông NPC mới và tông người chơi tự quản có tôn chỉ Chinh Phạt |
 | Giữ hòa bình | Bỏ phiếu phủ quyết, gửi sứ giả hòa giải | Thập Nhị Hội (sau Tân Ước) |
 | Phe chủ chiến hồn thú | Vượt ranh giới, trả thù săn trộm | FAC-03 (phe Xích Vẫn, trước EVT-115) |

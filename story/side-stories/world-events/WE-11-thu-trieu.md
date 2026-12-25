@@ -62,7 +62,7 @@ Tông lập ở Bắc Cương hoang dã ([sect-founding §2.2](../../player-prog
 
 ## 7. Ví dụ kịch bản
 **Canon:** Bắc Cương Băng Kiếp ([EVT-020](../../world/timeline.md)) là Đại triều HL 1720 (do phong ấn rò rỉ, không phải chí cực), dẫn tới việc lập Phá Quân Thương Tông. CH-05 – CH-07: thú triều băng nhỏ do Hồn Triều dâng giữ chân SEC-03 ở Thiết Bích Quan. Xích Vẫn kích động hồn thú ở Thanh Khê ([EVT-114](../../world/timeline.md), [EVT-115](../../world/timeline.md)).
-**Động (Hồn Triều kỳ sau, chí cực ≈ HL 2999, tức ≈ 1 000 ± 5 năm sau HL 2001.03, [world-rules §1.2](../../world/world-rules.md)):** Đại triều ở Hồn Hải (LOC-25), đầu đàn là một hải thú 12 vạn năm. Thập Nhị Hội phân công các tông; tông người chơi Thượng Tông được giao giữ một đoạn bờ. Đây cũng là cách thế giới tự kiểm tra bộ Tân Ước.
+**Động (Hồn Triều kỳ sau, chí cực ≈ HL 2999, tức ≈ 1 000 ± 5 năm sau HL 2001.03, [world-rules §1.2](../../world/world-rules.md)):** Đại triều ở Hồn Hải (LOC-25), đầu đàn là một hải thú 12 vạn năm. Thập Nhị Hội phân công các tông; tông người chơi Thượng Tông được giao giữ một đoạn bờ. Cùng lúc ấy, mười hai người giữ cốt đứng ở rìa Vực Khởi Nguyên để ngân lại Thập Nhị Cộng Minh Trận, lần đầu tiên không còn Diêu Quang. Giữ được bờ thì thú triều không tràn tới Cốt Sơn trước khi vòng ngân trọn. Đây là lúc câu hỏi [CH-10](../../main-story/chapter-10.md) để lại được trả lời: trận này đứng được bao lâu là tùy mười hai bên sau một nghìn năm còn chịu đứng cùng nhau hay không.
 
 ## 8. Ràng buộc
 - Hồn hoàn từ thú triều vẫn tuân giới hạn hấp thụ ([soul-rings §2](../../systems/soul-rings.md)); không có hồn hoàn "đặc biệt" vượt mức.

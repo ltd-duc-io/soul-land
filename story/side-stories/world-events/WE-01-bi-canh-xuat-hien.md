@@ -51,7 +51,12 @@ AI các tông trong bán kính 10 ngày đường cử đội theo mục tiêu (
 - Ghi Biên Niên: tông nào khai phá, ai thu được gì.
 
 ## 7. Ví dụ kịch bản
-**Bí cảnh "Thạch Lâm Kiếm Trủng"** lộ ra ở Ngọa Long Lĩnh (LOC-32) năm HL 2002 (thoái triều). Đây là mộ kiếm của các đệ tử Kiếm Các chết trong Kiếp Hoàn Nguyên, giới hạn ≤ R5. SEC-01 coi là đất tổ, muốn phong bế; SEC-02 muốn vào lấy kiếm làm vật liệu. Tông người chơi gần đó có thể đứng về một phía. Nếu cùng SEC-01 thu nhặt di cốt và an táng, quan hệ +15 với SEC-01, đồng thời nhận Phong Lôi Kiếm cổ (Thánh-1).
+**Bí cảnh "Thạch Lâm Kiếm Trủng"** lộ ra ở Ngọa Long Lĩnh (LOC-32) năm HL 2002 (thoái triều). Đây là mộ kiếm của các đệ tử Kiếm Các chết trong Kiếp Hoàn Nguyên, giới hạn ≤ R5. Họ ngã xuống trong trận chặn hậu của tàn quân Thái Hằng ([EVT-013](../../world/timeline.md)).
+
+- **Kẻ tới vì của:** thổ phỉ Ngọa Long Lĩnh nghe tin trước, muốn vơ kiếm đem bán.
+- **Kẻ tới vì người chết:** SEC-01 coi đây là đất tổ, muốn đưa kiếm về Phong Mộ rồi phong bế cửa. Phân đường Hắc Thạch Bảo của SEC-02 xin vào cùng: năm 1003 Đao Môn cũng ở trong liên quân, và có người đi rồi không về. Đó là lần đầu hai tông có việc chung kể từ Tân Ước. Thanh Y muốn mở cửa cho họ, còn lớp trưởng lão cũ của Kiếm Các không muốn người Đao Môn chạm vào mộ tổ.
+- **Người chơi** giúp giữ cửa mộ trước thổ phỉ, và có thể thuyết phục Kiếm Các cho Đao Môn vào tìm di cốt. Cùng SEC-01 thu nhặt di cốt và an táng thì quan hệ +15 với SEC-01, đồng thời nhận Phong Lôi Kiếm cổ (Thánh-1). Cửa mộ mở cho Đao Môn thì quan hệ Kiếm – Đao +5.
+- **Về sau:** hết hạn, bí cảnh khép lại, và SEC-01 cử người ở lại trông cửa mộ (dẫn sang ví dụ của [WE-06](WE-06-tong-mon-moi-thanh-lap.md)). Đám thổ phỉ hụt mẻ này không giải tán (dẫn sang ví dụ của [WE-05](WE-05-the-luc-bi-tieu-diet.md)).
 
 ## 8. Ràng buộc cân bằng
 - Phần thưởng binh khí ≤ Thánh-3; hồn hoàn tuân giới hạn hấp thụ (Cổ Hoàn có thể vượt chuẩn nhưng người nhận vẫn phải đủ trợ lực).

@@ -49,7 +49,11 @@ Hai thế lực gắn kết bằng hôn nhân giữa hai thành viên. Đây là
 
 ## 6. Ví dụ kịch bản
 **Canon:** Hôn ước Lạc – Thạch ([EVT-030](../../world/timeline.md)) giữa [Lạc Thanh Y](../../characters/protagonists/CHR-002-lac-thanh-y.md) và [Thạch Kiên](../../characters/supporting/CHR-102-thach-kien.md), hủy thuận tình ở Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)). [Tiêu Chiêu Nguyệt](../../characters/protagonists/CHR-004-tieu-chieu-nguyet.md) từng bị ép hôn với cháu [Lệ Thừa Chu](../../characters/antagonists/CHR-202-le-thua-chu.md), lý do cô trốn cung ([story-overview §11](../../main-story/story-overview.md)).
-**Động (HL 2004):** nữ đế Chiêu Nguyệt nhận lời cầu hôn từ ba tông để củng cố ngai vàng. Mỗi tông đổi lấy một ưu tiên khác trong Thập Nhị Hội. Liên hôn chưa đổi sức mạnh của cô, vì Chiêu Thiên Ấn còn "ngủ" trong chiến đấu tới khi cô đạt R8; nhưng nó quyết định bao nhiêu người chịu thề trung thành, tức hiệu lực của ấn về sau (nhược điểm *Cô Vương*). Người chơi có thể làm cố vấn, ứng viên (nếu nhân vật phù hợp và Gắn bó ≥ 80), hoặc kẻ phá đám.
+**Động (HL 2004) – ba lời cầu hôn:** bỏ Sắc Phong xong, triều đình mất phí ghi danh và quyền gọi quân các tông. Ba năm sau quốc khố cạn dần, và một nhóm triều thần cũ bàn nhau đưa Tiêu Diễn lên thay. Cậu bé từng bị Lệ Thừa Chu dựng làm ấu chúa, nay là thân vương mười ba tuổi; nhóm ấy cho rằng cậu dễ bảo hơn nữ đế. Đúng lúc đó ba tông ngỏ lời cầu hôn Chiêu Nguyệt, mỗi tông hứa đứng sau ngai của cô để đổi lấy một ưu tiên trong Thập Nhị Hội.
+
+Cô không nhận lời ai mà cũng chưa từ chối. Năm 1996 cô trốn khỏi cung vì một cuộc hôn nhân do người khác định; nay cô phải tự quyết có đem chính mình ra đổi hay không. Cô cũng không muốn động tới Tiêu Diễn, vì cậu bị người ta dùng làm quân cờ như cô ngày trước. Cô hỏi người chơi: có cách nào giữ ngai mà không phải gả không? Có ba lối: chọn một lời cầu hôn; tìm nguồn thu mới và lộ mặt nhóm triều thần; hoặc cho Tiêu Diễn một chỗ đứng công khai để không ai mượn tên cậu được nữa.
+
+Liên hôn chưa đổi sức mạnh của cô, vì Chiêu Thiên Ấn còn "ngủ" trong chiến đấu tới khi cô đạt R8; nhưng nó quyết định bao nhiêu người chịu thề trung thành, tức hiệu lực của ấn về sau (nhược điểm *Cô Vương*). Người chơi có thể làm cố vấn, ứng viên (nếu nhân vật phù hợp và Gắn bó ≥ 80), hoặc kẻ phá đám.
 
 ## 7. Ràng buộc
 - Hôn nhân không chuyển sức mạnh: không chia hồn lực, không chia hồn hoàn, không chia Nguyên Cốt.
