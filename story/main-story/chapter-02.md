@@ -8,7 +8,7 @@ locations: [LOC-04, LOC-11, LOC-12, LOC-09]
 characters: [CHR-001, CHR-002, CHR-003, CHR-004, CHR-101, CHR-107, CHR-602, CHR-308, CHR-106, CHR-502, CHR-503, CHR-506, CHR-406]
 factions: [SEC-08, SEC-01, SEC-02, SEC-03, FAC-02, FAC-01]
 events: [EVT-106, EVT-107, EVT-108]
-reveals: ["Gợi S1: tín vật Thái Hằng xuất hiện ở đấu giá", "Gợi S3: người mua đeo mặt nạ trả bằng bạc quốc khố", "Gợi S4, S10: lời kể của Thú Đình về cô gái đi xuống và không trở lại"]
+reveals: ["Gợi S1: tín vật Thái Hằng xuất hiện ở đấu giá", "Gợi S3: người mua đeo mặt nạ trả bằng bạc quốc khố", "Gợi S4, S10: lời kể của Thú Đình về cô gái đi xuống và không trở lại", "Gợi S9: Tô Vấn khựng lại khi nghe tên võ hồn của Khâu Bá"]
 prev: CH-01
 next: CH-03
 ---
@@ -33,22 +33,23 @@ Tháng 5, gió ấm bất thường làm sông băng Bắc Cương nứt, để 
 - Bạch Uyên nói với Tần Mặc bằng Hồn Ngữ: *"Thú Đình có một lời kể cổ: cô gái đi xuống và không trở lại. Ngươi đập cùng nhịp với nơi cô ấy đi."* (gợi S4, S10)
 
 ### Phân cảnh 2 – Thành cổ dưới cát ([EVT-106](../world/timeline.md), Tây Lương)
-Cùng tháng, bão cát Hồn Triều thổi bay một lớp sa mạc ở Xích Sa, để lộ những mái vòm của **Lạc Nhật Cổ Thành**. Đội Kiếm Các của Thanh Y tới rìa thành nhưng không vào được vì cơ quan cửa thành cần một "lệnh bài hình mặt trời khuyết". Họ gặp người của Đao Môn, Hắc Y Vệ đang dò thám và mật thám Thiên Cơ Lâu. Ai cũng phải về Vạn Tượng Thành, nơi có tin đồn sẽ đấu giá "vật từ Lạc Nhật".
+Cùng tháng, bão cát Hồn Triều thổi bay một lớp sa mạc ở Xích Sa, để lộ những mái vòm của **Lạc Nhật Cổ Thành**. Đội Kiếm Các của Thanh Y tới rìa thành nhưng không vào được vì cơ quan cửa thành cần một "lệnh bài hình mặt trời khuyết". Họ gặp người của Đao Môn, Hắc Y Vệ đang dò thám và mật thám Thiên Cơ Lâu. Thành nằm trên đất Tây Lương nên Đao Môn tuyên bố quyền khai thác và dựng trại canh ngay trước cửa, chờ người có chìa. Ai cũng phải về Vạn Tượng Thành, nơi có tin sẽ đấu giá "vật từ Lạc Nhật".
+- Ngoài màn, Giáo có thứ Đao Môn đã mất: bản vẽ các mái vòm năm 1451 mà Tranh mang theo. Từ tháng 5, Tranh cho người đào qua một mái vòm vỡ nằm khuất dưới đụn cát, ở phía bên kia trại Đao Môn. Lối ấy chỉ xuống tới **sảnh thứ ba**. Cửa trong ở cuối sảnh cũng đòi lệnh bài, và sau nó là những cơ quan không ai trong Giáo tắt nổi. Vì thế chúng vẫn phải tới Vạn Tượng giành lệnh bài.
 - Liệt và Sa Lâm, trên đường truy Tranh qua Xích Sa, săn được **Sa Hạt 1 800 năm**. Liệt, vừa đạt Viên Mãn (R3-T9), thiền định một ngày đêm giữa bão cát, hấp thụ làm vòng 3 và đột phá **R4-T1**, với Sa Lâm hộ pháp bằng Bão Cát.
 
 ### Phân cảnh 3 – Lâu Bảng đặc biệt ([EVT-107](../world/timeline.md), tháng 6)
 Thiên Cơ Lâu treo **Lâu Bảng đặc biệt** đầu tiên kể từ khi lập Lâu (HL 1010): *"Hồn Triều đã tới. Chí cực dự kiến HL 2001."* Cơ sở dự báo gồm hai dữ kiện ([world-rules §1.2](../world/world-rules.md)): chuỗi chí cực lịch sử (≈ HL −1 và HL 1003.03, cách nhau khoảng một nghìn năm), và quy luật "chí cực ≈ tiền triệu + 3 năm" của cả hai kỳ trước, áp vào tiền triệu Lâu vừa ghi nhận khi bí cảnh đầu tiên lộ ra ([EVT-106](../world/timeline.md)). Lâu chủ Cơ Huyền công bố công khai để không phe nào độc chiếm tin. Đây là lựa chọn có tính toán: buộc Giáo phải hành động sớm, trước khi chuẩn bị xong. Hệ quả:
-- Các tông đổ xô vào bí cảnh; giá hồn hoàn ở Vạn Tượng tăng ba lần.
+- Các tông đổ xô vào những bí cảnh không khóa trên đất nhà mình; giá hồn hoàn ở Vạn Tượng tăng ba lần. Lạc Nhật thì ai cũng thèm mà không ai vào được.
 - Triều đình im lặng một cách bất thường (Lệ Thừa Chu đã biết trước từ Giáo).
 
 ### Phân cảnh 4 – Đấu giá Cổ Hoàn ([EVT-108](../world/timeline.md), tháng 7)
-Bốn tuyến hội tụ trong đấu giá lớn của Vạn Tượng Thành, do một thương hội bình phong của Thiên Cơ Lâu tổ chức.
-1. **Món hàng số 17:** một **lệnh bài đồng hình mặt trời khuyết** và nửa tấm bản đồ Lạc Nhật. Người bán khai đào được ở rìa thành cổ. Khi Tần Mặc bước vào sảnh, lệnh bài rung lên.
-2. **Những người trả giá:** Thanh Y (thay Kiếm Các), một người đeo mặt nạ trắng ngồi tầng ba, và Tô Vấn (Ảnh sứ Thiên Cơ Lâu, cầm quạt mắt bát quái). Liệt nhận ra kẻ mặt nạ đi cùng một người có dáng của Tranh. Chiêu Nguyệt nhận ra chiếc quạt của Tô Vấn.
+Bốn tuyến hội tụ ở **hội đấu giá Cổ Hoàn**, mở vào tháng bảy hằng năm ở Vạn Tượng Thành, do một thương hội bình phong của Thiên Cơ Lâu tổ chức. Mấy năm nay, mùa hội nào cũng có một khách đeo mặt nạ trắng tới mua.
+1. **Món hàng số 17:** một **lệnh bài đồng hình mặt trời khuyết** và nửa tấm bản đồ Lạc Nhật. Người bán khai đào được ở rìa thành cổ. Thiên Cơ Lâu đã biết nó là gì từ lúc nhận hàng, nhưng Cơ Huyền vẫn cho lên sàn: bà muốn thấy những ai chịu trả giá. Tô Vấn được lệnh mua lại bằng mọi giá. Khi Tần Mặc bước vào sảnh, lệnh bài rung lên.
+2. **Những người trả giá:** Thanh Y (thay Kiếm Các), một người đeo mặt nạ trắng ngồi tầng ba, và Tô Vấn (Ảnh sứ Thiên Cơ Lâu, cầm quạt mắt bát quái). Liệt nhận ra kẻ mặt nạ đi cùng một người có dáng của Tranh. Chiêu Nguyệt nhận ra chiếc quạt của Tô Vấn. Nàng cũng nhìn chiếc mặt nạ rất lâu: lá thư cuối của mẹ nàng có nhắc *"người đeo mặt nạ trắng ở thư phòng Tể tướng"*. Nàng chưa nói với ai.
 3. **Chợ đen của Mã Lục:** song song, người chơi theo dấu người mặt nạ tới chỗ **Mã Lục**, tay môi giới hồn hoàn. Hắn bán tin: đám mặt nạ trả bằng **bạc nén có dấu quốc khố Đại Chiêu**, đúng loại bạc Liệt tìm thấy trong phòng Tranh (gợi S3).
 4. **Xung đột Kiếm – Đao:** Thanh Y và Liệt gặp nhau. Nghe họ của nhau, cả hai lập tức rút binh khí. Mối thù 548 năm biến hội trường thành sàn đấu. Hai bên đánh ba chiêu thì Tô Vấn dùng Thiên La Ti Võng ngăn lại. *(Đây là trận PvP hướng dẫn giữa hai nhân vật chơi được; kết quả không ảnh hưởng cốt truyện.)*
 5. **Hắc Y tập kích:** khi lệnh bài được Tô Vấn mua với giá cao nhất, Hắc Y Vệ tấn công để cướp. Lần đầu tiên bốn nhân vật chính chiến đấu cùng nhau: Tần Mặc (Hoàn Ấn cảm ứng Phệ Hồn Trùng), Thanh Y (tốc độ), Liệt (cận chiến), Chiêu Nguyệt (hỗ trợ), cùng Mạnh Kình và Vệ Tuyết. Tiểu Hồ, thiếu niên mật thám của Thiên Cơ Lâu, dẫn đường thoát qua mái nhà.
-6. **Sau trận:** Tô Vấn kiểm tra vật chứng của Thương Tông và xác nhận đó là **Hoàn Nguyên Giáo**, cái tên mà thế giới chỉ biết như truyền thuyết. Anh nói Giáo "đang săn cậu bé này" và đề nghị một chuyến đi tới Lạc Nhật Cổ Thành: lệnh bài là chìa khóa, và Thiên Cơ Lâu muốn những gì nằm trong thành trước Giáo.
+6. **Sau trận:** Tô Vấn kiểm tra vật chứng của Thương Tông và xác nhận đó là **Hoàn Nguyên Giáo**, cái tên mà thế giới chỉ biết như truyền thuyết. Vệ Tuyết kể điều không ai tin cô suốt tám năm: đêm sói tràn vào làng cô năm 1990, trên đồi cũng có một chiếc mặt nạ trắng. Tô Vấn hỏi ông lão đã cầm chân kẻ dẫn đầu là ai. Tần Mặc đáp ông đốn củi, còn võ hồn thì tới đêm ấy cậu mới thấy: Hôi Ảnh Quạ. Tô Vấn khựng một nhịp rồi nói sang chuyện khác. Tần Mặc nhận ra anh giấu gì đó, hỏi lại, và chỉ nhận được một câu đùa (gợi S9). Anh nói Giáo "đang săn cậu bé này" và đề nghị một chuyến đi tới Lạc Nhật Cổ Thành: lệnh bài là chìa khóa, và Thiên Cơ Lâu muốn những gì nằm trong thành trước Giáo.
 
 ### Phân cảnh 5 – Chia đường
 - **Tần Mặc** đồng ý đi Lạc Nhật cùng Tô Vấn. Mạnh Kình được lệnh quay về Thiết Bích Quan báo cáo, để lại Tần Mặc dưới sự bảo hộ của Thiên Cơ Lâu theo thỏa thuận giữa hai tông.

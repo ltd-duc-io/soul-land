@@ -38,7 +38,7 @@ relations:
   - {to: CHR-205, kind: enemy, note: "đối ứng của Xích Vẫn: kẻ săn trộm Bạch Hồng Điểu năm 1960 – bằng chứng hắn dùng để buộc tội loài người"}
   - {to: CHR-106, kind: enemy, note: "đối ứng của Bạch Uyên: Lạc Kinh Hồng – kẻ đâm xuyên vai bà ở EVT-127"}
 events: [EVT-023, EVT-102, EVT-118, EVT-127, EVT-128]
-chapters: [CH-01, CH-03, CH-06, CH-09, CH-10]
+chapters: [CH-01, CH-03, CH-04, CH-06, CH-09, CH-10]
 status_end: dead
 summary: "Thiên tài kiếm đạo bị gạt khỏi ngôi vị vì sự tàn nhẫn, bốn mươi năm nuôi hận, biết bí mật nhơ nhuốc nhất của tông môn và giữ nó như con dao găm."
 ---
@@ -136,9 +136,9 @@ Nhận Thần Hoàn ở pha chí cực, vượt anh trai và vượt cả Hồn 
 ## 17. Bí mật
 1. Biết từ 1971 rằng bức thư Hạ Hầu Viêm và bản tự thú nằm trong hộp sắt niêm phong ở tầng chín Tàng Kiếm Lâu. Hắn chưa từng mở hộp; niêm phong vẫn nguyên tới khi Thanh Y mở ở CH-06.
 2. Cộng tác với Giáo từ 1985.
-3. Phá rối thí luyện kế vị 1998: sai người tôi lạnh thanh kiếm đấu cấp cho Thanh Y để nó rạn bên trong.
-4. Tiết lộ lộ trình đội Kiếm Các tới Lạc Nhật Cổ Thành (CH-03), khiến chấp sự Viên Hữu Chính và 2 đệ tử chết.
-5. Tung tin Đao Môn giết đệ tử Kiếm Các (từ 1998.09, sau CH-03; thành cớ quyết đấu ở CH-06).
+3. Phá rối thí luyện kế vị 1998: sai người tôi lạnh thanh kiếm đấu cấp cho Thanh Y để nó rạn bên trong. Hắn vốn chờ hôn sự loại nàng; môn quy mới của anh trai lấy mất cớ ấy. Sau đó hắn đuổi viên chấp sự xuống núi để không ai đối chất được.
+4. Tiết lộ lộ trình đội Kiếm Các tới Lạc Nhật Cổ Thành (CH-03), lấy từ lá thư chim Viên Hữu Chính báo về hội đồng ngày vào thành và lối rẽ sang cánh đông, khiến chấp sự Viên Hữu Chính và 2 đệ tử chết.
+5. Tung tin thiếu tông chủ Đao Môn giết đệ tử Kiếm Các, một nửa sự thật vì Tranh đúng là kẻ chỉ huy (từ 1998.09, sau CH-03; thành cớ quyết đấu ở CH-06).
 
 ## 18. Những biến cố quan trọng
 1952 chém người đầu hàng · 1958 bị loại (EVT-023) · 1971 biết bức thư tồn tại · 1985 chiêu mộ · 1998.03 thí luyện ([EVT-102](../../world/timeline.md)) · 1999.07 đoạt kiếm thất bại (EVT-118) · 2000.11 bắt Tần Mặc ([EVT-127](../../world/timeline.md)) · 2001.03 chết ([EVT-128](../../world/timeline.md)).
@@ -166,6 +166,7 @@ Chết tại [Vực Khởi Nguyên](../../world/world-map.md) (HL 2001.03). Hạ
 |---|---|
 | [CH-01](../../main-story/chapter-01.md) | Giám khảo thí luyện kế vị; ngầm phá Thanh Y (Lâm Tiểu Mãn phát hiện kiếm nứt) |
 | [CH-03](../../main-story/chapter-03.md) | Gián tiếp: lộ trình đội Kiếm Các bị lộ |
+| [CH-04](../../main-story/chapter-04.md) | Bị anh hỏi riêng về viên chấp sự; chối, và được che |
 | [CH-06](../../main-story/chapter-06.md) | Dùng tin đồn đã tung từ 1998.09 kéo Đao Môn tới; bị vạch mặt; đánh trọng thương Thiên Hành; đoạt kiếm thất bại; trốn |
 | [CH-09](../../main-story/chapter-09.md) | Cùng Vô Tướng phục kích, bắt Tần Mặc |
 | [CH-10](../../main-story/chapter-10.md) | Chết dưới đao Hạ Hầu Trấn |

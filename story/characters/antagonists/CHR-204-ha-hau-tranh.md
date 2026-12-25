@@ -165,7 +165,7 @@ Vì vậy hắn tham gia vụ Trấn Nhạc Sơn (1999.09) như một người �
 | Chương | Vai trò |
 |---|---|
 | [CH-01](../../main-story/chapter-01.md) | Vắng mặt; hậu quả phản môn khiến Liệt bị nghi ([EVT-103](../../world/timeline.md)) |
-| [CH-03](../../main-story/chapter-03.md) | Chỉ huy toán Hắc Y ở Lạc Nhật Cổ Thành; đánh bại và tha Liệt |
+| [CH-03](../../main-story/chapter-03.md) | Theo bản vẽ năm 1451 đào xuống sảnh thứ ba từ tháng 5, chờ người mở cửa trong; chỉ huy trận phục kích; đánh bại và tha Liệt |
 | [CH-04](../../main-story/chapter-04.md) | Liên lạc với Lệ Thừa Chu trong chính biến; bị Liệt chặn ở Ngự Hoa Viên, lại không ra đòn kết liễu em và bỏ đi |
 | [CH-07](../../main-story/chapter-07.md) | Tham gia tấn công Trấn Nhạc Sơn |
 | [CH-09](../../main-story/chapter-09.md) | Quyết chiến với Liệt; che Liệt trước Ách, trọng thương Ách rồi chết |

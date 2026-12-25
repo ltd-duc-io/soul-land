@@ -69,8 +69,8 @@ Con của hai đệ tử Đao Môn tử trận trong một chuyến hộ tiêu �
 - **1989–1996:** đệ tử, được Hạ Hầu Tranh (thiếu tông chủ từ 1990) kèm đao pháp. Cô coi Tranh như anh trai và hình mẫu.
 - **1996:** lên R3, vào nội môn Chấp Pháp đường; Cốt Đà chính thức nhận cô làm đệ tử thân truyền (quan hệ thầy trò, không phải bậc chức vụ; bậc chân truyền của [SEC-02](../../factions/SEC-02-huyet-nham-dao-mon.md) cần R5).
 - **1997.11:** Tranh phản môn ([EVT-028](../../world/timeline.md)). Cô là người phát hiện phòng hắn trống và báo động.
-- **1998.03:** được Cốt Đà cử theo dõi Hạ Hầu Liệt trong chuyến truy huynh ([EVT-103](../../world/timeline.md)), với lệnh "nếu nó gặp Tranh mà không ra tay, coi nó là đồng lõa: xử nó tại chỗ, rồi mang dấu của Tranh về cho ta".
-- **1998.09:** ở Lạc Nhật Cổ Thành ([EVT-109](../../world/timeline.md)), chứng kiến Liệt lao vào Tranh, bị đánh bại rồi được **tha**. Lòng thương của Tranh có thể bị coi là bằng chứng đồng lõa, nhưng cô không ra tay với Liệt, và từ đó bắt đầu nghi ngờ chính lệnh của mình. Hấp thụ một Cổ Hoàn trong thành, lên R4.
+- **1998.03:** được Cốt Đà cử theo dõi Hạ Hầu Liệt trong chuyến truy huynh ([EVT-103](../../world/timeline.md)), với lệnh "nếu nó gặp Tranh mà không ra tay, coi nó là đồng lõa: xử nó tại chỗ, rồi mang dấu của Tranh về cho ta". Ông dặn riêng thêm: gặp kẻ đeo mặt nạ trắng thì đừng đánh, báo về.
+- **1998.09:** ở Lạc Nhật Cổ Thành ([EVT-109](../../world/timeline.md)), chứng kiến Liệt lao vào Tranh, bị đánh bại rồi được **tha**. Lòng thương của Tranh có thể bị coi là bằng chứng đồng lõa, nhưng cô không ra tay với Liệt, và từ đó bắt đầu nghi ngờ chính lệnh của mình. Cô nói thẳng lệnh ấy cho Liệt nghe, để cậu đuổi tiếp, rồi một mình về chịu phạt trước Cốt Đà. Hấp thụ một Cổ Hoàn trong thành, lên R4.
 - **1999.06–07:** đi cùng đoàn Đao Môn tới Thiên Phong Sơn; đấu ngang Thanh Y trong một trận thử đao – kiếm trước khi sự thật Huyết Sa lộ ra.
 - **2000.10:** chứng kiến trận huynh đệ Hạ Hầu ([EVT-126](../../world/timeline.md)) và cái chết của Tranh. Cô gửi thi thể về trước; sau EVT-127, cô tự mang lời cuối của Tranh về cho Hạ Hầu Trấn.
 

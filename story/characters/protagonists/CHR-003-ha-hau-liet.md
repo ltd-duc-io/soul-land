@@ -172,7 +172,7 @@ Từ **chứng minh mình thuộc về** (lòng trung thành như món nợ) →
 |---|---|---|
 | CH-01 | Bị xét xử; xuất môn truy huynh | R3-T8 |
 | CH-02 | Hấp thụ Sa Hạt; đấu giá Vạn Tượng | R4-T1 |
-| CH-03 | Thua Tranh; được tha | R4-T2 |
+| CH-03 | Thua Tranh; được tha; Sa Lâm bảo đảm cho cậu đi tiếp, cậu hứa về trước tết | R4-T2 |
 | CH-04 | Truy Tranh tới Chiêu Kinh; giúp nhóm thoát | R4-T3 |
 | CH-05 | Phần phụ: báo tin Tranh với cha nuôi; Đao Môn chuẩn bị tới Thiên Phong Sơn đòi công lý | R4-T4 |
 | CH-06 | Huyết Sa được làm sáng tỏ; đình chiến; Phong Sa Liệt Vũ | R4-T6 |

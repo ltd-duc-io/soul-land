@@ -26,7 +26,7 @@ relations:
   - {to: FAC-02, kind: blood_feud, score: -100, note: "Hai nhánh của Thái Hằng Tông, hiểu ngược nhau về sứ mệnh"}
   - {to: FAC-03, kind: neutral, score: 0}
 prehistory_events: [EVT-008, EVT-013, EVT-014, EVT-015]
-events: [EVT-017, EVT-106, EVT-107, EVT-108, EVT-109, EVT-120, EVT-121, EVT-122, EVT-125, EVT-128, EVT-129, EVT-130]
+events: [EVT-017, EVT-106, EVT-107, EVT-108, EVT-109, EVT-111, EVT-120, EVT-121, EVT-122, EVT-125, EVT-128, EVT-129, EVT-130]
 chapters: [CH-02, CH-03, CH-04, CH-07, CH-08, CH-09, CH-10]
 summary: "Mạng lưới tình báo khoác áo thương hội ở Vạn Tượng Thành – thực chất là chi sống sót của Thái Hằng Tông, canh chừng Hoàn Nguyên Giáo suốt gần 1 000 năm."
 ---
@@ -133,9 +133,9 @@ Thiên Cơ Lâu là **người dẫn đường ngầm** của cốt truyện: ph
 
 | Chương | Nhịp | Giao điểm |
 |---|---|---|
-| CH-02 | Lâu Bảng công bố Hồn Triều tiền triệu ([EVT-107](../world/timeline.md)). Tô Vấn tiếp cận Tần Mặc tại đấu giá Cổ Hoàn, nơi một tín vật Thái Hằng được rao bán | Gợi S1 |
+| CH-02 | Lâu Bảng công bố Hồn Triều tiền triệu ([EVT-107](../world/timeline.md)). Cơ Huyền cho lệnh bài Lạc Nhật lên sàn đấu giá để xem ai trả giá. Tô Vấn tiếp cận Tần Mặc tại đấu giá Cổ Hoàn, nơi một tín vật Thái Hằng được rao bán | Gợi S1 |
 | CH-03 | Tô Vấn dẫn đường vào Lạc Nhật Cổ Thành, lập trận hộ pháp giúp Tần Mặc hấp thụ Cổ Hoàn, thu giữ một nửa tàn quyển | S1; gợi S7 |
-| CH-04 | Tô Vấn đưa Tần Mặc vào Khai Hồn Đàn. Phùng chưởng quầy mở đường hầm giúp cả nhóm thoát khỏi chính biến | Liên kết FAC-01 |
+| CH-04 | Lâu viện cớ đo triều để giữ Thiên Cơ Bàn và cảnh báo các tông bằng giấy không ký tên ([EVT-111](../world/timeline.md)). Tô Vấn đưa Tần Mặc vào Khai Hồn Đàn. Phùng chưởng quầy mở đường hầm giúp cả nhóm thoát khỏi chính biến | Liên kết FAC-01 |
 | CH-07 | Kế hai mang phản tác dụng → Huyền Thuẫn thất thủ. Tiểu Hồ lật tẩy Hàn Thất. Cơ Huyền kể riêng gốc Thái Hằng cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn lộ tên Mặc Vấn ([EVT-121](../world/timeline.md)). Người chơi chọn có tin Tô Vấn hay không | S6, S7; phản bội |
 | CH-08 | Cơ Huyền trình "Thứ Tự Thập Nhị" tại [EVT-122](../world/timeline.md), xin lỗi Huyền Thuẫn trước Thập Nhị Minh | Phá Cấm Ước |
 | CH-09 | Tô Vấn dùng máu Mặc góp phần mở Diêu Quang Mộng Cảnh | S10 |

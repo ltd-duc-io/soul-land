@@ -143,7 +143,7 @@ Giáo chủ đời thứ 9 của [Hoàn Nguyên Giáo](../../factions/FAC-02-hoa
 |---|---|
 | [Ách](../elders/CHR-406-ach.md) | Cánh tay phải trung thành tuyệt đối. Bà tin ông, nhưng không bao giờ nói với ông những nghi ngờ của mình |
 | [Cơ Huyền](../leaders/CHR-308-co-huyen.md) | Họ hàng xa dòng Mặc. Hai người phụ nữ đứng ở hai đầu cùng một di sản. Họ từng gặp nhau đúng một lần (khoảng 1850) dưới lốt khác, và cả hai đều biết |
-| [Tô Vấn](../supporting/CHR-101-to-van.md) | Bà biết cậu là người của Cơ Huyền ngay từ đầu, và lợi dụng chính kế hoạch hai mang đó để đánh Huyền Thuẫn Tông (CH-07) |
+| [Tô Vấn](../supporting/CHR-101-to-van.md) | Bà biết cậu là người của Cơ Huyền ngay từ đầu, và lợi dụng chính kế hoạch hai mang đó để đánh Huyền Thuẫn Tông (CH-07). Sau Lạc Nhật, Ách đòi giết cậu, bà lệnh cứ dùng tiếp |
 | [Khâu Bá](../supporting/CHR-108-khau-ba.md) | Kẻ phản bội duy nhất bà từng tin. Bà không ghét ông; bà tiếc |
 | [Tần Mặc](../protagonists/CHR-001-tan-mac.md) | "Chìa khóa". Bà đối xử với cậu như với một đứa trẻ cần được cứu khỏi cuộc đời bị xé lẻ |
 | [Lạc Kinh Hồng](CHR-203-lac-kinh-hong.md) | Bà khinh hắn: một kẻ tìm Thần Cảnh cho bản thân, ngược hẳn giáo lý. Nhưng hắn hữu dụng |

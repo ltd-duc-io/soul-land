@@ -78,7 +78,7 @@ Cha mẹ là người dòng Mặc trong Thiên Cơ Lâu. Họ bị Hắc Y của
 
 ## 8. Lịch sử cá nhân
 - **1981–1993:** huấn luyện mật thám; học trận pháp, ám khí, nghệ thuật nói dối.
-- **1993:** được Cơ Huyền cài vào Hoàn Nguyên Giáo dưới vỏ "kẻ buôn tin tham lam", bán tin thật nhưng vô hại để lấy lòng tin. Đây là kế hoạch hai mang dài hạn.
+- **1993:** được Cơ Huyền cài vào Hoàn Nguyên Giáo dưới vỏ "kẻ buôn tin tham lam", bán tin thật nhưng vô hại để lấy lòng tin. Đây là kế hoạch hai mang dài hạn. Với Giáo, hắn là một Ảnh sứ bán rẻ Thiên Cơ Lâu, nên đứng cạnh người của Lâu không làm lộ hắn. **1998:** hắn bán cho Giáo tin về lệnh bài ở đấu giá; sau Lạc Nhật, hắn kể công rằng nửa thư khố là phần chừa lại cho Ách, và Giáo vẫn trả tiền.
 - **1995:** bắt được [Tiểu Hồ](../disciples/CHR-506-tieu-ho.md) móc túi mình ở chợ Vạn Tượng, đưa cậu về Lâu.
 
 ## 9. Võ hồn
@@ -116,7 +116,7 @@ Hoàn thành nhiệm vụ của Lâu → tìm ra mình là ai ngoài nhiệm v�
 ## 17. Bí mật
 - Là hậu duệ Thái Hằng (S7).
 - Là gián điệp hai mang. Tin hắn cung cấp theo kế hoạch "dụ rắn" đã bị Vô Tướng lật ngược, mở đường cho cuộc tấn công Trấn Nhạc Sơn (EVT-120).
-- Từ CH-03 hắn đã đoán Tần Mặc có liên hệ với Vô Danh Cốt và báo về Lâu trước khi nói với cậu.
+- Từ CH-03 hắn đã đoán Tần Mặc có liên hệ với Vô Danh Cốt và báo về Lâu trước khi nói với cậu. Sớm hơn nữa, ở CH-02, nghe tới Hôi Ảnh Quạ, hắn ngờ Khâu Bá là vị Tế Tự không trở về năm 1983. Hắn báo Cơ Huyền, còn với Tần Mặc thì chỉ nói đùa cho qua.
 
 ## 18. Những biến cố quan trọng
 - **EVT-107/108:** công bố Hồn Triều; tiếp cận Tần Mặc ở đấu giá.

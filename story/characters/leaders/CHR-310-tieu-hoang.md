@@ -84,8 +84,8 @@ Trưởng tử của hoàng đế đời trước. Võ hồn Chiêu Dương Hoà
 - **1995:** Thục phi chết vì "ngã ngựa". Ông không cho điều tra.
 - **1996:** nghe lời Tể tướng ép gả công chúa cho Lệ Tử Khang. Công chúa trốn cung ([EVT-026](../../world/timeline.md)).
 - **1997:** Tể tướng tiến cử Trình Dĩ làm ngự y riêng. Ông bắt đầu bệnh lạ. Vân Hạc xin thử thuốc mà không tìm ra độc; Tể tướng bóng gió rằng Quốc sư đã xúi công chúa bỏ đi, nay lại muốn cắt thuốc của vua. Ông đang giận chuyện mất con nên cấm Vân Hạc vào nội điện.
-- **1998.10:** Tể tướng nhân danh ông ban Chiếu Thập Nhị Quy Triều ([EVT-111](../../world/timeline.md)). Ông không còn đủ tỉnh táo để biết.
-- **1998.12:** băng hà.
+- **1998.10:** Tể tướng nhân danh ông ban Chiếu Thập Nhị Quy Triều ([EVT-111](../../world/timeline.md)). Ông không còn đủ tỉnh táo để biết. **1998.11:** Chiêu Nguyệt cho ông đọc lá thư cuối của Thục phi; ông nhận mình đã biết mà không dám hỏi, và viết mật chiếu ngay đêm đó.
+- **1998.12:** chiều 12/12 nhận lời hạ chiếu dời Chiêu Thiên Ấn; băng hà ngay trong đêm.
 
 ## 9. Võ hồn
 **MS-42 Chiêu Dương Hoàng Ấn**: một ấn vàng hình mặt trời nổi trên lòng bàn tay. Cường hóa những người đã thề trung thành với ông. Võ hồn của ông mạnh đúng bằng lòng trung thành quanh ông, và yếu dần theo nó.

@@ -141,6 +141,6 @@ Sống. Trong Tân Ước Kỷ, cô chỉ huy đội trinh sát Bắc Cương tu
 | Chương | Vai trò |
 |---|---|
 | CH-01 | Phát hiện khói, tìm thấy Tần Mặc; nhận ra mặt nạ trắng |
-| CH-02 | Hộ tống Tần Mặc tới Vạn Tượng Thành |
+| CH-02 | Hộ tống Tần Mặc tới Vạn Tượng Thành; kể cho Tô Vấn về chiếc mặt nạ trắng năm 1990 |
 | CH-08 | Trinh sát Chiêu Kinh chi chiến |
 | CH-10 | Trước giờ xâm nhập, đánh dấu vị trí các phó tế giữ D06, D10 cho nhóm trẻ; trong trận, đứng trong Phá Quân Trận của Mạnh Kình chặn đường lui của Ách |

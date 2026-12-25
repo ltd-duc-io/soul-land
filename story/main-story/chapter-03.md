@@ -27,19 +27,20 @@ HL 1998, tháng 8 → tháng 9. Cuối hè. Gió Hồn Triều ở Xích Sa mạ
 ## 4. Sự kiện chính
 
 ### Phân cảnh 1 – Đồng hành bất đắc dĩ
-Hành trình 20 ngày qua Xích Sa. Kho tích trữ tiếp tục giải phóng trên đường, đưa Tần Mặc tới Viên Mãn (R2-T9) khi tới cửa thành. Màn chơi sinh tồn sa mạc (bão cát mang hồn lực, Cuồng Lang Sa Mạc). Có hội thoại nhóm theo lửa trại:
+Hành trình 20 ngày qua Xích Sa. Kho tích trữ tiếp tục giải phóng trên đường, đưa Tần Mặc tới Viên Mãn (R2-T9) khi tới cửa thành. Màn chơi sinh tồn sa mạc (bão cát mang hồn lực, Cuồng Lang Sa Mạc). Có hội thoại nhóm theo lửa trại, rồi chặng cuối trước cửa thành:
 - Thanh Y và Liệt từ chối ngồi chung. Sa Lâm, giám sát của Đao Môn, kể Bia Lưu Đày khắc tên 312 người chết trên đường lưu vong, và nhắc câu thầy cô từng buột miệng: *"Bia này khắc tên người chết vì một lời nói dối."* Thanh Y lần đầu nghe phiên bản của Đao Môn về năm 1450.
 - Tô Vấn kể chuyện thành cổ, đọc trôi chảy những dòng chữ trên lệnh bài, một thứ văn tự mà theo lời anh "đã chết từ Phần Thư Lệnh". Không ai hỏi vì sao anh biết (gợi S7).
+- Trước cửa thành là trại canh của Đao Môn. Họ không cho người Kiếm Các qua. Sa Lâm đưa thẻ Chấp Pháp đường ra bảo lãnh, và hai bên thỏa thuận: cả nhóm được vào vì có chìa, của cải trong thành thuộc về Đao Môn, Tô Vấn chỉ xin sách. Viên Hữu Chính nuốt giận gật đầu. Ông vốn không định đi chung tới cùng: từ hôm rời Vạn Tượng, dựa vào nửa tấm bản đồ, ông đã bàn riêng với Thanh Y rằng tới sảnh thứ ba, đội Kiếm Các sẽ tách sang cánh đông, không để người Đao Môn sau lưng. Ông giấu cả Tô Vấn, chỉ thả chim báo về hội đồng trưởng lão ngày tới nơi và lối rẽ.
 
 ### Phân cảnh 2 – Cửa mặt trời khuyết
-Lệnh bài mở cửa thành. Bên trong là các cơ quan của Thái Hằng: hành lang gương, sàn trọng lực đảo và tượng canh vận hành bằng hồn lực. Cơ chế màn chơi là **cộng minh**: chỉ Tần Mặc chạm được vào "đèn dẫn" để tắt cơ quan, vì Không Hồn cộng hưởng với mọi văn trận Thái Hằng.
+Lệnh bài mở cửa thành. Bên trong là các cơ quan của Thái Hằng: hành lang gương, sàn trọng lực đảo và tượng canh vận hành bằng hồn lực. Cơ chế màn chơi là **cộng minh**: chỉ Tần Mặc chạm được vào "đèn dẫn" để tắt cơ quan, vì Không Hồn cộng hưởng với mọi văn trận Thái Hằng. Cuối sảnh thứ ba là cửa trong. Lệnh bài mở khóa, Tần Mặc tắt đèn dẫn cuối cùng, và đường xuống tầng sâu thông suốt lần đầu sau 994 năm.
 
 ### Phân cảnh 3 – Kẻ thù đã chờ sẵn ([EVT-109](../world/timeline.md))
-Ở sảnh thứ ba, đội Kiếm Các bị phục kích. Hắc Y Vệ biết chính xác lộ trình và thời điểm đội vào: đó là thông tin chỉ hội đồng trưởng lão Kiếm Các nắm. Chấp sự dẫn đoàn [Viên Hữu Chính](../factions/SEC-01-thien-phong-kiem-cac.md) và hai đệ tử Kiếm Các chết. Một đệ tử khác sống nhờ túi bùa "đốt trúc" Lâm Tiểu Mãn tặng (xem CH-01). Thanh Y bắt đầu nghi có nội gián.
+Cướp lệnh bài không được, Giáo xuống sảnh thứ ba bằng lối đào riêng và ngồi chờ người có chìa mở cửa trong hộ mình. Cửa vừa thông, đội Kiếm Các bị phục kích ngay trong cánh đông họ vừa rẽ vào. Hắc Y Vệ biết trước đúng lối rẽ ấy. Tô Vấn, Liệt và Sa Lâm cũng ngỡ ngàng khi thấy đội Kiếm Các tách đi; ngoài Thanh Y và Viên Hữu Chính, chỉ hội đồng trưởng lão Kiếm Các đọc được lá thư chim. Chấp sự dẫn đoàn [Viên Hữu Chính](../factions/SEC-01-thien-phong-kiem-cac.md) và hai đệ tử Kiếm Các chết. Một đệ tử khác sống nhờ túi bùa "đốt trúc" Lâm Tiểu Mãn tặng (xem CH-01). Thanh Y hiểu trong hội đồng có nội gián.
 
 **Tranh và Liệt.** Hạ Hầu Tranh (R6-T6) dẫn Hắc Y Vệ. Liệt lao vào và bị đánh gục trong ba chiêu, vì R4-T1 chống R6-T6 là vô vọng. Tranh dừng đao ở cổ em, nói: *"Về đi. Đao Môn không đáng để em chết. Lưu đày là do bọn chúng."* Hắn liếc Thanh Y rồi bỏ đi. Sa Lâm kéo Liệt ra khỏi đống đổ nát.
 
-**Ách.** Tế Tự Ách xuất hiện ở tầng sâu nhất, nơi đặt thư khố. Tô Vấn kích hoạt một trận bàn dùng một lần do Khôn Tọa của Lâu khắc sẵn, chia đôi tầng sâu trong một ngày đêm: Ách và nửa thư khố ở một bên, nhóm trẻ và nửa còn lại ở bên kia. Phá trận bằng sức mạnh sẽ làm sập thư khố, nên Ách không truy đuổi nhóm trẻ mà ưu tiên cướp phần sách bên phía hắn.
+**Ách.** Trong lúc sảnh thứ ba hỗn loạn, Tế Tự Ách theo cửa trong vừa mở xuống trước, và nhóm gặp hắn ở tầng sâu nhất, nơi đặt thư khố. Tô Vấn kích hoạt một trận bàn dùng một lần do Khôn Tọa của Lâu khắc sẵn, chia đôi tầng sâu trong một ngày đêm: Ách và nửa thư khố ở một bên, nhóm trẻ và nửa còn lại ở bên kia. Phá trận bằng sức mạnh sẽ làm sập thư khố, nên Ách không truy đuổi nhóm trẻ mà ưu tiên cướp phần sách bên phía hắn.
 
 ### Phân cảnh 4 – Cổ Hoàn của Mặc Lan
 Trong một gian thiền thất bị bịt kín, Tần Mặc tìm thấy di cốt của một đệ tử Thái Hằng tên **Mặc Lan**, chết trong tư thế thiền định. Còn lại một **Cổ Hoàn 1 000 năm, hệ Vô**.
@@ -56,7 +57,10 @@ Khi Tần Mặc tỉnh lại thì trận cũng tan, và Ách đã rút cùng n�
 Một số trang ghi bằng **ký hiệu lạ giống nhạc phổ**. Tô Vấn không đọc được những ký hiệu này; đây là gợi ý cho S8. Hé lộ **S1**: Thái Hằng Tông vốn là người canh giữ phong ấn, không phải chỉ là kẻ soán đoạt như sử sách chính thống viết.
 
 ### Phân cảnh 6 – Huyết sa
-Khi nhóm thoát ra, cổ thành sụp xuống cát theo cơ chế tự hủy của Thái Hằng. Xác chấp sự Viên Hữu Chính và hai đệ tử Kiếm Các nằm lại. Trên đường về, một thương đội Tây Lương kể rằng "người Đao Môn đã giết đệ tử Kiếm Các trong thành cổ". Ngoài màn, tin đồn này được Lạc Kinh Hồng tung ra ([story-timeline](story-timeline.md)).
+Khi nhóm thoát ra, cổ thành sụp xuống cát theo cơ chế tự hủy của Thái Hằng. Xác chấp sự Viên Hữu Chính và hai đệ tử Kiếm Các nằm lại. Trên đường về, một thương đội Tây Lương kể rằng "thiếu tông chủ Đao Môn đã giết đệ tử Kiếm Các trong thành cổ, ngay sau lưng trại Đao Môn". Ngoài màn, tin đồn này được Lạc Kinh Hồng tung ra ([story-timeline](story-timeline.md)).
+- **Nửa sự thật.** Thanh Y không bác được. Kẻ chỉ huy trận phục kích đúng là Hạ Hầu Tranh, và Đao Môn chưa gạch tên hắn khỏi sổ môn. Nói hắn đã phản môn thì người nghe chỉ thấy Đao Môn chối tội. Càng xa Tây Lương, câu chuyện càng rút gọn thành "Đao Môn giết đệ tử Kiếm Các".
+- **Lời bảo đảm của Sa Lâm.** Cô nói cho Liệt biết mệnh lệnh mình mang theo: nếu cậu gặp Tranh mà không ra tay thì xử tại chỗ. *"Cậu đã ra tay. Người dừng đao là hắn."* Cô sẽ về nhận với Cốt Đà rằng mình bỏ việc giám sát, để cậu được đuổi tiếp. Liệt hứa trước tết sẽ tự về trình diện.
+- **Lá thư của Tô Vấn.** Đêm ấy Tần Mặc thấy anh thả một con chim giấy về phía nam. Ngoài màn, nó tới đầu mối của Giáo. Với Giáo, Tô Vấn là một Ảnh sứ bán rẻ Thiên Cơ Lâu: chính anh đã bán tin về món hàng số 17. Trong thư anh kể công rằng trước mặt người của Lâu anh buộc phải diễn, còn nửa thư khố là phần anh chừa lại cho Ách. Ách đòi giết anh. Vô Tướng, vốn biết anh là ai từ đầu, truyền lệnh cứ dùng tiếp và vẫn trả tiền. Cơ Huyền thấy tiền về đều nên tin vỏ bọc còn nguyên.
 
 ## 5. Mục tiêu
 | Phe | Mục tiêu |
@@ -71,7 +75,7 @@ Ba phe tranh di sản Thái Hằng; nội gián Kiếm Các; huynh đệ Hạ H�
 
 ## 7. Kết quả
 - **Canon:** tri thức bị chia đôi (Giáo và nhóm mỗi bên một nửa). Tần Mặc R3-T1. Thanh Y R3-T8. Liệt bị thương nhẹ.
-- **Chia đường:** Tô Vấn đưa Tần Mặc lên **Chiêu Kinh**, vì chỉ Diêu Quang Bia gốc mới có thể xác minh mối liên hệ giữa Tần Mặc và nghi thức. Thanh Y về Thiên Phong Sơn báo tin nội gián cho cha. Liệt đi theo dấu Tranh, kẻ đang hướng về kinh đô. Sa Lâm về Huyết Nham báo cho Cốt Đà rằng Tranh đã theo Giáo.
+- **Chia đường:** Tô Vấn đưa Tần Mặc lên **Chiêu Kinh**, vì chỉ Diêu Quang Bia gốc mới có thể xác minh mối liên hệ giữa Tần Mặc và nghi thức. Thanh Y về Thiên Phong Sơn báo tin nội gián cho cha. Liệt đi theo dấu Tranh, kẻ đang hướng về kinh đô. Sa Lâm về Huyết Nham báo cho Cốt Đà rằng Tranh đã theo Giáo, và chịu phạt vì để Liệt đi một mình.
 
 ## 8. Ảnh hưởng đến thế giới
 - LOC-11 sụp đổ, chỉ còn tầng ngoài; trở thành bí cảnh cấp thấp có thể lặp lại.

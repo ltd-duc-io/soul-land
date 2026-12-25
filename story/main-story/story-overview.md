@@ -43,13 +43,13 @@ Chín tông môn ([factions/README.md](../factions/README.md)), Đại Chiêu Ho
 |---|---|---|---|
 | S1 | Thái Hằng Tông là người giữ nghi thức gia cố, không chỉ là "nghịch tông" | CH-02 (tín vật ở đấu giá) | **CH-03** |
 | S2 | Tần Mặc mang một tia Nguyên Tâm; Không Hồn là "vết khuyết" | CH-01 (Hà Bà, Bạch Uyên) | **CH-04** |
-| S3 | Lệ Thừa Chu là người của Giáo và đã giết hoàng đế | CH-02 (Mã Lục) | **CH-04** (nghi) → **CH-08** (chứng cứ) |
+| S3 | Lệ Thừa Chu là người của Giáo và đã giết hoàng đế | CH-02 (Mã Lục, lá thư của Thục phi) | **CH-04** (nghi) → **CH-08** (chứng cứ) |
 | S4 | Người và hồn thú cùng nguồn hồn; Thú Đình nhớ Diêu Quang | CH-01, CH-02 (Bạch Uyên) | **CH-05** |
 | S5 | Huyết Sa Chi Biến là vu oan | CH-01 (Cốt Đà nói dở), CH-03 (lời Sa Lâm, lời Tranh) | **CH-06** |
 | S6 | Huyền Thuẫn Tông để mất Vô Danh Cốt năm 1003 | CH-04 (tầm nhìn bia) | **CH-07** |
 | S7 | Thiên Cơ Lâu là chi sống sót của Thái Hằng; Tô Vấn và Cơ Huyền mang họ Mặc | CH-03 | **CH-07** |
 | S8 | Âm Quyển của Huyền Âm Các là nhịp nghi thức | CH-03 (ký hiệu nhạc phổ trong tàn quyển), CH-05 (Nhạc Linh nghe "tiếng hát dưới đất") | **CH-08** |
-| S9 | Khâu Bá từng là Tế Tự của Giáo, phản Giáo để cứu Tần Mặc | CH-01 | **CH-09** (Vô Tướng kể) |
+| S9 | Khâu Bá từng là Tế Tự của Giáo, phản Giáo để cứu Tần Mặc | CH-01, CH-02 (Tô Vấn khựng lại) | **CH-09** (Vô Tướng kể) |
 | S10 | Diêu Quang là phong ấn; **Hoàn Nguyên = xóa mọi cá thể** | CH-02 (lời kể của Bạch Uyên), CH-04 | **CH-09** |
 | S11 | Nghi thức có thể thiết kế lại để không cần một người hy sinh vĩnh viễn (Tân Ước), với hai điều kiện cứng: người giữ cốt chưa từng mở chế độ Chiến Đấu và đồng nhịp ≥ 30 ngày; thiếu một cốt thì người dẫn mang vết khuyết phải tự lấp và hóa phong ấn ([world-rules §1.4](../world/world-rules.md)) | – | **CH-09 → CH-10** |
 

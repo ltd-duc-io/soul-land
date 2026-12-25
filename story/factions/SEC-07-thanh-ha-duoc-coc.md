@@ -25,7 +25,7 @@ relations:
   - {to: FAC-01, kind: trade, score: 10, note: "Phái ngự y phó sứ tới Chiêu Kinh theo khế ước"}
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: territorial, score: -20, note: "Bách Thảo Nguyên"}
-events: [EVT-010, EVT-013, EVT-015, EVT-029, EVT-113, EVT-114, EVT-116, EVT-122, EVT-124, EVT-128, EVT-129, EVT-130]
+events: [EVT-010, EVT-013, EVT-015, EVT-029, EVT-111, EVT-113, EVT-114, EVT-116, EVT-122, EVT-124, EVT-128, EVT-129, EVT-130]
 chapters: [CH-04, CH-05, CH-08, CH-10]
 summary: "Tông môn y – độc ở Vân Trạch: cứu người và biết giết người bằng cùng một cây kim; bị chính đệ tử của mình biến thành công cụ giết hoàng đế."
 ---
@@ -128,7 +128,7 @@ Dược Cốc là **vết nứt kép**: nội gián Trình Dĩ dẫn tới cái 
 
 | Chương | Nhịp | Giao điểm |
 |---|---|---|
-| CH-04 | Trình Dĩ, ngự y riêng, hạ độc Hoàng đế Tiêu Hoằng bằng Tiêu Hồn Tán, độc mãn tính chế từ võ hồn Hủ Cốt Lan ([EVT-113](../world/timeline.md)). Lệ Thừa Chu đổ tội cho Chiêu Nguyệt | TP3 |
+| CH-04 | Đáp chiếu thu cốt rằng Thanh Mộc Châm đang nằm trên người bệnh ([EVT-111](../world/timeline.md)). Trình Dĩ, ngự y riêng, hạ độc Hoàng đế Tiêu Hoằng bằng Tiêu Hồn Tán, độc mãn tính chế từ võ hồn Hủ Cốt Lan ([EVT-113](../world/timeline.md)). Lệ Thừa Chu đổ tội cho Chiêu Nguyệt | TP3 |
 | CH-05 | Ôn Tố Tâm và Ôn Dư tới Vạn Linh Cốc dự hội nghị Bách Thảo Nguyên. Tín vật Dược Cốc bị gài tại hiện trường thảm sát Thanh Khê ([EVT-114](../world/timeline.md)). Ôn Dư nhận ra kim châm là hàng giả, nhưng tín vật lại là đồ thật; cô lờ mờ nghĩ tới Trình Dĩ mà không dám nói. Dược Cốc công khai bí mật Hồi Hồn Thảo; Ước tái lập ([EVT-116](../world/timeline.md)) với điều khoản chia ba Bách Thảo Nguyên | Tranh tài nguyên → liên minh |
 | CH-08 | Ôn Tố Tâm bỏ phiếu phá Cấm Ước ([EVT-122](../world/timeline.md)) vì món nợ ở Thanh Khê. Sau trận Chiêu Kinh, bà, Ôn Dư và Cầm Vân Khanh truy Trình Dĩ tới Mê Vụ Trạch và bắt sống hắn ([EVT-124](../world/timeline.md)); cuộc truy bắt làm lộ tổng đàn của Giáo. Bà nhận trách nhiệm về hắn trước Thập Nhị Minh | Phản bội; chứng cứ S3 |
 | CH-10 | Ôn Dư nhận chủ Thanh Mộc Châm ở tổng động viên 2001.02 và giữ vị trí D07 trong nghi thức; Dược Cốc lập trạm cứu thương lớn nhất chiến trường | Tân Ước |

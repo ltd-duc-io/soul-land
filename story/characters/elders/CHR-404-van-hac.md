@@ -77,7 +77,7 @@ Thận trọng, giữ lễ, đặt **chính danh** lên trên tình cảm. Ông 
 - **1990:** phản đối việc Lệ Thừa Chu bái tướng nhưng không được nghe ([EVT-027](../../world/timeline.md)).
 - **1995:** mẹ của Chiêu Nguyệt (Thục phi Mộc Thanh Dao, xuất thân Vạn Linh Cốc) chết đột ngột. Ông nghi Lệ Thừa Chu nhưng không tìm được dấu vết.
 - **1996:** khi Lệ Thừa Chu ép gả Chiêu Nguyệt cho cháu trai mình, ông bí mật tổ chức cho công chúa trốn tới Vạn Linh Cốc ([EVT-026](../../world/timeline.md)). **1997:** hoàng đế bắt đầu bệnh đúng lúc có ngự y riêng do Tể tướng tiến cử. Ông nghi, xin thử thuốc, nhưng mẫu nào cũng sạch. Lệ Thừa Chu vin vào đó khiến hoàng đế cấm ông vào nội điện.
-- **1998.04:** gửi thư mật cho Chiêu Nguyệt: "đến Vạn Tượng Thành, tìm người của Thiên Cơ Lâu" (CH-01). Ông không còn tới gần được hoàng đế, và hiểu rằng vua chỉ còn chịu nghe một mình con gái.
+- **1998.04:** gửi thư mật cho Chiêu Nguyệt: "đến Vạn Tượng Thành, tìm người của Thiên Cơ Lâu" (CH-01). Ông biết trạm nào cũng có mắt của Tể tướng, nên nhờ Phùng chưởng quầy chuyển qua người của Lâu. Ông không còn tới gần được hoàng đế, và hiểu rằng vua chỉ còn chịu nghe một mình con gái.
 
 ## 9. Võ hồn
 **Tiên Hạc** (MS-28): hạc trắng ánh sáng. Cơ chế **C08 Cộng Hưởng**: liên kết với những người ông bảo hộ, chia sẻ sát thương và truyền hồn lực. Điểm mạnh: hộ vệ và hỗ trợ đội hình. Điểm yếu: phải duy trì liên kết, sát thương bản thân không cao.
@@ -116,7 +116,7 @@ Quốc sư của [FAC-01](../../factions/FAC-01-dai-chieu-hoang-trieu.md), một
 Bảo vệ huyết mạch chính thống họ Tiêu; đưa Chiêu Nguyệt lên ngôi; giữ Chiêu Thiên Ấn khỏi tay kẻ không xứng.
 
 ## 17. Bí mật
-Ông biết hoàng đế Tiêu Hoằng đã bị đầu độc chậm từ HL 1997, nhưng không tìm ra nguồn độc. Ông nghi ngự y do Tể tướng tiến cử trước tiên và đã tự tay thử thuốc. Độc do một đệ tử Dược Cốc chế với công thức không ai biết, từng liều quá nhỏ để lộ ra, nên ông đành gạt ngự y khỏi diện nghi và đi tìm ở chỗ khác. Không có chứng cứ thì lời tố Tể tướng chỉ khiến ông bị đuổi khỏi kinh, nên ông giấu điều này với triều đình, và tự trách mình đến hết đời. Ông cũng biết truyền thống Quốc sư nhận chủ ấn thay vua có nghĩa là, về lý thuyết, **Quốc sư có thể dùng ấn chống lại hoàng đế**. Đó là lý do mọi Quốc sư phải thề "Tam Bất" trước Thái Miếu.
+Ông biết hoàng đế Tiêu Hoằng đã bị đầu độc chậm từ HL 1997, nhưng không tìm ra nguồn độc. Ông nghi ngự y do Tể tướng tiến cử trước tiên và đã tự tay thử thuốc. Độc do một đệ tử Dược Cốc chế với công thức không ai biết, từng liều quá nhỏ để lộ ra, nên ông đành gạt ngự y khỏi diện nghi và đi tìm ở chỗ khác. Tháng 11/1998, Chiêu Nguyệt nói với ông về mùi lan; hoàng đế bỏ thuốc ba ngày thì nguy kịch, và ông không dám thử lại. Không có chứng cứ thì lời tố Tể tướng chỉ khiến ông bị đuổi khỏi kinh, nên ông giấu điều này với triều đình, và tự trách mình đến hết đời. Ông cũng biết truyền thống Quốc sư nhận chủ ấn thay vua có nghĩa là, về lý thuyết, **Quốc sư có thể dùng ấn chống lại hoàng đế**. Đó là lý do mọi Quốc sư phải thề "Tam Bất" trước Thái Miếu.
 
 ## 18. Những biến cố quan trọng
 [EVT-026](../../world/timeline.md) · [EVT-112](../../world/timeline.md) · [EVT-113](../../world/timeline.md) · [EVT-123](../../world/timeline.md) · [EVT-128](../../world/timeline.md).
@@ -151,7 +151,7 @@ Sống. Thoái chức Quốc sư sau lễ đăng cơ của Chiêu Nguyệt (HL 2
 | Chương | Vai trò |
 |---|---|
 | CH-01 | Gửi thư mật cho Chiêu Nguyệt |
-| CH-04 | Đưa Chiêu Nguyệt vào cung; chứng kiến bia cộng minh; dùng *Hạc Quy Thiên Ngoại* cứu nhóm khỏi chính biến |
+| CH-04 | Đưa Chiêu Nguyệt vào cung; chứng kiến bia cộng minh; biết Tể tướng nhắm Chiêu Thiên Ấn nhưng phải chờ chiếu mới được dời; đêm chính biến bỏ Thái Miếu để cứu nàng; dùng *Hạc Quy Thiên Ngoại* cứu nhóm khỏi chính biến |
 | CH-05 | Dưỡng thương ở Vạn Linh Cốc (tới 1999.06); không dự hội nghị |
 | CH-08 | Chỉ huy Chiêu Kinh chi chiến cùng Mạnh Hàn Sương |
 | CH-10 | Hạ Ách; trao nhận chủ Chiêu Thiên Ấn cho Chiêu Nguyệt |

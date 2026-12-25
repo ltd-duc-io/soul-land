@@ -29,7 +29,7 @@ relations:
   - {to: CHR-406, kind: enemy, note: "Lĩnh Vực trùng của Ách quấy nhiễu khiên phản chấn"}
   - {to: CHR-204, kind: enemy, note: "Hạ Hầu Tranh tham gia tấn công Trấn Nhạc Sơn"}
 events: [EVT-030, EVT-120]
-chapters: [CH-07]
+chapters: [CH-04, CH-07]
 status_end: dead
 summary: "Lão tông chủ 231 tuổi, người có phòng thủ cao nhất đại lục và là người cuối cùng biết trọn sự thật năm 1003; chết đứng trước cửa Thủ Cốt Điện."
 ---
@@ -77,7 +77,7 @@ Huyết thống trực hệ của tổ sư Thạch Thủ Chân, thị tộc đá
 - **1858 – Hồn Danh:** hồn thú Cốt Sơn nổi loạn vì một đợt địa chấn, tràn về cửa Trấn Nhạc. Ông giữ cửa 12 ngày không lùi một bước, rồi hạ con đầu đàn Cốt Sơn Thạch Long Quy và hấp thụ hồn hoàn của nó (vòng 8). Đột phá R9.
 - **1880:** kế vị Tông chủ, nhận chủ Huyền Quy Thuẫn. Tông chủ tiền nhiệm truyền cho ông bí mật năm 1003.
 - **1983:** đêm Bắc Cương Địa Chấn ([EVT-024](../../world/timeline.md)), ô vân thứ 13 trên mặt thuẫn nóng lên. Ông hiểu ngay: nút chặn dưới Vực vừa lung lay, như tổ tiên từng ngờ năm 1720. Nói ra là lộ chuyện năm 1003, nên ông chỉ ghi vào nhật ký và lặng lẽ tăng tuần thủ ở Cốt Sơn. **1990:** con trai ông, Thạch Lũy, chết trong một chuyến tuần thủ ấy khi chặn Cốt Ma.
-- **1994:** sắp đặt hôn ước giữa cháu nội Thạch Kiên và Lạc Thanh Y ([EVT-030](../../world/timeline.md)). Hồn Triều sắp tới, con trai đã mất, và ông biết một mình Huyền Thuẫn không giữ nổi cửa. Ông cần Kiếm Các đứng cùng, nhưng chỉ nói với Lạc Thiên Hành rằng "Cốt Sơn không yên".
+- **1994:** sắp đặt hôn ước giữa cháu nội Thạch Kiên và Lạc Thanh Y ([EVT-030](../../world/timeline.md)). Hồn Triều sắp tới, con trai đã mất, và ông biết một mình Huyền Thuẫn không giữ nổi cửa. Ông cần Kiếm Các đứng cùng, nhưng chỉ nói với Lạc Thiên Hành rằng "Cốt Sơn không yên". **1998:** từ khi Lâu Bảng báo chí cực, ông hai lần gửi thư giục cưới sớm; Thiên Hành xin hoãn.
 - **1999.09:** đồng ý cho Thiên Cơ Lâu dùng Trấn Nhạc Sơn làm bẫy, rồi tử trận khi bẫy bị lộ.
 
 ## 9. Võ hồn

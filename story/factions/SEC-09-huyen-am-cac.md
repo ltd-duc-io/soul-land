@@ -25,8 +25,8 @@ relations:
   - {to: FAC-01, kind: trade, score: 30, note: "Nhạc sư cung đình, dạy nhạc cho hoàng tộc"}
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: neutral, score: 0}
-events: [EVT-011, EVT-013, EVT-015, EVT-114, EVT-122, EVT-123, EVT-125, EVT-128, EVT-129, EVT-130]
-chapters: [CH-05, CH-08, CH-09, CH-10]
+events: [EVT-011, EVT-013, EVT-015, EVT-111, EVT-114, EVT-122, EVT-123, EVT-125, EVT-128, EVT-129, EVT-130]
+chapters: [CH-04, CH-05, CH-08, CH-09, CH-10]
 summary: "Tông môn âm luật trên đảo giữa Vọng Nguyệt Hồ, gìn giữ một khúc cổ cầm thiêng suốt 1 500 năm mà không biết đó chính là nhịp của nghi thức cứu thế."
 ---
 
@@ -61,7 +61,7 @@ Ban trưởng lão gọi là **Thất Huyền** (7 ghế, mỗi người "giữ 
 |---|---|---|---|
 | Nhất Huyền | Lâm Khinh Ca | R7-T3 | Truyền thụ cầm pháp |
 | Tam Huyền | Lục Tri Âm | R6-T7 | Quản Âm Quyển; người duy nhất thuộc lòng toàn khúc ngoài Các chủ |
-| Ngũ Huyền | Tống Bích | R6-T2 | Nhạc sư trưởng ở cung đình Chiêu Kinh; bị Lệ Thừa Chu giam lỏng ở CH-04 |
+| Ngũ Huyền | Tống Bích | R6-T2 | Nhạc sư trưởng ở cung đình Chiêu Kinh; bị Lệ Thừa Chu giam lỏng ở CH-04 làm con tin, vì Các không nộp Tịch Âm Cầm |
 | Thất Huyền | *(để trống)* | – | Ghế nghi lễ, bỏ trống theo truyền thống, dành cho "người nối dây"; không phải chức trưởng lão nên không đòi cảnh giới, chưa có phiếu tới khi người giữ đạt R6 |
 
 ## 7. Nhân vật chủ chốt
@@ -123,6 +123,7 @@ Huyền Âm Các **không bị Giáo khai thác trực tiếp**. Nó là trụ c
 
 | Chương | Nhịp | Giao điểm |
 |---|---|---|
+| CH-04 | Các đáp chiếu thu cốt rằng đêm trăng tròn nào Tịch Âm Cầm cũng phải ở trên đảo ([EVT-111](../world/timeline.md)); Tống Bích bị giữ lại ở kinh | Hoàng triều |
 | CH-05 | Nhạc Linh theo Cầm Vân Khanh làm quan sát viên ở Hội nghị Vạn Linh. Ngồi trên Ước Thạch, cô nghe thấy "tiếng hát dưới đất"; Vân Khanh nhận ra nó giống đoạn mở đầu Âm Quyển và báo về, nhưng Tịch Dao gạt đi | Gợi S8 |
 | CH-08 | Tịch Dao mang 12 phiến Âm Quyển tới [EVT-122](../world/timeline.md). Nhạc Linh đối chiếu với tàn quyển Thái Hằng và nhận ra hai thứ trùng nhịp. Huyền Âm cùng Thương Tông và Vân Hạc tham gia [EVT-123](../world/timeline.md); Tịch Âm Cầm câm lặng hồn kỹ của Cấm Vệ phản loạn | S8; phục quốc |
 | CH-09 | Cầm Vân Khanh và Nhạc Linh vào [Diêu Quang Mộng Cảnh](../world/world-map.md) ([EVT-125](../world/timeline.md)). Nhạc Linh nghe được **dây thứ bảy** | S10, S11 |

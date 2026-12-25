@@ -156,6 +156,6 @@ Sống. Hậu truyện: Mạnh Kình thành người kế vị; Thương Tông n
 ## Theo dõi theo chương
 | Chương | Vai trò |
 |---|---|
-| [CH-04](../../main-story/chapter-04.md) | Xin hoãn Chiếu Thập Nhị Quy Triều; sau chính biến công bố điều khoản 1722, không công nhận tể tướng |
+| [CH-04](../../main-story/chapter-04.md) | Xin hoãn Chiếu Thập Nhị Quy Triều; cuối tháng 12 công bố điều khoản 1722, không công nhận tể tướng, bác cáo trạng nhắm vào Tần Mặc; quân bị thú triều giữ chân |
 | [CH-08](../../main-story/chapter-08.md) | Thuận có điều kiện ở Hội Nghị; nộp Băng Kiếp Mật Lục; dẫn 5 000 quân giải phóng Chiêu Kinh, cùng Vân Hạc bắt sống Lệ Thừa Chu |
 | [CH-10](../../main-story/chapter-10.md) | Trao D03 cho Mạnh Kình; cùng Vân Hạc hạ Ách |

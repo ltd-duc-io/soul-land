@@ -84,7 +84,7 @@ Con gái duy nhất của Các chủ [Lạc Thiên Hành](../leaders/CHR-301-lac
 - **1987:** Khai Hồn, Hồn Căn Ưu (T5). Chú [Lạc Kinh Hồng](../antagonists/CHR-203-lac-kinh-hong.md) dạy thế kiếm đầu tiên; cô sùng bái chú. Cùng năm, cha gửi cô cho [Ninh Thu Thủy](../elders/CHR-401-ninh-thu-thuy.md) làm đệ tử thân truyền.
 - **1990:** mẹ mất; từ đó sư phụ gần như thay mẹ nuôi dạy cô.
 - **1994 – EVT-030:** hôn ước với [Thạch Kiên](../supporting/CHR-102-thach-kien.md) để củng cố liên minh Kiếm Các – Huyền Thuẫn sau những lời xì xào về Kinh Hồng (không ai rõ chú cô lấy đâu ra Cổ Hoàn 68 000 năm để lên R8 năm 1990). Người mở lời là Thạch Trấn Nhạc, vì Cốt Sơn không yên.
-- **1998.03 – EVT-102:** thắng thí luyện Vấn Kiếm Đài nhờ Lâm Tiểu Mãn phát hiện thanh kiếm đấu cấp Linh được cấp cho cô đã bị tôi lạnh có chủ ý, rạn bên trong; cô đổi sang Thanh Phong Kiếm của mình. Trở thành ứng viên Thiếu Các chủ.
+- **1998.03 – EVT-102:** thắng thí luyện Vấn Kiếm Đài nhờ Lâm Tiểu Mãn phát hiện thanh kiếm đấu cấp Linh được cấp cho cô đã bị tôi lạnh có chủ ý, rạn bên trong; cô đổi sang Thanh Phong Kiếm của mình. Trở thành ứng viên Thiếu Các chủ, người đầu tiên được xét theo môn quy mới của cha.
 
 ## 9. Võ hồn
 [MS-02 Phong Ngân Kiếm](../../systems/martial-souls.md): chuỗi Tốc Kích, càng đánh càng nhanh. Điểm yếu là bị khống chế thì mất chuỗi. Trong cốt truyện, võ hồn chưa tiến hóa lên Cực phẩm: cả bốn vòng đều là hoàn săn, tương thích dưới 90%, nên chưa tích Hóa Độ (võ hồn Khí chỉ đạt ≥ 90% với Hoàn Ấn có giao ước, [martial-souls §2](../../systems/martial-souls.md)). Đây là tiềm năng hậu truyện: sớm nhất ở R7, nếu các vòng từ vòng 5 là Hoàn Ấn có giao ước.
@@ -141,7 +141,7 @@ Thiên Phong Kiếm Các. Cô là hiện thân của giá trị "danh dự, ki�
 ## 18. Những biến cố quan trọng
 - **EVT-102:** thắng Vấn Kiếm Đài dù bị phá hoại.
 - **EVT-106:** dẫn đội Kiếm Các tới rìa Lạc Nhật Cổ Thành vừa lộ ra, nhưng không vào được vì thiếu lệnh bài mặt trời khuyết.
-- **EVT-109:** ở Lạc Nhật, đội Kiếm Các bị Hắc Y phục kích đúng tuyến đường bí mật; chấp sự Viên Hữu Chính và 2 đệ tử Kiếm Các chết. Cô nhận ra có nội gián.
+- **EVT-109:** ở Lạc Nhật, đội Kiếm Các bị Hắc Y phục kích đúng tuyến đường bí mật; chấp sự Viên Hữu Chính và 2 đệ tử Kiếm Các chết. Lối rẽ ấy chỉ cô, Viên Hữu Chính và hội đồng trưởng lão biết, nên cô nhận ra có nội gián.
 - **EVT-117:** cùng Lâm Tiểu Mãn tìm thấy thư của Hạ Hầu Viêm và lời thú tội của Lạc Kinh Vân trong Tàng Kiếm Lâu.
 - **EVT-118:** Kinh Hồng đoạt kiếm. Cha cô trọng thương; Lâm Tiểu Mãn chặn Hắc Y Vệ định bắt cô làm con tin.
 - **EVT-119:** tại lễ đình chiến, cha cô ngồi cáng đọc to bức thư cô tìm được và cúi đầu tạ tội thay tổ tiên trước Hạ Hầu Trấn. Đình chiến. Cha trao nhận chủ Thiên Phong Kiếm cho cô.
@@ -176,7 +176,7 @@ Thiếu Các chủ dưới sự nhiếp chính của Ninh Thu Thủy cho đến 
 | CH-01 | Vấn Kiếm Đài; được cử dẫn đội đi Tây Lương | R3-T6 |
 | CH-02 | Ở Vạn Tượng Thành, đụng độ Liệt; chiến đấu cùng nhóm ở đấu giá | R3-T7 |
 | CH-03 | Mất đồng môn ở Lạc Nhật; giữ nửa tàn quyển | R3-T8 |
-| CH-04 | Phần phụ: về Thiên Phong Sơn báo tin nội gián cho cha; cha từ chối Chiếu Thập Nhị Quy Triều | R3-T8 |
+| CH-04 | Phần phụ: về Thiên Phong Sơn trình cha ba dấu vết đều chỉ về chú; cha hỏi riêng em rồi bảo cô giữ kín, nên cô quyết tự tìm chứng cứ. Cha từ chối Chiếu Thập Nhị Quy Triều | R3-T8 |
 | CH-05 | Phần phụ: ở lại Thiên Phong Sơn, theo dõi Lạc Kinh Hồng khi tin đồn Lạc Nhật lan rộng | R3-T9 |
 | CH-06 | Bức thư, Kinh Hồng phản, nhận chủ D01, đình chiến | R4-T2 |
 | CH-07 | Phần phụ: ổn định Kiếm Các; Ninh Thu Thủy luyện cho nàng chế độ Cộng Minh của D01 | R4-T3 |

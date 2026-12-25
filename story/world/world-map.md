@@ -105,13 +105,13 @@ Bí cảnh dưới sông băng, lộ ra theo chu kỳ Hồn Triều. Bên trong 
 Kinh đô Đại Chiêu, khoảng 1,2 triệu dân, xây trên đồng bằng sông Chiêu. Thành có 9 lớp tường; trong cùng là **Thái Cực Cung**. Thành được dựng HL 1010 trên nền doanh trại của liên quân sau Kiếp Hoàn Nguyên. Tài nguyên: tàng thư hoàng gia, kho hồn hoàn quốc khố. Sự kiện: chính biến [EVT-113](timeline.md) (CH-04), Chiêu Kinh chi chiến [EVT-123](timeline.md) (CH-08).
 
 ### LOC-31 · Khai Hồn Đàn
-Đàn tế giữa Chiêu Kinh, nơi đặt **Diêu Quang Bia gốc**, tấm duy nhất còn đủ các tầng văn tự. Mọi bản sao trên đại lục đều được tạc theo nó. Phần văn tự ẩn ở tầng thứ chín chỉ hiện ra khi có cộng minh với Nguyên Tâm ([EVT-112](timeline.md)).
+Đàn tế giữa Chiêu Kinh, nơi đặt **Diêu Quang Bia gốc**, tấm duy nhất còn đủ các tầng văn tự. Mọi bản sao trên đại lục đều được tạc theo nó. Bia gốc đặt sau cửa đá, chỉ mở trong đêm Khai Hồn Đại Tế, mười năm một lần; ngày thường trẻ em Khai Hồn trước bản sao dưới chân đàn. Phần văn tự ẩn ở tầng thứ chín chỉ hiện ra khi có cộng minh với Nguyên Tâm ([EVT-112](timeline.md)).
 
 ### LOC-06 · Thiên Phong Sơn
 Ngọn núi đá xám cao nhất phía bắc Trung Nguyên, gió quanh năm. Đây là trụ sở [SEC-01](../factions/SEC-01-thien-phong-kiem-cac.md), có 81 bậc **Kiếm Thê** và **Vấn Kiếm Đài** trên đỉnh. Tài nguyên: Phong Linh Thạch (dùng rèn kiếm hệ Phong), suối Thanh Tâm (hỗ trợ tu tâm pháp). Sinh vật: Phong Điêu, Ngân Vũ Hạc.
 
 ### LOC-09 · Vạn Tượng Thành
-Thành tự do ở ngã tư bốn vùng, không thuộc Sắc Phong mà nộp thuế khoán cho Đại Chiêu. Đây là chợ hồn hoàn lớn nhất đại lục, có cả chợ đen. [SEC-08 Thiên Cơ Lâu](../factions/SEC-08-thien-co-lau.md) chi phối ngầm qua mạng lưới thương hội. Trường `controller: SEC-08` ở danh sách đầu file chỉ nghĩa là thành đặt tổng lâu và chịu ảnh hưởng chi phối của Lâu; không ai cai quản trực tiếp, thành vẫn là thành tự do (`kind: free_city`). Thành nổi tiếng với "Lâu Bảng" (bảng xếp hạng thiên tài và bảng truy nã) do Thiên Cơ Lâu công bố. NPC: [Mã Lục](../characters/npcs/CHR-602-ma-luc.md).
+Thành tự do ở ngã tư bốn vùng, không thuộc Sắc Phong mà nộp thuế khoán cho Đại Chiêu. Đây là chợ hồn hoàn lớn nhất đại lục, có cả chợ đen. [SEC-08 Thiên Cơ Lâu](../factions/SEC-08-thien-co-lau.md) chi phối ngầm qua mạng lưới thương hội. Trường `controller: SEC-08` ở danh sách đầu file chỉ nghĩa là thành đặt tổng lâu và chịu ảnh hưởng chi phối của Lâu; không ai cai quản trực tiếp, thành vẫn là thành tự do (`kind: free_city`). Thành nổi tiếng với "Lâu Bảng" (bảng xếp hạng thiên tài và bảng truy nã) do Thiên Cơ Lâu công bố. Tháng bảy hằng năm thành mở **hội đấu giá Cổ Hoàn**, dịp hiếm hoi mọi thế lực ngồi chung một sảnh. NPC: [Mã Lục](../characters/npcs/CHR-602-ma-luc.md).
 
 ### LOC-32 · Ngọa Long Lĩnh
 Dãy đồi rộng giữa Trung Nguyên và Vân Trạch, có nhiều **Linh Mạch** nhỏ nhưng không thế lực nào chiếm vì nằm trên ranh giới hai chính thể và từng là chiến địa trong Kiếp Hoàn Nguyên. Thổ phỉ và hồn thú cấp thấp hoạt động ở đây. **Đây là vùng ứng viên chính cho người chơi lập tông** (xem [sect-founding.md](../player-progression/sect-founding.md)).

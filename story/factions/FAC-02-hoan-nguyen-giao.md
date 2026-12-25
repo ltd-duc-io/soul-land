@@ -148,7 +148,7 @@ Phản diện chính, hiện diện ở mọi chương. Mỗi vết nứt của 
 |---|---|---|---|---|
 | 0. Chuẩn bị | 1860 – 1997 | Cài người, thu tri thức | Lệ Thừa Chu, Trình Dĩ, Kinh Hồng, Tranh | Hoàn thành |
 | 1. Bắt vật chứa | 1998.03 | Bắt Tần Mặc | Thảm sát Sương Khẩu ([EVT-101](../world/timeline.md)) | **Thất bại** (Khâu Bá, Bạch Uyên, Thương Tông) |
-| 2. Thu tri thức | 1998.05 – 09 | Tàn quyển Lạc Nhật | [EVT-109](../world/timeline.md) | Lấy được một nửa |
+| 2. Thu tri thức | 1998.05 – 09 | Tàn quyển Lạc Nhật | [EVT-109](../world/timeline.md) | Đào được tới sảnh thứ ba, phải chờ nhóm Tô Vấn mở cửa trong; lấy được một nửa |
 | 3. Chiếm hoàng triều | 1998.10 – 12 | Thu Nguyên Cốt bằng chiếu chỉ; chiếm Chiêu Thiên Ấn | [EVT-111](../world/timeline.md), [EVT-113](../world/timeline.md) | Chiếm Ấn; các tông từ chối nộp cốt |
 | 4. Chia rẽ | 1999.02 – 07 | Chiến tranh người – thú; nội chiến Kiếm – Đao; đoạt Thiên Phong Kiếm | [EVT-114](../world/timeline.md), [EVT-118](../world/timeline.md) | **Thất bại**: Ước tái lập, Kiếm – Đao đình chiến; được Xích Vẫn |
 | 5. Đoạt cốt | 1999.09 | Huyền Quy Thuẫn + thạch bản vị trí Vô Danh Cốt | [EVT-120](../world/timeline.md) | Thành công |

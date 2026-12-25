@@ -1,8 +1,8 @@
 {
  "stats": {
-  "generated": "2026-12-25T07:07:30.182Z",
+  "generated": "2026-12-25T07:46:56.096Z",
   "nodes": 190,
-  "edges": 1932,
+  "edges": 1938,
   "byType": {
    "character": 50,
    "faction": 3,
@@ -64,7 +64,7 @@
    "sect": "FAC-02",
    "status": "dead",
    "species": "human",
-   "degree": 41
+   "degree": 42
   },
   {
    "id": "CHR-204",
@@ -480,7 +480,7 @@
    "sect": "SEC-06",
    "status": "dead",
    "species": "human",
-   "degree": 20
+   "degree": 21
   },
   {
    "id": "CHR-307",
@@ -926,7 +926,7 @@
    "founded": 300,
    "rank": "Đại Tông",
    "emblem": "Lá sen nửa xanh nửa tím nổi trên dòng sông",
-   "degree": 48
+   "degree": 49
   },
   {
    "id": "SEC-08",
@@ -937,7 +937,7 @@
    "founded": 1010,
    "rank": "Đại Tông (bề ngoài: thương hội)",
    "emblem": "Con mắt mở giữa vòng bát quái, con ngươi là một ô vuông nhỏ",
-   "degree": 63
+   "degree": 64
   },
   {
    "id": "SEC-09",
@@ -948,7 +948,7 @@
    "founded": 520,
    "rank": "Đại Tông",
    "emblem": "Trăng tròn treo trên bảy dây đàn, dây thứ bảy đứt",
-   "degree": 48
+   "degree": 50
   },
   {
    "id": "CH-01",
@@ -981,7 +981,8 @@
    "reveals": [
     "Gợi S1: tín vật Thái Hằng xuất hiện ở đấu giá",
     "Gợi S3: người mua đeo mặt nạ trả bằng bạc quốc khố",
-    "Gợi S4, S10: lời kể của Thú Đình về cô gái đi xuống và không trở lại"
+    "Gợi S4, S10: lời kể của Thú Đình về cô gái đi xuống và không trở lại",
+    "Gợi S9: Tô Vấn khựng lại khi nghe tên võ hồn của Khâu Bá"
    ],
    "degree": 25
   },
@@ -1015,11 +1016,11 @@
    },
    "reveals": [
     "S2: Tần Mặc mang tia Nguyên Tâm, Không Hồn là vết khuyết",
-    "S3 (nghi): Tể tướng liên quan cái chết của hoàng đế",
+    "S3 (nghi): Tể tướng là người của Giáo, liên quan cái chết của hoàng đế",
     "Gợi S6: tầm nhìn về Thủ Cốt Điện vỡ",
     "Gợi S10: Diêu Quang đi xuống Vực"
    ],
-   "degree": 32
+   "degree": 35
   },
   {
    "id": "CH-05",
@@ -2535,7 +2536,7 @@
    "era": "hien-tai",
    "chapter": "CH-04",
    "multi": true,
-   "degree": 18
+   "degree": 21
   },
   {
    "id": "EVT-112",
@@ -9384,6 +9385,24 @@
    "label": "tham gia"
   },
   {
+   "s": "SEC-07",
+   "t": "EVT-111",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "SEC-08",
+   "t": "EVT-111",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "SEC-09",
+   "t": "EVT-111",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
    "s": "CH-04",
    "t": "EVT-111",
    "type": "contains",
@@ -11052,6 +11071,18 @@
    "label": "xuất hiện"
   },
   {
+   "s": "CHR-306",
+   "t": "CH-04",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
+   "s": "CHR-203",
+   "t": "CH-04",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
    "s": "CHR-704",
    "t": "CH-04",
    "type": "appears",
@@ -11113,6 +11144,12 @@
   },
   {
    "s": "SEC-06",
+   "t": "CH-04",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
+   "s": "SEC-09",
    "t": "CH-04",
    "type": "appears",
    "label": "xuất hiện"

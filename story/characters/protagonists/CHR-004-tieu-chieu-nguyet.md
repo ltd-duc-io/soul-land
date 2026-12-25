@@ -145,14 +145,14 @@ Linh Đằng Tiên → Nguyệt Linh Tiêu (sáo ngọc của mẹ). HL 2001.02,
 3. (CH-08 →) Dùng ngai vàng để phá bỏ chính thứ đã tạo ra Lệ Thừa Chu: Sắc Phong và quyền lực không bị kiểm soát.
 
 ## 17. Bí mật
-- Từ năm 13 tuổi cô đã nghi Lệ Thừa Chu giết mẹ. Lá thư cuối của mẹ có câu "người đeo mặt nạ trắng ở thư phòng Tể tướng". Cô giữ lá thư suốt ba năm vì không ai tin một đứa trẻ.
+- Từ năm 13 tuổi cô đã nghi Lệ Thừa Chu giết mẹ. Lá thư cuối của mẹ có câu "người đeo mặt nạ trắng ở thư phòng Tể tướng". Cô giữ lá thư suốt ba năm vì không ai tin một đứa trẻ, tới CH-04 mới cho cha và Vân Hạc đọc.
 - Cô không muốn làm nữ đế. Cô chấp nhận vì không còn ai khác có thể xóa Sắc Phong.
 
 ## 18. Những biến cố quan trọng
 - **EVT-104:** bị truy sát ở Vạn Linh Cốc; nhận thư Vân Hạc hẹn ở Vạn Tượng Thành.
 - **EVT-108:** gặp Tô Vấn, liên lạc viên của Vân Hạc; chiến đấu cùng nhóm.
 - **EVT-112:** lẻn vào Khai Hồn Đàn cùng Vân Hạc, chứng kiến Tần Mặc làm bia cộng minh.
-- **EVT-113:** gặp cha lần cuối; ông chết vì độc; cô bị vu tội; thoát qua địa đạo Túy Tiên Lâu.
+- **EVT-113:** gặp cha lần cuối, từng xin ông bỏ thuốc mà ông suýt chết nên không dám ngừng nữa; ông chết vì độc; cô bị vu tội; thoát qua địa đạo Túy Tiên Lâu.
 - **EVT-114/116:** dùng Hồn Ngữ ngăn bầy hồn thú tàn sát Thanh Khê; làm trung gian tái lập Ước Mãng Hoang.
 - **EVT-122/123:** dẫn liên quân chiếm lại Chiêu Kinh; được tôn làm nhiếp chính; chiếu đầu tiên minh oan cho Đao Môn.
 - **EVT-129/130:** cầm Chiêu Thiên Ấn trong nghi thức; lên ngôi; xóa Sắc Phong; mời Đao Môn mở phân đường ở Trung Nguyên.

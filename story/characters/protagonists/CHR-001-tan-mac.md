@@ -157,7 +157,7 @@ Thương Tông nhận cậu làm **ký danh đệ tử**: có thân phận, đư
 - **EVT-101 Thảm sát Sương Khẩu:** Ách dẫn Hắc Y tấn công. Khâu Bá lộ thực lực R6, chặn Ách để cậu chạy và chết.
 - **EVT-105 Hiến Hoàn:** hấp hối trong rừng tuyết, cậu được Bạch Uyên trao Hoàn Ấn 400 năm. Đây là hồn hoàn đầu tiên bám được vào Không Hồn.
 - **EVT-106 Băng Tuyền Bí Cảnh:** theo lời gọi của Hoàn Ấn gặp lại Bạch Uyên; dùng Băng Tuyền Linh Nhũ, từ R2-T1 lên R2-T7.
-- **EVT-109/110 Lạc Nhật Cổ Thành:** hấp thụ Cổ Hoàn Mặc Lan dưới trận hộ pháp của Tô Vấn; thấy ký ức nghi thức.
+- **EVT-109/110 Lạc Nhật Cổ Thành:** hấp thụ Cổ Hoàn Mặc Lan dưới trận hộ pháp của Tô Vấn; thấy ký ức nghi thức. Cậu cũng thấy Tô Vấn giấu mình hai chuyện: vì sao anh khựng lại khi nghe tên võ hồn của ông (CH-02), và lá thư anh gửi trong đêm sau trận.
 - **EVT-112 Bia cộng minh:** làm tầng thứ chín của bia gốc bùng lên; trong ảo ảnh, Diêu Quang nói với cậu "Mười hai hợp. Một dẫn. Tim yên." Vân Hạc đọc được một phần tầng chín và cho biết cậu mang tia Nguyên Tâm.
 - **EVT-113 Chính biến:** thoát khỏi Chiêu Kinh cùng Chiêu Nguyệt qua địa đạo của Phùng chưởng quầy.
 - **EVT-114–116 Thanh Khê:** truy dấu Phệ Hồn Trùng, chứng minh vụ thảm sát là do Giáo; nhận Hoàn Ấn Thương Ngô.

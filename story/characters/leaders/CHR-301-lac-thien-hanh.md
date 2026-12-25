@@ -133,9 +133,9 @@ Các chủ đời 38 của [SEC-01](../../factions/SEC-01-thien-phong-kiem-cac.m
 Giữ Kiếm Các nguyên vẹn và trao lại cho người xứng đáng. Sau 1999: trả món nợ 550 năm với Đao Môn.
 
 ## 17. Bí mật
-1. Ông từng nghi Kinh Hồng chém người đầu hàng năm 1952, nhưng chọn ém nhẹm "vì danh dự họ Lạc". Năm 1960 ông lại che cho em trước Vạn Linh Cốc trong vụ Bạch Hồng Điểu. Ông chưa từng nói ra; ở CH-10, chính ông phải lấy thân chặn kiếm của em trai.
+1. Ông từng nghi Kinh Hồng chém người đầu hàng năm 1952, nhưng chọn ém nhẹm "vì danh dự họ Lạc". Năm 1960 ông lại che cho em trước Vạn Linh Cốc trong vụ Bạch Hồng Điểu. Tháng 10/1998, khi Thanh Y trình ba dấu vết về nội gián, ông hỏi riêng em, nghe một lời chối, và che lần thứ ba. Ông chưa từng nói ra; ở CH-10, chính ông phải lấy thân chặn kiếm của em trai.
 2. Ông biết chiếc hộp niêm phong trong Tàng Kiếm Lâu tồn tại, nhưng không biết nội dung.
-3. Ông biết võ hồn của Thanh Y chỉ là biến thể nhẹ Phong Ngân Kiếm, không đủ chuẩn kế vị theo môn quy cũ; môn quy ấy còn ghi con gái gả sang tông khác thì mất quyền kế vị, điều ông chỉ nghĩ tới sau khi đã ký hôn ước 1994. Từ 1996 ông âm thầm soạn bản sửa môn quy để người kế vị được xét bằng thí luyện thay vì huyết mạch hay hôn sự, nhưng chưa dám công bố.
+3. Ông biết võ hồn của Thanh Y chỉ là biến thể nhẹ Phong Ngân Kiếm, không đủ chuẩn kế vị theo môn quy cũ; môn quy ấy còn ghi con gái gả sang tông khác thì mất quyền kế vị, điều ông chỉ nghĩ tới sau khi đã ký hôn ước 1994. Từ 1996 ông âm thầm soạn bản sửa môn quy để người kế vị được xét bằng thí luyện thay vì huyết mạch hay hôn sự, nhưng chưa dám công bố; tới thí luyện tháng 3/1998 ông mới đưa ra trước hội đồng.
 
 ## 18. Những biến cố quan trọng
 1958 kế vị (EVT-023) · 1972 Hồn Danh · 1994 hôn ước ([EVT-030](../../world/timeline.md)) · 1998.03 thí luyện ([EVT-102](../../world/timeline.md)) · 1998.10 từ chối khéo Chiếu Thập Nhị Quy Triều ([EVT-111](../../world/timeline.md)) · 1999.06 chân tướng Huyết Sa ([EVT-117](../../world/timeline.md)) · 1999.07 bị đánh lén (EVT-118), đình chiến ([EVT-119](../../world/timeline.md)) · 2000.01 Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)) · 2001.03 Vực Khởi Nguyên ([EVT-128](../../world/timeline.md)).
@@ -162,7 +162,7 @@ Từ người canh giữ lịch sử chính thống thành người công khai p
 | Chương | Vai trò |
 |---|---|
 | [CH-01](../../main-story/chapter-01.md) | Chủ trì thí luyện kế vị; chấp thuận đề nghị của Kinh Hồng giao Thanh Y đội điều tra Lạc Nhật |
-| [CH-04](../../main-story/chapter-04.md) | Từ chối khéo Chiếu Thập Nhị Quy Triều |
+| [CH-04](../../main-story/chapter-04.md) | Nghe Thanh Y trình về nội gián, che cho em lần thứ ba; hoãn lời giục cưới của Thạch Trấn Nhạc; từ chối khéo Chiếu Thập Nhị Quy Triều |
 | [CH-06](../../main-story/chapter-06.md) | Bị đánh lén; giữ kiếm; đọc thư tạ tội; trao D01 cho Thanh Y; đình chiến |
 | [CH-08](../../main-story/chapter-08.md) | Ngồi cáng dự Hội Nghị; im lặng khi Cơ Huyền nói về Thái Hằng, rồi để Thanh Y thay mình bỏ phiếu phá Cấm Ước |
 | [CH-10](../../main-story/chapter-10.md) | Chặn Kinh Hồng cho Hạ Hầu Trấn; hậu truyện: lui về tĩnh dưỡng |
