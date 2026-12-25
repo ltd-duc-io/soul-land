@@ -1,8 +1,8 @@
 {
  "stats": {
-  "generated": "2026-12-25T03:20:05.346Z",
+  "generated": "2026-12-25T03:47:57.144Z",
   "nodes": 190,
-  "edges": 1928,
+  "edges": 1931,
   "byType": {
    "character": 50,
    "faction": 3,
@@ -860,7 +860,7 @@
    "founded": 12,
    "rank": "Thượng Tông",
    "emblem": "Thanh kiếm xuyên ba vòng gió",
-   "degree": 70
+   "degree": 71
   },
   {
    "id": "SEC-02",
@@ -915,7 +915,7 @@
    "founded": 0,
    "rank": "Thượng Tông",
    "emblem": "Mai rùa mang hình núi, chín vân đá xếp quanh một ô trống ở giữa",
-   "degree": 56
+   "degree": 57
   },
   {
    "id": "SEC-07",
@@ -2237,7 +2237,7 @@
    "era": "loan-ky",
    "chapter": null,
    "multi": true,
-   "degree": 16
+   "degree": 17
   },
   {
    "id": "EVT-016",
@@ -2281,7 +2281,7 @@
    "era": "loan-ky",
    "chapter": null,
    "multi": true,
-   "degree": 16
+   "degree": 17
   },
   {
    "id": "EVT-020",
@@ -2291,8 +2291,8 @@
    "year": 1720,
    "era": "loan-ky",
    "chapter": null,
-   "multi": false,
-   "degree": 7
+   "multi": true,
+   "degree": 9
   },
   {
    "id": "EVT-021",
@@ -8670,6 +8670,12 @@
    "label": "dẫn tới"
   },
   {
+   "s": "EVT-015",
+   "t": "EVT-019",
+   "type": "cause",
+   "label": "dẫn tới"
+  },
+  {
    "s": "EVT-018",
    "t": "EVT-019",
    "type": "cause",
@@ -8716,6 +8722,18 @@
    "t": "LOC-01",
    "type": "at",
    "label": "tại"
+  },
+  {
+   "s": "SEC-01",
+   "t": "EVT-020",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "SEC-06",
+   "t": "EVT-020",
+   "type": "participates",
+   "label": "tham gia"
   },
   {
    "s": "FAC-01",

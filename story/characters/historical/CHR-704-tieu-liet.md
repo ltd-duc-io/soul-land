@@ -63,12 +63,13 @@ Con trai trưởng của **Tiêu Hành Viễn**, người giữ Chiêu Thiên �
 
 ## 8. Lịch sử cá nhân
 - **1003.03 · Kiếp Hoàn Nguyên ([EVT-013](../../world/timeline.md)):** 28 tuổi, đi theo cha trong liên quân. Cha tử trận trên Cộng Minh Đài, nhưng kịp truyền **di mệnh** chỉ định ông là người kế. Ông chạm vào Chiêu Thiên Ấn và nhận chủ ngay trên đài ([divine-weapons §1.1](../../systems/divine-weapons.md), con đường 2), ban đầu chỉ ở chế độ Cộng Minh vì cảnh giới còn thấp.
-- **1004 · Phần Thư Lệnh ([EVT-014](../../world/timeline.md)):** với danh nghĩa dòng Minh Chủ, ban lệnh thiêu hủy Thái Hằng Di Chỉ cùng thư tịch; Kiếm Các và Huyền Thuẫn ký tên và dẫn đầu thi hành.
+- **1004 · Phần Thư Lệnh ([EVT-014](../../world/timeline.md)):** với danh nghĩa dòng Minh Chủ, ban lệnh thiêu hủy Thái Hằng Di Chỉ cùng thư tịch; Kiếm Các và Huyền Thuẫn ký tên và dẫn đầu thi hành. Lệnh cấm luôn việc nói tới chuyện gia cố phong ấn.
 - **1004 · Cấm Ước Thập Nhị ([EVT-015](../../world/timeline.md)):** đề xướng và đóng dấu Chiêu Thiên Ấn lên luật cấm tập hợp từ 3 Nguyên Cốt trở lên.
 - **1010 · Lập quốc ([EVT-018](../../world/timeline.md)):** thống nhất các thành Trung Nguyên đang hỗn loạn bằng quân đội và danh nghĩa Minh Chủ, xưng Chiêu Liệt Đế, lập **chế độ Sắc Phong**.
 - **1012:** ban **Khai Hồn Lễ phổ cập**: mọi trẻ 6 tuổi trên lãnh thổ được Khai Hồn miễn phí tại Khai Hồn Đàn và bản sao bia ở các làng.
 - **≈ 1060:** đạt R8, lần đầu dùng ấn ở chế độ Chiến Đấu.
-- **1088:** băng hà. Truyền thống "Quốc sư nhận chủ thay hoàng đế khi hoàng đế chưa đủ R8" bắt đầu từ các đời sau.
+- **1004 – 1088 · Lùng hai cốt thất lạc:** ông tin tàn dư Thái Hằng giữ cả Diệt Hồn Liêm lẫn Vô Danh Cốt, vì Huyền Thuẫn khai như vậy. Quân của ông nhiều lần lùng khắp Vân Trạch mà không thấy gì trong sương Mê Vụ.
+- **1088:** băng hà, cuộc lùng tìm nguội dần theo các đời sau. Truyền thống "Quốc sư nhận chủ thay hoàng đế khi hoàng đế chưa đủ R8" bắt đầu từ các đời sau.
 
 ## 9. Võ hồn
 **Kim Ô Liệt Nhật** (MS-45). Cơ chế **C11 Xung Phong**: quãng đường lao tới hóa thành uy lực, bốc lên như lửa mặt trời thanh tẩy; mạnh nhất khi ông dẫn đầu quân đội của mình xung trận.

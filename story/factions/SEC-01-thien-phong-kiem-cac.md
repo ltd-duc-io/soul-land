@@ -25,7 +25,7 @@ relations:
   - {to: FAC-01, kind: vassal, score: 30, note: "Được Sắc Phong; nghĩa vụ quân sự khi có chiến tranh"}
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: neutral, score: 0}
-events: [EVT-009, EVT-013, EVT-014, EVT-015, EVT-019, EVT-023, EVT-030, EVT-102, EVT-106, EVT-109, EVT-111, EVT-117, EVT-118, EVT-119, EVT-122, EVT-128, EVT-129, EVT-130]
+events: [EVT-009, EVT-013, EVT-014, EVT-015, EVT-019, EVT-020, EVT-023, EVT-030, EVT-102, EVT-106, EVT-109, EVT-111, EVT-117, EVT-118, EVT-119, EVT-122, EVT-128, EVT-129, EVT-130]
 chapters: [CH-01, CH-02, CH-03, CH-04, CH-06, CH-08, CH-09, CH-10]
 summary: "Kiếm phái danh giá nhất Trung Nguyên, sống bằng danh dự – và giấu một lời vu oan 550 năm."
 ---
@@ -43,9 +43,10 @@ Một thanh kiếm thẳng xuyên qua ba vòng gió xoắn. Ba vòng gió tượ
 ## 3. Lịch sử hình thành
 - **HL 0:** Lạc Phong, một kiếm khách lang bạt, nhận Nguyên Cốt thứ nhất tại [Hội Thề Thập Nhị](../world/timeline.md) và chọn hình thái kiếm, tức [Thiên Phong Kiếm](../weapons/divine/WPN-D01-thien-phong-kiem.md).
 - **HL 12 ([EVT-009](../world/timeline.md)):** Lạc Phong dựng các đầu tiên trên đỉnh [Thiên Phong Sơn](../world/world-map.md), nhận 9 đệ tử. Các này trở thành Kiếm Các.
-- **HL 1003 ([EVT-013](../world/timeline.md)):** Kiếm Các là một trong hai mũi giáo chính của liên quân lao vào Cộng Minh Đài, chém tan đội hộ pháp Thái Hằng. Sau đó Kiếm Các cùng Huyền Thuẫn Tông thi hành **Phần Thư Lệnh** ([EVT-014](../world/timeline.md)) và ký **Cấm Ước Thập Nhị** ([EVT-015](../world/timeline.md)). Đây là đỉnh cao danh vọng của Kiếm Các, nhưng cũng là nguồn gốc mối hận ngầm của Thiên Cơ Lâu.
+- **HL 1003 ([EVT-013](../world/timeline.md)):** Kiếm Các là một trong hai mũi giáo chính của liên quân lao vào Cộng Minh Đài, chém tan đội hộ pháp Thái Hằng. Họ đuổi Mặc Uyên, kẻ mang Diệt Hồn Liêm bỏ chạy, tới Ngọa Long Lĩnh, mất nhiều đệ tử ở đó rồi mất dấu. Sau đó Kiếm Các cùng Huyền Thuẫn Tông thi hành **Phần Thư Lệnh** ([EVT-014](../world/timeline.md)) và ký **Cấm Ước Thập Nhị** ([EVT-015](../world/timeline.md)). Đây là đỉnh cao danh vọng của Kiếm Các, nhưng cũng là nguồn gốc mối hận ngầm của Thiên Cơ Lâu.
 - **HL 1010:** nhận Sắc Phong của Đại Chiêu, trở thành "kiếm của triều đình" ở phương bắc.
 - **HL 1450 ([EVT-019](../world/timeline.md)):** **Huyết Sa Chi Biến.** Chỉ huy Kiếm Các **Lạc Kinh Vân** bỏ chạy giữa trận Cốt Ma, rồi vu cho [Hạ Hầu Viêm](../characters/historical/CHR-705-ha-hau-viem.md) cấu kết. Đao Môn bị trục xuất. Lạc Kinh Vân được phong "Hộ Quốc Kiếm Sư"; về già ông viết một bản tự thú, niêm phong trong mật thất **Tàng Kiếm Lâu** cùng bức thư cuối của Hạ Hầu Viêm.
+- **HL 1720 – 1722 ([EVT-020](../world/timeline.md)):** theo nghĩa vụ Sắc Phong, Kiếm Các gửi đệ tử lên giữ eo Hàn Khẩu cùng họ Mạnh trong Băng Kiếp. Tình đồng minh với Phá Quân Thương Tông bắt đầu từ đây.
 - **HL 1958 ([EVT-023](../world/timeline.md)):** Các chủ đời 37 **Lạc Vân Tiêu** chọn trưởng tử [Lạc Thiên Hành](../characters/leaders/CHR-301-lac-thien-hanh.md) kế vị và nhận chủ Thiên Phong Kiếm, gạt [Lạc Kinh Hồng](../characters/antagonists/CHR-203-lac-kinh-hong.md), người được xem là kiếm tài bậc nhất cùng thế hệ, vì "kiếm của Kinh Hồng không có vỏ".
 
 ## 4. Người sáng lập

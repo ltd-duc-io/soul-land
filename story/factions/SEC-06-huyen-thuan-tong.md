@@ -25,7 +25,7 @@ relations:
   - {to: FAC-01, kind: vassal, score: 40, note: "Chịu Sắc Phong, nhận thuế canh Cốt Sơn"}
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: neutral, score: 0}
-events: [EVT-008, EVT-012, EVT-013, EVT-014, EVT-015, EVT-019, EVT-030, EVT-111, EVT-120, EVT-122, EVT-128, EVT-129, EVT-130]
+events: [EVT-008, EVT-012, EVT-013, EVT-014, EVT-015, EVT-019, EVT-020, EVT-030, EVT-111, EVT-120, EVT-122, EVT-128, EVT-129, EVT-130]
 chapters: [CH-04, CH-06, CH-07, CH-08, CH-10]
 summary: "Tông môn phòng ngự canh cửa Cốt Sơn suốt 2 000 năm, mang một nỗi nhục chưa ai biết: chính họ đã để mất Vô Danh Cốt."
 ---
@@ -44,9 +44,10 @@ Một mai rùa đen mang hình núi. Chín vân đá xếp quanh một ô trốn
 - **HL 0 – Hội Thề Thập Nhị** ([EVT-008](../world/timeline.md)): **Thạch Thủ Chân**, một thủ lĩnh thị tộc đá ở chân Cốt Sơn, nhận Nguyên Cốt hình thuẫn (sau gọi là Huyền Quy Thuẫn). Ông được giao thêm nhiệm vụ niêm phong đại cốt thứ mười hai, vì ở chí cực HL −1 chính ông đã mang nó ra khỏi miệng Vực ([EVT-032](../world/timeline.md)). Ông dựng **Thủ Cốt Điện** trong lòng Trấn Nhạc Sơn và lập tông ngay năm đó. Huyền Thuẫn là một trong ba tông lâu đời nhất còn tồn tại.
 - **HL 0 – 1000:** tông chuyên canh Cốt Sơn, trấn áp Cốt Ma, khai thác Cốt Tinh theo hạn ngạch do Hội Thề định. Tông này không bao giờ tranh lãnh địa.
 - **HL 1000 – 1003 – Hồn Triều và Kiếp Hoàn Nguyên** ([EVT-012](../world/timeline.md), [EVT-013](../world/timeline.md)): theo kế hoạch của Thái Hằng Tông, Vô Danh Cốt chỉ được đưa xuống Cộng Minh Đài ở khoảnh khắc cuối, nên nó vẫn nằm trong Thủ Cốt Điện. Tông chủ đời ấy là Thạch Bàn Vân mang Huyền Quy Thuẫn lên đài, giữ vị trí D06. Khi Mặc Vô Cực đảo chiều cộng minh, xung kích lan dọc đại cốt Cốt Sơn, đánh vỡ Thủ Cốt Điện và hút Vô Danh Cốt xuống Vực Khởi Nguyên, nơi nó kẹt ở thành vực. Bàn Vân đang dùng thuẫn chắn xung kích cho liên quân trên đài nên không về kịp, và chết vì kiệt lực. Trong nhóm đệ tử canh điện chỉ còn **Thạch Viễn** sống sót, hai tay gãy; ông kế vị và lập lời thề im lặng (chi tiết người giữ thuẫn ở [WPN-D06](../weapons/divine/WPN-D06-huyen-quy-thuan.md)).
-- **HL 1004:** Huyền Thuẫn cùng Kiếm Các dẫn đầu việc thiêu Thái Hằng Di Chỉ (**Phần Thư Lệnh**, [EVT-014](../world/timeline.md)) và ký Cấm Ước ([EVT-015](../world/timeline.md)). Bản ghi chính thức của tông viết "Vô Danh Cốt bị nghịch tông Thái Hằng cướp mất". Đây là lời nói dối nền móng của tông.
+- **HL 1004:** Huyền Thuẫn cùng Kiếm Các dẫn đầu việc thiêu Thái Hằng Di Chỉ (**Phần Thư Lệnh**, [EVT-014](../world/timeline.md)) và ký Cấm Ước ([EVT-015](../world/timeline.md)). Bản ghi chính thức của tông viết "Vô Danh Cốt bị nghịch tông Thái Hằng cướp mất". Đây là lời nói dối nền móng của tông: vì nó, Tiêu Liệt lùng tàn dư Thái Hằng suốt đời để tìm một cốt không hề ở trong tay họ.
 - **HL 1010 →:** nhận Sắc Phong từ Đại Chiêu, đổi lấy quyền thu "thuế canh Cốt Sơn" từ mọi đoàn khai thác.
-- **HL 1450:** đứng về phía Kiếm Các trong Huyết Sa Chi Biến ([EVT-019](../world/timeline.md)), dù trưởng lão đời ấy nghi ngờ lời buộc tội Hạ Hầu Viêm. Từ đó Đao Môn coi Huyền Thuẫn là kẻ đồng lõa.
+- **HL 1450:** Mạch Triều làm Cốt Ma tràn ra cả hai phía Cốt Sơn. Tông dồn người giữ cửa bắc và xin triều đình chặn phía nam, nơi không có tông nào canh thường trực từ khi Thái Hằng bị diệt. Không thấy trận ở bãi cát, chỉ nghe Kiếm Các kể lại, tông đứng về phía Kiếm Các trong Huyết Sa Chi Biến ([EVT-019](../world/timeline.md)), dù trưởng lão đời ấy nghi ngờ lời buộc tội Hạ Hầu Viêm. Từ đó Đao Môn coi Huyền Thuẫn là kẻ đồng lõa.
+- **HL 1720 – 1722** ([EVT-020](../world/timeline.md)): phong ấn rò rỉ làm Cốt Ma nổi loạn trước khi băng đóng ở Hàn Khẩu. Tông giữ cửa bắc suốt hai năm nên không lên ải giúp họ Mạnh. Tông chủ đời ấy ngờ nút chặn dưới Vực đang lung lay, nhưng nói ra là lộ chuyện năm 1003, nên chỉ báo triều đình rằng Cốt Ma tràn.
 - **HL 1994:** hôn ước giữa Thạch Kiên và Lạc Thanh Y ([EVT-030](../world/timeline.md)) để củng cố liên minh với Kiếm Các.
 
 ## 4. Người sáng lập

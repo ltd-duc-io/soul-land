@@ -22,12 +22,12 @@ Sự kiện ảnh hưởng nhiều tuyến truyện được đánh dấu ★ (�
 | 1000 | EVT-012 Hồn Triều HL 1000 | EVT-004, EVT-008 | EVT-013 | CHR-703, SEC-06 |  |
 | 1003.03 | ★ EVT-013 Kiếp Hoàn Nguyên | EVT-012 | EVT-014, EVT-015, EVT-016, EVT-017, EVT-018, EVT-020, EVT-024 | CHR-703, CHR-704, SEC-01, SEC-02, SEC-04, SEC-05, SEC-06, SEC-07, SEC-09 |  |
 | 1004 | EVT-014 Phần Thư Lệnh | EVT-013 | EVT-110, EVT-121 | CHR-704, SEC-01, SEC-06 |  |
-| 1004 | ★ EVT-015 Cấm Ước Thập Nhị | EVT-013 | EVT-111, EVT-122 | CHR-704, SEC-01, SEC-02, SEC-04, SEC-05, SEC-06, SEC-07, SEC-09 |  |
+| 1004 | ★ EVT-015 Cấm Ước Thập Nhị | EVT-013 | EVT-019, EVT-111, EVT-122 | CHR-704, SEC-01, SEC-02, SEC-04, SEC-05, SEC-06, SEC-07, SEC-09 |  |
 | 1005 | EVT-016 Hoàn Nguyên Giáo thành lập | EVT-013 | EVT-022 | FAC-02 |  |
 | 1010 | EVT-017 Thiên Cơ Lâu thành lập | EVT-013 | EVT-121 | SEC-08 |  |
 | 1010 | EVT-018 Đại Chiêu lập quốc – chế độ Sắc Phong | EVT-013 | EVT-019, EVT-130 | CHR-704, FAC-01 |  |
-| 1450 | ★ EVT-019 Huyết Sa Chi Biến | EVT-009, EVT-031, EVT-018 | EVT-028, EVT-117, EVT-119 | CHR-705, SEC-01, SEC-02, SEC-06, FAC-01 |  |
-| 1720 | EVT-020 Bắc Cương Băng Kiếp | EVT-013 | EVT-021 | FAC-01 |  |
+| 1450 | ★ EVT-019 Huyết Sa Chi Biến | EVT-009, EVT-031, EVT-015, EVT-018 | EVT-028, EVT-117, EVT-119 | CHR-705, SEC-01, SEC-02, SEC-06, FAC-01 |  |
+| 1720 | ★ EVT-020 Bắc Cương Băng Kiếp | EVT-013 | EVT-021 | SEC-01, SEC-06, FAC-01 |  |
 | 1722 | EVT-021 Phá Quân Thương Tông lập tông | EVT-020 | EVT-101 | SEC-03, FAC-01 |  |
 | 1860 | EVT-022 Vô Tướng kế vị Giáo chủ | EVT-016 | EVT-027, EVT-028, EVT-101, EVT-120 | CHR-201, FAC-02 |  |
 | 1890 | ★ EVT-029 Tranh chấp Bách Thảo Nguyên | EVT-006, EVT-010 | EVT-114 | CHR-305, SEC-05, SEC-07, FAC-03 |  |

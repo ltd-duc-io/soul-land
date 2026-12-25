@@ -62,8 +62,8 @@ Em trai út của Môn chủ Hạ Hầu Thiết. Thiên tài hiếm có của Đ
 ## 8. Lịch sử cá nhân
 - **1396:** Khai Hồn được Xích Diễm Đao Hồn Cực phẩm.
 - **1430 – 1448:** dẫn đội hộ tiêu và đội trấn biên Cốt Sơn; đạt R8 năm 1447, ở tuổi 57, vào loại sớm nhất từng được ghi trong Môn sử.
-- **1450 · Huyết Sa Chi Biến ([EVT-019](../../world/timeline.md)):** Cốt Ma tràn ra từ rìa Cốt Sơn. Đội của ông đoạn hậu cho liên quân và dân làng ở bãi cát phía nam Cốt Sơn. Chỉ huy Kiếm Các **Lạc Kinh Vân** hoảng loạn rút quân. Viêm gửi thư cho liên quân: *"Đội ta bị bỏ lại ở bãi cát phía nam Cốt Sơn. Kiếm Các đã rút. Ta sẽ giữ cửa cho dân làng rút trước. Đừng để ai nói chúng ta bỏ chạy."* Ông giữ cửa ba ngày và chết.
-- **1450 – 1451:** Lạc Kinh Vân vu ông "cấu kết Cốt Ma". Hoàng triều chấp thuận, trục xuất Đao Môn. Thư thật nằm trong kho mật Kiếm Các.
+- **1450 · Huyết Sa Chi Biến ([EVT-019](../../world/timeline.md)):** Mạch Triều làm Cốt Ma tràn ra cả hai phía Cốt Sơn; Huyền Thuẫn giữ cửa bắc, còn phía nam giao cho liên quân Kiếm Các và Đao Môn. Đội của ông đoạn hậu cho liên quân và dân làng ở bãi cát phía nam Cốt Sơn. Chỉ huy Kiếm Các **Lạc Kinh Vân** hoảng loạn rút quân. Viêm gửi thư cho liên quân: *"Đội ta bị bỏ lại ở bãi cát phía nam Cốt Sơn. Kiếm Các đã rút. Ta sẽ giữ cửa cho dân làng rút trước. Đừng để ai nói chúng ta bỏ chạy."* Ông giữ cửa ba ngày và chết.
+- **1450 – 1451:** Lạc Kinh Vân vu ông "cấu kết Cốt Ma". Dân làng khai rằng ông giữ cửa cho họ, nhưng Hồn Vụ Ty niêm phong lời khai và dời cả làng đi. Hoàng triều chấp thuận, trục xuất Đao Môn. Thư thật nằm trong kho mật Kiếm Các.
 - **1999.06 ([EVT-117](../../world/timeline.md)):** Lạc Thanh Y tìm thấy thư trong kho mật Tàng Kiếm Lâu; Cốt Đà xác nhận thư khớp với bài ca truyền khẩu của Đao Môn.
 - **1999.07 ([EVT-119](../../world/timeline.md)):** ở lễ đình chiến, Lạc Thiên Hành đọc to thư trước hai tông và cúi đầu tạ tội.
 - **2000.03:** Chiêu Nguyệt ra chiếu minh oan, hủy chiếu trục xuất năm 1451.
@@ -83,7 +83,7 @@ Tâm pháp **Huyết Nham Luyện Thể Quyết** (bí truyền SEC-02). Chiến
 - Vòng 7 · **Huyết Sa Thủ Môn** · Ngọc Hoàn (45 000 năm) · Cổ Hoàn trong bí cảnh Cốt Sơn (năm 1447) · → dựng một "cửa lửa" không cho kẻ địch dưới R8 vượt qua trong khi còn người đứng sau ông. Chính kỹ năng này giữ bãi cát ba ngày.
 
 ## 13. Thần binh / binh khí
-Không cầm Nguyên Cốt. Huyết Nguyệt Đao khi ấy do Môn chủ Hạ Hầu Thiết giữ ở Hắc Thạch Bảo. Cũng như Thiên Phong Kiếm, nó không có mặt ở bãi cát. Viêm dùng **Xích Tiêu Đao** (Thánh khí, nhánh S02), thất lạc ở Huyết Sa.
+Không cầm Nguyên Cốt. Huyết Nguyệt Đao khi ấy do Môn chủ Hạ Hầu Thiết giữ ở Hắc Thạch Bảo. Cũng như Thiên Phong Kiếm, nó không có mặt ở bãi cát: Huyền Quy Thuẫn đã ở Cốt Sơn nên Cấm Ước chỉ cho thêm một cốt, và hai tông không ai chịu nhường ai. Viêm dùng **Xích Tiêu Đao** (Thánh khí, nhánh S02), thất lạc ở Huyết Sa.
 
 ## 14. Tông môn
 Chấp Pháp trưởng lão [SEC-02](../../factions/SEC-02-huyet-nham-dao-mon.md).

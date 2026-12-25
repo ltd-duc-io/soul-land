@@ -44,7 +44,7 @@ Một ngọn kích chẻ đôi bông tuyết. Ý nghĩa: chặn đứng mùa đ�
 ## 3. Lịch sử hình thành
 - **HL 0:** **Mạnh Khiêu**, tướng của một thị tộc biên giới, nhận Nguyên Cốt thứ ba tại Hội Thề và chọn hình thái kích, tức [Phá Quân Kích](../weapons/divine/WPN-D03-pha-quan-kich.md). Gia tộc Mạnh trở thành **gia tộc võ tướng**, phục vụ các Minh Chủ Hội Thề rồi Đại Chiêu mà không lập tông.
 - **HL 1010 – 1720:** gia tộc Mạnh làm tướng cho Đại Chiêu; Phá Quân Kích là "kích gia truyền", được cất trong từ đường hơn là dùng trong tông môn.
-- **HL 1720 ([EVT-020](../world/timeline.md)):** **Bắc Cương Băng Kiếp.** Eo Hàn Khẩu đóng băng ngoài chu kỳ; hồn thú băng từ Bắc Minh tràn sang. Tướng **Mạnh Thiết Sơn** cầm Phá Quân Kích, lập phòng tuyến bằng đá đen và người, giữ suốt hai năm. 11 000 quân chết.
+- **HL 1720 ([EVT-020](../world/timeline.md)):** **Bắc Cương Băng Kiếp.** Eo Hàn Khẩu đóng băng ngoài chu kỳ; hồn thú băng từ Bắc Minh tràn sang. Tướng **Mạnh Thiết Sơn** cầm Phá Quân Kích, lập phòng tuyến bằng đá đen và người, giữ suốt hai năm. Kiếm Các gửi đệ tử lên giúp theo nghĩa vụ Sắc Phong; Huyền Thuẫn phải ở lại chặn Cốt Ma ở cửa bắc Cốt Sơn. 11 000 quân chết.
 - **HL 1722 ([EVT-021](../world/timeline.md)):** hoàng đế đương thời phong cho gia tộc Mạnh lập **Phá Quân Thương Tông**, cấp đất Bắc Cương và quân lương vĩnh viễn, đổi lại nghĩa vụ trấn ải đời đời. **Thiết Bích Quan** được xây trên chính phòng tuyến năm 1720.
 - **HL 1722 → nay:** 8 đợt thú triều băng nhỏ bị chặn. Tông lớn dần thành một quân đoàn 8 000 người, trong đó có 600 hồn sư.
 
@@ -121,7 +121,7 @@ Huyết mạch họ Mạnh thiên về hệ **Băng/Lôi** ([MS-18 Hàn Sương 
 - **Kẻ thù:** [Hoàn Nguyên Giáo](FAC-02-hoan-nguyen-giao.md). Từ EVT-101, đây là mối thù trực tiếp vì Giáo tàn sát dân Bắc Cương.
 
 ## 17. Bí mật của tông môn
-1. **Băng Kiếp Mật Lục.** Mạnh Thiết Sơn ghi lại rằng hồn thú băng năm 1720 không tấn công mà **chạy trốn**: chúng chạy khỏi một áp lực năng lượng từ phía **nam**, tức Cốt Sơn. Eo băng đóng ngoài chu kỳ vì hồn lực rò rỉ, không phải do thời tiết. Hoàng triều ra lệnh niêm phong để tránh hoảng loạn và để giữ hình ảnh "chiến thắng trước dã thú". Tài liệu này là chứng cứ phụ ở Hội Nghị Thiên Công rằng phong ấn đang rò rỉ.
+1. **Băng Kiếp Mật Lục.** Mạnh Thiết Sơn ghi lại rằng hồn thú băng năm 1720 không tấn công mà **chạy trốn**: chúng chạy khỏi một áp lực năng lượng từ phía **nam**, tức Cốt Sơn. Ông nghe điều này từ con đầu đàn hấp hối cuối trận, bằng Hồn Ngữ. Eo băng đóng ngoài chu kỳ vì hồn lực rò rỉ, không phải do thời tiết. Hoàng triều ra lệnh niêm phong để tránh hoảng loạn và để giữ hình ảnh "chiến thắng trước dã thú". Tài liệu này là chứng cứ phụ ở Hội Nghị Thiên Công rằng phong ấn đang rò rỉ.
 2. Năm HL 1983, đội tuần tra ghi nhận một **cột sáng trắng** ở Sương Khẩu đêm địa chấn ([EVT-024](../world/timeline.md)). Báo cáo bị xếp vào "hiện tượng địa chấn". Mạnh Úc giữ bản gốc trong Băng Kiếp Mật Lục; sau khi ông tử trận năm 1990, bản ấy nằm lại trong kho.
 3. Chiếu phong 1722 có một điều khoản: Thương Tông có quyền **không tuân lệnh** nếu lệnh đi ngược lợi ích của huyết thống hoàng tộc. Điều khoản này chưa từng được dùng cho tới CH-04.
 

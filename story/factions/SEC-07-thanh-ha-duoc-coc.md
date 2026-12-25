@@ -44,7 +44,7 @@ Một lá sen nửa xanh (sinh) nửa tím (tử) nổi trên dòng sông. Áo �
 - **HL 0:** **Ôn Tế**, một y sư lang thang, là người nhận Nguyên Cốt hình châm tại Hội Thề Thập Nhị. Ông chọn hình thái 9 châm vì "một cây kim có thể đâm vào bất kỳ đâu". Dòng họ Ôn lang bạt suốt ba thế kỷ, chữa bệnh khắp đại lục.
 - **HL 300 – lập cốc** ([EVT-010](../world/timeline.md)): hậu duệ đời thứ chín là **Ôn Thanh Hà** dừng chân ở thung lũng sông xanh nhiều sương tại Vân Trạch, nơi linh dược mọc dày nhờ hơi ẩm và bùn khoáng. Bà lập Bách Thảo Viên, sau đó là Độc Đầm cách ly, và mở cửa nhận đệ tử.
 - **HL 1003:** người giữ cốt đời ấy tham gia Kiếp Hoàn Nguyên. Ông chữa trị cho cả hai phe sau trận chiến và ghi lại triệu chứng "vỏ rỗng" ở các đệ tử Thái Hằng bị dòng hồn hút cạn. Bản bệnh án này là **bằng chứng y học duy nhất** về hậu quả của Hoàn Nguyên.
-- **HL 1004:** ký Cấm Ước ([EVT-015](../world/timeline.md)).
+- **HL 1004:** ký Cấm Ước ([EVT-015](../world/timeline.md)). Phần Thư Lệnh cấm nói chuyện gia cố phong ấn, nên Ôn Lạc cất bệnh án vào Tàng Dược Các như một ca bệnh lạ, không ghi nguyên do.
 - **HL 1500 – 1800:** Dược Cốc phát triển **Dưỡng Hoàn**, nuôi linh thực kết hoàn cho võ hồn thực vật, và giữ công thức gốc **Tẩy Hoàn Đan** ([soul-rings §6.3](../systems/soul-rings.md)); trước Tân Ước chỉ Dược Cốc luyện được.
 - **HL 1890 – Tranh chấp Bách Thảo Nguyên** ([EVT-029](../world/timeline.md)): Dược Cốc mở rộng vườn thuốc vào thảo nguyên giáp Mãng Hoang. Ngự Thú Cốc và Thú Đình phản đối. Ba lần xung đột nhỏ để lại mối hiềm khích kéo dài.
 - **HL ~1960:** ký khế ước với Đại Chiêu, phái **ngự y phó sứ** tới Thái Y Viện ở Chiêu Kinh. Kênh này về sau bị Trình Dĩ lợi dụng.

@@ -42,7 +42,7 @@ summary: "Giáo phái hậu duệ Thái Hằng tin rằng mọi linh hồn là m
 **Mặt nạ trắng không ngũ quan.** Mặt nạ không phải để che giấu, mà để tuyên bố rằng *khuôn mặt cá nhân là ảo tưởng của một mảnh vỡ*. Tín đồ đeo nó khi hành lễ và khi hành động. Giáo chủ không cần mặt nạ, vì võ hồn Vô Tướng Diện cho bà mọi khuôn mặt, nghĩa là không có khuôn mặt nào.
 
 ## 3. Lịch sử hình thành
-- **HL 1003 – Kiếp Hoàn Nguyên** ([EVT-013](../world/timeline.md)): khi Mặc Vô Cực chết trên Cộng Minh Đài, đệ tử thân truyền **Mặc Uyên** nhận chủ **Diệt Hồn Liêm** theo di mệnh thầy để lại trên đài ([divine-weapons §1.1](../systems/divine-weapons.md), con đường 2) và chạy về phía nam cùng khoảng 40 đệ tử sống sót.
+- **HL 1003 – Kiếp Hoàn Nguyên** ([EVT-013](../world/timeline.md)): khi Mặc Vô Cực chết trên Cộng Minh Đài, đệ tử thân truyền **Mặc Uyên** nhận chủ **Diệt Hồn Liêm** theo di mệnh thầy để lại trên đài ([divine-weapons §1.1](../systems/divine-weapons.md), con đường 2) và chạy về phía nam cùng khoảng 40 đệ tử sống sót. Kiếm Các đuổi tới Ngọa Long Lĩnh rồi mất dấu họ trong sương Mê Vụ.
 - **HL 1005 – lập giáo** ([EVT-016](../world/timeline.md)): giữa đầm Mê Vụ, Mặc Uyên viết **Hoàn Nguyên Kinh**. Ông tin thầy mình không phản bội mà là "người đã nhìn thấy sự thật" trong lúc cộng minh: các linh hồn đang khổ đau vì bị chia cắt; săn hoàn, chiến tranh và cái chết đều là các mảnh vỡ ăn thịt lẫn nhau. Hoàn Nguyên không phải tội ác, mà là sự cứu rỗi bị ngắt quãng.
 - **HL 1005 – 1860:** giáo sống ẩn, truyền đời Giáo chủ trong dòng Mặc. Họ truyền lại nửa phần "đảo chiều" của nghi thức mà Mặc Uyên còn nhớ, tìm thêm mọi mẩu tri thức khác, cài người vào các thế lực, và phát triển **Đoạt Hoàn** để tăng lực lượng mà không cần săn thú. Thiên Cơ Lâu, nhánh Thái Hằng kia, nhiều lần diệt các phân đàn nhưng không bao giờ tìm được tổng đàn.
 - **HL 1860 – Vô Tướng kế vị** ([EVT-022](../world/timeline.md)): [Mặc Thanh Hằng](../characters/antagonists/CHR-201-mac-thanh-hang.md) lên ngôi Giáo chủ ở tuổi 76. Bà là Giáo chủ đầu tiên tính toán cụ thể cho Hồn Triều HL 2000 và bắt đầu kế hoạch 140 năm.
@@ -50,7 +50,7 @@ summary: "Giáo phái hậu duệ Thái Hằng tin rằng mọi linh hồn là m
 - **HL 1985 – 1997:** chiêu mộ Lạc Kinh Hồng (1985), cài Lệ Thừa Chu (1990, [EVT-027](../world/timeline.md)), chiêu mộ Trình Dĩ (1995), đón Hạ Hầu Tranh (1997.11, [EVT-028](../world/timeline.md)).
 
 ## 4. Người sáng lập
-**Mặc Uyên** (HL 979 → 1150; giữ Diệt Hồn Liêm 1003–1150, xem [WPN-D11](../weapons/divine/WPN-D11-diet-hon-liem.md)). Ông là đệ tử trung thành tới mức mù quáng; chỉ nghe được nửa câu cuối của thầy trước khi chết: "…ta đã thấy nhà." Cả giáo phái được xây trên nửa câu ấy. Thiên Cơ Lâu lưu truyền nửa câu còn lại: "…và trong đó không có ai."
+**Mặc Uyên** (HL 979 → 1150; giữ Diệt Hồn Liêm 1003–1150, xem [WPN-D11](../weapons/divine/WPN-D11-diet-hon-liem.md)). Ông là đệ tử trung thành tới mức mù quáng; bị hộ pháp kéo khỏi đài khi thầy còn đang nói, nên chỉ nghe được nửa câu cuối: "…ta đã thấy nhà." Cả giáo phái được xây trên nửa câu ấy. Thiên Cơ Lâu lưu truyền nửa câu còn lại: "…và trong đó không có ai."
 
 ## 5. Thủ lĩnh hiện tại
 [Mặc Thanh Hằng "Vô Tướng"](../characters/antagonists/CHR-201-mac-thanh-hang.md) (214 tuổi, R9-T5, nhận chủ Diệt Hồn Liêm từ HL 1860). Bà thông minh, kiên nhẫn, có lòng trắc ẩn méo mó. Bà thật lòng tin mình đang chấm dứt khổ đau. Mỗi lần đổi tướng, bản ngã bị bào mòn; bà đã quên khuôn mặt thật của mình. Bà chết trong nghi thức Tân Ước sau khi tự xoay lưỡi liêm theo đúng ý nghĩa ban đầu của Mặc Sơ.

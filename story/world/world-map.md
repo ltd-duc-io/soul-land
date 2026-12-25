@@ -160,7 +160,7 @@ Vương đô Tây Lương, thành ốc đảo bằng đá đỏ. Vương triều
 Hẻm núi đá đỏ sâu 600 trượng. Đây là trụ sở [SEC-02](../factions/SEC-02-huyet-nham-dao-mon.md) từ HL 1451, sau khi Đao Môn bị trục xuất khỏi Trung Nguyên ([EVT-019](timeline.md)). Bên trong có **Lò Huyết Nham** (dòng dung nham ngầm dùng tôi luyện thân thể) và **Bia Lưu Đày** khắc tên 312 đệ tử chết trên đường lưu vong.
 
 ### LOC-11 · Lạc Nhật Cổ Thành
-Thành cổ vùi dưới cát, vốn là **phân đàn phía tây của Thái Hằng Tông**, bị bỏ hoang sau HL 1003. Nó chỉ lộ ra khi gió Hồn Triều thổi bay lớp cát ([EVT-106](timeline.md)). Bên trong có cơ quan, tàn quyển Thái Hằng ([EVT-110](timeline.md)) và Cổ Hoàn. Đây là chiến trường của [CH-03](../main-story/chapter-03.md).
+Thành cổ vùi dưới cát, vốn là **phân đàn phía tây của Thái Hằng Tông**, bị chính đệ tử giữ thành nhấn xuống cát năm HL 1004 để khỏi bị đốt ([EVT-014](timeline.md)). Nó chỉ lộ ra khi gió Hồn Triều thổi bay lớp cát ([EVT-106](timeline.md)). Bên trong có cơ quan, tàn quyển Thái Hằng ([EVT-110](timeline.md)) và Cổ Hoàn. Đây là chiến trường của [CH-03](../main-story/chapter-03.md).
 
 ### LOC-12 · Xích Sa Mạc
 Sa mạc đỏ rộng nhất đại lục, có bão cát mang hồn lực. Sinh vật: Sa Hạt (1 000–50 000 năm), Cuồng Lang Sa Mạc, Sa Long (truyền thuyết). Các bộ tộc du mục sống ở đây; [Hạ Hầu Liệt](../characters/protagonists/CHR-003-ha-hau-liet.md) xuất thân từ một bộ tộc như vậy.

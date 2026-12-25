@@ -50,7 +50,7 @@ Rèn từ **xương đòn trái** của Nguyên Linh, khúc xương mảnh và c
 ## 3. Lịch sử
 - **HL 0 – 140 · Tịch Nguyệt.** Bà nghe Mặc Sơ ngâm "nhịp cộng minh" khi ông ngâm thử bên 12 đại cốt trong đêm trước lễ rèn cốt ở Hội Thề, và ghi lại thành nhạc phổ: **Âm Quyển**. Bà không biết đó là chỉ dẫn nghi thức; chỉ thấy đó là khúc nhạc đẹp nhất mình từng nghe.
 - **HL 498 – 560 · Tịch Lan Âm.** Lập Huyền Âm Các tại Vọng Nguyệt Hồ ([EVT-011](../../world/timeline.md)) để bảo tồn Âm Quyển như một khúc cầm thiêng, chỉ được tấu vào đêm trăng tròn.
-- **HL 975 – 1050 · Tịch Vô Thanh.** Tại nghi thức HL 1000 ([EVT-013](../../world/timeline.md)), ông đứng ở vị trí D09 và nhận ra nhịp của Mặc Vô Cực **lệch** so với Âm Quyển một nhịp. Ông định cảnh báo thì cộng minh đã đảo chiều. Huyền Âm Các không ký Phần Thư Lệnh, và nhờ vậy Âm Quyển thoát khỏi bị đốt.
+- **HL 975 – 1050 · Tịch Vô Thanh.** Tại nghi thức HL 1000 ([EVT-013](../../world/timeline.md)), ông đứng ở vị trí D09 và nhận ra nhịp của Mặc Vô Cực **lệch** so với Âm Quyển một nhịp. Ông định cảnh báo thì cộng minh đã đảo chiều. Huyền Âm Các không ký Phần Thư Lệnh. Ông giấu việc Âm Quyển là nhịp nghi thức, chỉ dặn đời sau "không được tấu ngược", và nhờ vậy Âm Quyển thoát khỏi bị đốt.
 - **HL 1940 → 2001 · Tịch Dao.** Tôn hiệu dân gian *U Minh Âm Tôn* (chưa đạt R9 nên không có Hồn Danh). Ở [CH-08](../../main-story/chapter-08.md), bà cho phép tấu Âm Quyển trước Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)) để đối chiếu với tàn quyển Thái Hằng.
 - **HL 2001 → · Cầm Vân Khanh.** Tịch Dao trao tay ở buổi tổng động viên tháng 2/2001 để nàng giữ vị trí D09; Nhạc Linh hát Âm Quyển bên cạnh ([EVT-129](../../world/timeline.md)).
 

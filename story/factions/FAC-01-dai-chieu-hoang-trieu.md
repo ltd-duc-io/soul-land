@@ -43,7 +43,7 @@ Kim ô (quạ vàng ba chân) sải cánh ôm một ấn ngọc vuông. Kim ô l
 
 ## 3. Lịch sử hình thành
 - **HL 0:** **Tiêu Thừa Thiên** được bầu làm Minh Chủ Hội Thề Thập Nhị và nhận Nguyên Cốt hình ấn (Chiêu Thiên Ấn) ([EVT-008](../world/timeline.md)). Dòng Tiêu là gia tộc quyền thế ở Trung Nguyên, nhưng chưa xưng vương.
-- **HL 1003:** hậu duệ Tiêu Liệt, khi đó 28 tuổi, tham gia liên quân trong Kiếp Hoàn Nguyên ([EVT-013](../world/timeline.md)), rồi ban Phần Thư Lệnh ([EVT-014](../world/timeline.md)) và đề xướng Cấm Ước ([EVT-015](../world/timeline.md)).
+- **HL 1003:** hậu duệ Tiêu Liệt, khi đó 28 tuổi, tham gia liên quân trong Kiếp Hoàn Nguyên ([EVT-013](../world/timeline.md)), rồi ban Phần Thư Lệnh ([EVT-014](../world/timeline.md)) và đề xướng Cấm Ước ([EVT-015](../world/timeline.md)). Ông cho lùng hai Nguyên Cốt thất lạc (D11, D12) tới cuối đời mà không ra; các đời sau bỏ dở.
 - **HL 1010 – lập quốc** ([EVT-018](../world/timeline.md)): Trung Nguyên hỗn loạn sau thảm họa, các tông kiệt quệ. [Tiêu Liệt](../characters/historical/CHR-704-tieu-liet.md) thống nhất các thành bằng quân đội và danh nghĩa Minh Chủ, xưng **Chiêu Liệt Đế**, và lập **chế độ Sắc Phong**.
 - **HL 1040:** sáp nhập Bắc Cương thành tỉnh biên giới.
 - **HL 1450 – Huyết Sa Chi Biến** ([EVT-019](../world/timeline.md)): hoàng triều chấp nhận lời buộc tội của Kiếm Các, tước Sắc Phong rồi ra chiếu trục xuất Đao Môn (HL 1451). Quyết định này có động cơ chính trị: Đao Môn đóng ở Hắc Thạch Bảo, quá gần kinh đô và quá mạnh.
@@ -141,7 +141,7 @@ Thuế toàn Trung Nguyên và Bắc Cương; kho hồn hoàn quốc khố (cố
 
 ## 18. Bí mật
 1. **Tể tướng là gián điệp của Giáo** (S3), đứng sau cái chết của thái tử (1992), của mẫu thân Chiêu Nguyệt (1995) và của hoàng đế (1998).
-2. **Việc kết án năm 1450 và trục xuất Đao Môn năm 1451 có động cơ chính trị.** Hồ sơ mật trong tàng thư hoàng gia ghi rằng Hồn Vụ Ty đời ấy đã nghi ngờ lời buộc tội nhưng vẫn phê chuẩn.
+2. **Việc kết án năm 1450 và trục xuất Đao Môn năm 1451 có động cơ chính trị.** Hồ sơ mật trong tàng thư hoàng gia ghi rằng Hồn Vụ Ty đời ấy đã nghi ngờ lời buộc tội nhưng vẫn phê chuẩn. Trong hồ sơ còn lời khai của dân làng được Hạ Hầu Viêm che cho rút; Hồn Vụ Ty niêm phong lời khai rồi dời cả làng đi nơi khác.
 3. **Tàng thư hoàng gia** có bản chép tay tầng thứ tám của Diêu Quang Bia, ghi câu "mười hai hợp, một dẫn". Thái Hằng diệt vong (HL 1003) trước khi hoàng triều lập quốc (HL 1010), nên hoàng gia giữ bản chép mà không ai hiểu nó, cho tới CH-04.
 
 ## 19. Vai trò trong cốt truyện chính
