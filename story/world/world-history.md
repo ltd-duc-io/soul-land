@@ -1,0 +1,136 @@
+# LỊCH SỬ THẾ GIỚI
+
+> Mỗi sự kiện ở đây phải chỉ ra **hệ quả còn tồn tại ở HL 1998**. Dữ liệu (năm, ID, nguyên nhân/hệ quả) lấy từ [timeline.md](timeline.md); file này diễn giải. Quy luật vũ trụ ở [world-rules.md](world-rules.md).
+
+---
+
+## Thời kỳ I – Khai Thiên Kỷ (≈ -30000 → -8000)
+
+### EVT-001 · Nguyên Linh tan rã
+Nguyên Linh mơ ra thế giới rồi vỡ. Hồn mảnh rơi vào muôn loài, 12 đại cốt thành Cốt Sơn, Nguyên Tâm chìm xuống Vực Khởi Nguyên.
+**Hệ quả còn tồn tại:** mọi người và hồn thú có võ hồn hoặc bản hồn; Cốt Sơn là Cấm Địa; Hồn Triều xảy ra theo chu kỳ.
+
+### EVT-002 · Thú Kỷ (≈ -29000 → -8000)
+Hồn thú mang hồn mảnh lớn thống trị. Loài người thời đó không có võ hồn, sống trong hang. Mỗi Hồn Triều san phẳng mặt đất; những cánh rừng như Mãng Hoang Lâm mọc lên trên tro tàn.
+Những hồn thú đầu tiên sinh ra sau tan rã (≈ −30 000) sống trên các **Cốt Mạch** ([world-map](world-map.md)), nhất là Nam Mạch dưới Mãng Hoang. Ở đó, cộng với các kỳ Hồn Triều không phong ấn và tục nuốt bản hồn đồng loại, **niên hạn** của chúng tăng nhanh hơn tuổi thật nhiều lần (tới khoảng mười lần) ([world-rules §2.4](world-rules.md)). Vì vậy hồn thú cổ nhất còn sống chỉ khoảng ba vạn tuổi thật nhưng mang hơn ba mươi vạn năm tu.
+**Hệ quả còn tồn tại:** ký ức tập thể của hồn thú cổ về "thời con người là con mồi" vẫn được Thú Đình lưu giữ. Phe chủ chiến như [Xích Vẫn](../characters/antagonists/CHR-205-xich-van.md) viện dẫn điều này.
+
+---
+
+## Thời kỳ II – Hồn Kỷ: hình thành các thế lực (≈ -8000 → HL 0)
+
+### EVT-003 · Diêu Quang Khai Hồn
+Một cô gái săn bắt bị Hồn Triều cuốn xuống khe đá Cốt Sơn. Khi trở về, cô mang theo võ hồn đầu tiên của loài người: một ngôi sao trắng trong lòng bàn tay. **Diêu Quang** học cách "đánh thức" hồn mảnh đang ngủ ở người khác và tạc phương pháp ấy lên **Diêu Quang Bia**. Trước khi đánh thức ai, cô đều hỏi: *"Hồn này, đi đường nào?"* Người đời sau gọi câu hỏi ấy là **vấn đạo**, và coi võ hồn hiện trên bia là lời đáp.
+**Hệ quả:** nghi thức Khai Hồn Lễ lúc 6 tuổi, mở đầu bằng câu vấn đạo; mọi làng đều có bản sao bia; người bình thường có thể thành hồn sư.
+
+### EVT-004 · Phong ấn Diêu Quang
+Một trăm năm sau, Diêu Quang hiểu rằng Hồn Triều sẽ sớm xóa sổ thứ văn minh non trẻ bà vừa gây dựng. Bà đi xuống Vực Khởi Nguyên và không trở lại. Người đời sau tin bà "phi thăng". Sự thật là bà dùng ý thức của chính mình làm phong ấn. Bà khắc lời gợi "mười hai hợp, một dẫn" ở tầng thứ tám của bia gốc, và chỉ dẫn đầy đủ về nghi thức gia cố (Thập Nhị Cộng Minh) ở tầng thứ chín; tầng chín chỉ đọc được khi có cộng minh với Nguyên Tâm.
+**Hệ quả:** Hồn Triều không còn hủy diệt mà chỉ gây biến động; phong ấn bị bào mòn sau mỗi chu kỳ; ý thức tàn dư của Diêu Quang vẫn còn trong [Mộng Cảnh](world-map.md) ([CH-09](../main-story/chapter-09.md)).
+
+### EVT-005 · Nhân Thú Đại Chiến (-3000 → -2400)
+Từ thời Diêu Quang, hồn sư đã săn hồn thú non lấy hồn hoàn cho các vòng đầu. Tới khoảng −3000, khi số hồn sư đông lên, họ săn cả hồn thú cổ để lấy hồn hoàn niên hạn cao. Săn hoàn bùng nổ. Hồn Triều -3000 làm hồn thú hung hãn, và hai bên lao vào chiến tranh suốt sáu thế kỷ.
+**Hệ quả:** thù hận người – thú; săn hồn thú lấy hồn hoàn trở thành lệ thường của tu luyện, nhưng từ Ước Mãng Hoang (−2400) chỉ còn được săn hồn thú dưới 10 000 năm (trong Mãng Hoang chỉ ở vùng săn ngoại vi), trừ ba ngoại lệ ([world-rules §4.2](world-rules.md)); đánh mất hiểu biết rằng người và thú cùng nguồn.
+
+### EVT-006 · Ước Mãng Hoang (-2400)
+Một nhóm hồn sư do **Linh Tê** dẫn đầu phát hiện ra **Hiến Hoàn**: hồn thú cổ có thể tự nguyện trao Hoàn Ấn mà không chết ("Linh Tê" về sau trở thành danh hiệu truyền đời của thủ lĩnh Ước Sứ; người dự Hội Thề HL 0 là Linh Tê đời thứ 41, xem [SEC-05](../factions/SEC-05-van-linh-ngu-thu-coc.md)). Họ làm trung gian đàm phán. Trong Mãng Hoang Lâm, người chỉ được săn ở vùng săn ngoại vi; ở mọi nơi, người không săn hồn thú từ 10 000 năm trở lên, trừ ba ngoại lệ của Ước ([world-rules §4.2](world-rules.md)). Hồn thú cổ lập **Thú Đình** để kiềm chế đồng loại. Nhóm của Linh Tê trở thành **Vạn Linh Ước Sứ**, tiền thân của [SEC-05](../factions/SEC-05-van-linh-ngu-thu-coc.md).
+**Hệ quả:** Mãng Hoang Lâm là lãnh địa hồn thú; SEC-05 là tông môn cổ nhất và là sứ quán giữa hai loài; luật săn hoàn có giới hạn.
+
+### EVT-007, EVT-032 · Cốt Tranh (≈ -4 → -1)
+Tiền triệu của Hồn Triều HL −1 (≈ −4) làm 12 đại cốt bắt đầu trồi khỏi Cốt Sơn; tới chí cực (≈ −1, [EVT-032](timeline.md)) chúng lộ hẳn. Các thị tộc hồn sư đánh nhau suốt bốn năm để giành chúng. Thợ rèn **Công Dã Tử** ([CHR-702](../characters/historical/CHR-702-cong-da-tu.md)) và học giả **Mặc Sơ** (người giải mã tầng thứ tám của Diêu Quang Bia và dựng lại nghi thức gia cố từ lời gợi ở đó cùng nhịp ngân chung của 12 đại cốt khi chúng lộ ra) đề xuất một hòa ước.
+**Hệ quả:** dẫn trực tiếp tới Hội Thề Thập Nhị.
+
+---
+
+## Thời kỳ III – Tông Môn Kỷ (HL 0 → 1000)
+
+### EVT-008 · Hội Thề Thập Nhị (HL 0)
+Mười một người giữ cốt đầu tiên (mười thủ lĩnh và Công Dã Tử) thề tại miệng núi lửa nơi sau này là Thiên Công Thành:
+1. Công Dã Tử rèn 12 đại cốt thành 12 binh khí, chia **cốt tủy bằng nhau** (**Luật Đồng Lượng** – lý do của quy tắc cân bằng thần binh).
+2. Mỗi thủ lĩnh giữ một Nguyên Cốt và chọn hình thái phù hợp với võ hồn của mình.
+3. Đại cốt thứ 12, nằm sát Nguyên Tâm (sau gọi là **Vô Danh Cốt**), không ai được giữ. Nó được giao cho **Thạch Thủ Chân**, người lập [SEC-06](../factions/SEC-06-huyen-thuan-tong.md), niêm phong trong Thủ Cốt Điện.
+4. **Thái Hằng Tông** của Mặc Sơ giữ nghi thức Thập Nhị Cộng Minh và làm "người dẫn" mỗi kỳ Hồn Triều. Mặc Sơ giữ Nguyên Cốt **Diệt Hồn Liêm**, hình thái lưỡi liêm tượng trưng việc "cắt đứt dây kéo hồn về Nguyên Tâm". Khi gia cố, người dẫn cầm Vô Danh Cốt ở tâm vòng; vì nghi thức đòi đủ mười hai người nhận chủ ([world-rules §1.4](world-rules.md)), tông chủ trao tay Diệt Hồn Liêm cho truyền nhân được chỉ định đứng vị trí cuối vòng ngay khi D12 được mang tới.
+5. Thủ lĩnh **Tiêu Thừa Thiên** được bầu làm **Minh Chủ** của Hội Thề, giữ **Chiêu Thiên Ấn**.
+
+Danh sách 11 người giữ cốt đầu tiên: Lạc Phong (D01), Hạ Hầu Tịch (D02), Mạnh Khiêu (D03), Công Dã Tử (D04), Linh Tê đời 41 (D05), Thạch Thủ Chân (D06 + coi giữ D12), Ôn Tế (D07), Cơ Vô Lượng (D08), Tịch Nguyệt (D09), Tiêu Thừa Thiên (D10), Mặc Sơ (D11).
+Rèn xong, Mặc Sơ làm cho mười một người giữ cốt nghi thức nhận chủ ông soạn từ tầng thứ tám của Diêu Quang Bia (đời sau gọi là cưỡng ép Thái Hằng, con đường 4 của [divine-weapons §1.1](../systems/divine-weapons.md)). Nghi thức hợp lệ vì các cốt vừa rèn chưa từng có chủ và Hội Thề chưa ghi tên thế lực sở hữu nào. Chỉ khi mười một người đã nhận chủ, Hội Thề mới ghi quyền sở hữu cho các dòng họ và tông (Lô Phủ, Ước Sứ, Huyền Thuẫn, Thái Hằng). Vô Danh Cốt không làm nghi thức này.
+**Hệ quả còn tồn tại:** 12 thần binh cùng cấp, không ai độc quyền; các dòng họ giữ cốt về sau lập thành các tông môn; Thiên Công Thành trung lập.
+
+### EVT-009, EVT-031, EVT-010, EVT-011 · Các tông môn ra đời
+Những người giữ cốt và hậu duệ của họ dần lập tông: **Thiên Phong Kiếm Các** (HL 12, Lạc Phong), **Huyết Nham Đao Môn** (HL 40, Hạ Hầu Tịch, ban đầu ở Hắc Thạch Bảo gần Vạn Tượng Thành), **Thanh Hà Dược Cốc** (HL 300), **Huyền Âm Các** (HL 520). Huyền Âm Các được lập để bảo tồn **Âm Quyển**: Tịch Nguyệt từng nghe Mặc Sơ ngâm "nhịp cộng minh" và ghi lại thành nhạc phổ, nhưng các đời sau chỉ coi đó là một khúc cổ cầm thiêng.
+**Hệ quả:** Âm Quyển là một trong ba mảnh ghép để phục dựng nghi thức ở [CH-08](../main-story/chapter-08.md).
+
+Gia tộc Mạnh (D03) trở thành gia tộc võ tướng; gia tộc Cơ (D08) trở thành mưu sĩ lang thang. Phải đến Loạn Kỷ hai gia tộc này mới lập tông.
+
+Trong thời kỳ này, nghi thức Thập Nhị Cộng Minh **chưa từng phải dùng**, vì Hồn Triều kế tiếp chỉ đến vào HL ~1000. Qua mười thế kỷ, nó dần bị coi là truyền thuyết. Chỉ Thái Hằng Tông còn nhớ chi tiết.
+
+---
+
+## Thời kỳ IV – Loạn Kỷ: chiến tranh và biến cố (HL 1000 → 1722)
+
+### EVT-012 · Hồn Triều HL 1000
+Tiền triệu xuất hiện năm HL 1000; theo nhịp của Cốt Tranh, chí cực đến khoảng ba năm sau (1003.03). Thái Hằng Tông triệu tập 10 người giữ cốt D01–D10 về Vực Khởi Nguyên; D11 trong tay chính tông chủ Thái Hằng, D12 vẫn niêm phong ở Thủ Cốt Điện chờ khoảnh khắc cuối; theo lệ Hội Thề, khi D12 tới, tông chủ sẽ cầm nó làm người dẫn và trao tay D11 cho đệ tử thân truyền Mặc Uyên ở vị trí cuối vòng. D12 chưa từng có chủ, nên từ cuối năm 1002 tông chủ đã làm trước nghi thức nhận chủ (con đường 4 của [divine-weapons §1.1](../systems/divine-weapons.md), 3–6 tháng) với nó ngay trong Thủ Cốt Điện, trước mắt Huyền Thuẫn; tới chí cực chỉ còn thiếu cái chạm, và theo lệ ông chỉ được chạm vào cốt trên đài. Nhiều tông nghi ngờ: tập hợp toàn bộ thần binh vào tay một tông là điều chưa từng có. Tông chủ Thái Hằng là **Mặc Vô Cực** ([CHR-703](../characters/historical/CHR-703-mac-vo-cuc.md)). Ông là người đầu tiên cầm Nguyên Cốt ở rìa Vực suốt nhiều năm, và đã bị "thì thầm" của Nguyên Tâm (định luật Hồi Quy) ăn mòn.
+
+### EVT-013 · Kiếp Hoàn Nguyên (HL 1003.03)
+Giữa nghi thức, Mặc Vô Cực đổi hướng cộng minh để hấp thụ dòng hồn đang bị kéo về Nguyên Tâm, mưu đạt Thần Cảnh. Ông đổi hướng **trước khi Vô Danh Cốt được đưa tới**: theo kế hoạch, D12 chỉ được Huyền Thuẫn mang xuống ở khoảnh khắc cuối, và ông biết khi cốt tới dưới mắt Huyền Thuẫn thì không còn cơ hội. Thiếu D12, vòng không đủ 11 cốt hiện diện quanh D11, nên đảo chiều **không trọn** ([world-rules §1.4](world-rules.md)): phong ấn không mở, nhịp lệch dội ngược thành xung kích dọc đại cốt Cốt Sơn, đánh vỡ Thủ Cốt Điện và hút Vô Danh Cốt xuống Vực. Cốt **kẹt ở thành vực, vô tình làm nút chặn**, nên phong ấn không vỡ. Các tông nhận ra và tấn công ngay trên Cộng Minh Đài dựng ở rìa Vực (LOC-20). Mặc Vô Cực chết, nghi thức sụp đổ và đài vỡ. Diệt Hồn Liêm bị đệ tử Thái Hằng là **Mặc Uyên** mang đi.
+**Hệ quả còn tồn tại:**
+- Thái Hằng Tông diệt vong; tông môn này bị lịch sử chính thống gọi là "nghịch tông".
+- Huyền Thuẫn Tông mang nỗi nhục **để mất Vô Danh Cốt**, giấu kín suốt 1 000 năm ([SEC-06](../factions/SEC-06-huyen-thuan-tong.md)).
+- Phong ấn được giữ bằng một nút chặn tạm, không được gia cố, nên rò rỉ dần **giữa các kỳ triều** (→ EVT-020 năm 1720, EVT-024 năm 1983).
+
+### EVT-014 · Phần Thư Lệnh (HL 1004)
+Tiêu Liệt, với danh nghĩa dòng Minh Chủ, ban lệnh; Kiếm Các và Huyền Thuẫn ký tên và dẫn đầu liên quân thiêu hủy Thái Hằng Di Chỉ cùng toàn bộ thư tịch, coi tri thức về nghi thức là "tà thuật Hoàn Nguyên". Về cách gia cố, chỉ ba mảnh tri thức sống sót: tàn quyển ở phân đàn **Lạc Nhật Cổ Thành** (bị cát vùi), ký ức truyền khẩu của chi **Mặc Ẩn** (→ Thiên Cơ Lâu), và **Âm Quyển** của Huyền Âm Các. Riêng nửa phần "đảo chiều" còn trong ký ức Mặc Uyên và theo ông vào Hoàn Nguyên Giáo ([EVT-016](timeline.md)).
+**Hệ quả:** không ai ở HL 1998 biết cách gia cố phong ấn. Đây là bí mật lịch sử trung tâm của cốt truyện.
+
+### EVT-015 · Cấm Ước Thập Nhị (HL 1004)
+Tiêu Liệt đề xướng luật cấm tập hợp từ 3 Nguyên Cốt trở lên và đóng dấu Chiêu Thiên Ấn; các tông còn lại cùng gia tộc Mạnh (D03) và gia tộc Cơ (D08) ký tên. Lễ ký diễn ra ở Thiên Công Thành, Phủ chủ Công Dã Minh làm chủ nhà, và Lô Phủ giữ văn bản.
+**Hệ quả:** ngăn Hoàn Nguyên, nhưng cũng chặn đường gia cố phong ấn. Lệ Thừa Chu lợi dụng chính luật này để thu thần binh về triều đình ([EVT-111](timeline.md)).
+
+### EVT-016 · Hoàn Nguyên Giáo (HL 1005)
+Mặc Uyên lập giáo trong đầm Mê Vụ. Họ tin Mặc Vô Cực không phản bội mà là "người đã nhìn thấy sự thật": các linh hồn bị chia cắt và phải được đưa về Nguyên Tâm.
+**Hệ quả:** một giáo phái giữ Diệt Hồn Liêm và kiên nhẫn chờ Hồn Triều kế tiếp suốt 1 000 năm ([FAC-02](../factions/FAC-02-hoan-nguyen-giao.md)).
+
+### EVT-017 · Thiên Cơ Lâu (HL 1010)
+**Mặc Ẩn**, đệ tử ngoại môn của Thái Hằng, sống sót nhờ được gia tộc Cơ (D08) che giấu. Ông kết hôn với con gái họ Cơ và lập **Thiên Cơ Lâu** như một tổ chức tình báo. Mục tiêu bí mật của Lâu: canh chừng Hoàn Nguyên Giáo và bảo tồn mảnh tri thức truyền khẩu.
+**Hệ quả:** Lâu chủ đời nào cũng mang dòng máu Mặc. Thiên Cơ Lâu và Hoàn Nguyên Giáo là **hai nhánh của cùng một tông đã chết**, với hai cách hiểu ngược nhau về sứ mệnh.
+
+### EVT-018 · Đại Chiêu lập quốc (HL 1010)
+**Tiêu Liệt** ([CHR-704](../characters/historical/CHR-704-tieu-liet.md)), hậu duệ Minh Chủ Tiêu Thừa Thiên, thống nhất Trung Nguyên đang hỗn loạn sau Kiếp Hoàn Nguyên. Ông lập **chế độ Sắc Phong** để kiểm soát tông môn: một tông muốn tồn tại hợp pháp trên đất Đại Chiêu phải được ghi danh và chịu nghĩa vụ quân sự khi có chiến tranh.
+**Hệ quả:** quan hệ vừa phụ thuộc vừa đề phòng giữa hoàng triều và tông môn; Chiêu Thiên Ấn thuộc hoàng gia.
+
+### EVT-019 · Huyết Sa Chi Biến (HL 1450)
+Cốt Ma tràn ra từ rìa Cốt Sơn. Hoàng triều điều liên quân Kiếm Các và Đao Môn trấn áp. Chỉ huy Kiếm Các **Lạc Kinh Vân** hoảng loạn rút quân, bỏ đội của **Hạ Hầu Viêm** ([CHR-705](../characters/historical/CHR-705-ha-hau-viem.md)) chết trên bãi cát nhuộm máu. Để che giấu, Lạc Kinh Vân tố Viêm "cấu kết Cốt Ma, phản bội liên quân". Hoàng triều vốn e ngại thế lực Đao Môn ở gần kinh đô nên chấp thuận và **trục xuất Đao Môn khỏi Trung Nguyên**.
+**Hệ quả còn tồn tại:** thù truyền kiếp Kiếm – Đao (550 năm); Đao Môn ở Tây Lương; Bia Lưu Đày ở Huyết Nham Hiệp; bức thư thật của Hạ Hầu Viêm nằm trong kho mật Kiếm Các ([EVT-117](timeline.md)).
+
+### EVT-020, EVT-021 · Bắc Cương Băng Kiếp và Phá Quân Thương Tông (HL 1720–1722)
+Phong ấn rò rỉ, năng lượng tràn theo Bắc Mạch làm eo Hàn Khẩu đóng băng ngoài chu kỳ, và hồn thú băng từ Bắc Minh tràn qua. Gia tộc Mạnh cầm Phá Quân Kích chặn suốt hai năm. Sau chiến thắng, hoàng triều phong cho họ lập tông trấn giữ biên ải.
+**Hệ quả:** SEC-03 vừa là tông môn vừa là quân đội; liên minh quân sự với hoàng triều; Bắc Cương là tuyến đầu.
+
+---
+
+## Thời kỳ V – Bình Triều Kỷ: thời kỳ hiện tại (HL 1723 → 2001)
+
+Đây là ba thế kỷ hòa bình tương đối. Các tông môn cạnh tranh tài nguyên nhiều hơn chiến tranh. Những sự kiện của thời kỳ này là **nguồn gốc trực tiếp** của cốt truyện:
+
+| Sự kiện | Hệ quả trực tiếp trong cốt truyện |
+|---|---|
+| EVT-022 Vô Tướng kế vị (1860) | [Mặc Thanh Hằng](../characters/antagonists/CHR-201-mac-thanh-hang.md) bắt đầu 140 năm chuẩn bị cho Hồn Triều HL 2000 |
+| EVT-029 Tranh chấp Bách Thảo Nguyên (1890) | Căng thẳng SEC-05 – SEC-07, bị Giáo lợi dụng ở CH-05 |
+| EVT-023 Lạc Kinh Hồng bị loại (1958) | Mầm phản bội trong SEC-01 (CH-06) |
+| EVT-024 Bắc Cương Địa Chấn (1983): phong ấn rò rỉ lần thứ hai, Vô Danh Cốt nứt ở thành Vực (LOC-20) | Một tia Nguyên Tâm thoát qua vết nứt, theo Bắc Mạch lên Sương Khẩu và cấy vào Tần Mặc sơ sinh (D12 không mất cốt tủy, vết nứt tự liền); Khâu Bá giả chết cùng đứa trẻ và ẩn ở Sương Khẩu |
+| EVT-025 Khai Hồn Không Hồn (1989) | Tần Mặc bị coi là "phế hồn", kẹt ở R1-T9 |
+| EVT-027 Lệ Thừa Chu bái tướng (1990) | Gián điệp của Giáo nằm ở đỉnh triều đình |
+| EVT-030 Hôn ước Lạc – Thạch (1994) | Ràng buộc chính trị của Thanh Y và Thạch Kiên |
+| EVT-026 Chiêu Nguyệt trốn cung (1996) | Công chúa ẩn danh ở SEC-05 |
+| EVT-028 Hạ Hầu Tranh phản môn (1997) | Hạ Hầu Liệt bị nghi ngờ; mối quan hệ huynh đệ là trục bi kịch |
+
+Cốt truyện chính (HL 1998 → 2001) xem [main-story/story-overview.md](../main-story/story-overview.md).
+
+---
+
+## Thời kỳ VI – Tân Ước Kỷ (HL 2001 →) *(thế giới mở)*
+
+Sau [EVT-129](timeline.md), **Tân Ước Thập Nhị** được ký (2001.06, [EVT-130](timeline.md)) và thay Cấm Ước:
+- Nguyên Cốt được phép cộng minh định kỳ dưới sự giám sát của **Thập Nhị Hội** (12 bên: 9 tông, hoàng triều, Thú Đình và ghế "người dẫn"). Người dẫn do Hội bầu **luân phiên** mỗi kỳ triều, người giữ D08 không được kiêm; Hội chỉ giữ hộ D11 và D12 ([divine-weapons §5.1–§5.2](../systems/divine-weapons.md)).
+- Quyền ghi danh tông môn chuyển từ Sắc Phong của hoàng triều sang Thập Nhị Hội. **Tông môn mới được thành lập dễ dàng hơn.** Đây là cơ sở thế giới cho hệ thống [lập tông của người chơi](../player-progression/sect-founding.md).
+- Thoái triều để lại Triều Tinh, nguyên liệu để rèn **Ngụy Thần Binh**.
+- Móc nối mở rộng: Bắc Minh Châu, Hồn Hải, và câu hỏi "phong ấn mới sẽ giữ được bao lâu khi không còn Diêu Quang".

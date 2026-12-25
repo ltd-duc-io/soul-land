@@ -1,0 +1,5 @@
+{
+  "name": "Ngụy Thần dồn công (ví dụ trượt)",
+  "base": "D01",
+  "axes": { "ST": 196, "PT": 95, "TD": 0, "KC": 0, "SS": 196, "HT": 0, "TH": 6 }
+}

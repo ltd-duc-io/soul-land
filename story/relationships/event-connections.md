@@ -1,0 +1,70 @@
+# LIÊN KẾT SỰ KIỆN
+
+> **File sinh tự động** bởi `tools/build-map.mjs` từ frontmatter. Không chỉnh tay; sửa nguồn rồi chạy lại script.
+
+Sự kiện ảnh hưởng nhiều tuyến truyện được đánh dấu ★ (≥ 3 thế lực hoặc ≥ 6 nhân vật tham gia).
+
+| Năm | Sự kiện | Nguyên nhân | Kết quả | Tham gia | Chương |
+|---|---|---|---|---|---|
+| -30000 | EVT-001 Nguyên Linh tan rã | (gốc) | EVT-002, EVT-003 | CHR-801 |  |
+| -12000 | EVT-002 Thú Kỷ – Hồn Triều hủy diệt | EVT-001 | EVT-004 | CHR-801 |  |
+| -8000 | EVT-003 Diêu Quang Khai Hồn | EVT-001 | EVT-004, EVT-005 | CHR-701 |  |
+| -7900 | EVT-004 Phong ấn Diêu Quang | EVT-002, EVT-003 | EVT-007, EVT-012, EVT-106, EVT-125 | CHR-701, CHR-801 |  |
+| -3000 | EVT-005 Nhân Thú Đại Chiến | EVT-003 | EVT-006 | CHR-205, CHR-311 |  |
+| -2400 | EVT-006 Ước Mãng Hoang | EVT-005 | EVT-029, EVT-114, EVT-116 | CHR-311, CHR-205, FAC-03, SEC-05 |  |
+| -4 | EVT-007 Cốt Tranh – Hồn Triều lộ Cốt | EVT-004 | EVT-032, EVT-008 | CHR-702, SEC-05 |  |
+| -1 | EVT-032 Chí cực Hồn Triều HL −1 – kết thúc Cốt Tranh | EVT-007 | EVT-008 | CHR-702 |  |
+| 0 | ★ EVT-008 Hội Thề Thập Nhị – rèn 12 Nguyên Cốt | EVT-007, EVT-032 | EVT-009, EVT-010, EVT-011, EVT-031, EVT-012 | CHR-702, SEC-04, SEC-05, SEC-06, FAC-03 |  |
+| 12 | EVT-009 Thiên Phong Kiếm Các lập phái | EVT-008 | EVT-019, EVT-023 | SEC-01 |  |
+| 40 | EVT-031 Huyết Nham Đao Môn lập phái tại Hắc Thạch Bảo | EVT-008 | EVT-019 | SEC-02 |  |
+| 300 | EVT-010 Thanh Hà Dược Cốc lập phái | EVT-008 | EVT-029 | SEC-07 |  |
+| 520 | EVT-011 Huyền Âm Các lập phái – lưu giữ Âm Quyển | EVT-008 | EVT-122, EVT-125 | SEC-09 |  |
+| 1000 | EVT-012 Hồn Triều HL 1000 | EVT-004, EVT-008 | EVT-013 | CHR-703, SEC-06 |  |
+| 1003.03 | ★ EVT-013 Kiếp Hoàn Nguyên | EVT-012 | EVT-014, EVT-015, EVT-016, EVT-017, EVT-018, EVT-020, EVT-024 | CHR-703, CHR-704, SEC-01, SEC-02, SEC-04, SEC-05, SEC-06, SEC-07, SEC-09 |  |
+| 1004 | EVT-014 Phần Thư Lệnh | EVT-013 | EVT-110, EVT-121 | CHR-704, SEC-01, SEC-06 |  |
+| 1004 | ★ EVT-015 Cấm Ước Thập Nhị | EVT-013 | EVT-111, EVT-122 | CHR-704, SEC-01, SEC-02, SEC-04, SEC-05, SEC-06, SEC-07, SEC-09 |  |
+| 1005 | EVT-016 Hoàn Nguyên Giáo thành lập | EVT-013 | EVT-022 | FAC-02 |  |
+| 1010 | EVT-017 Thiên Cơ Lâu thành lập | EVT-013 | EVT-121 | SEC-08 |  |
+| 1010 | EVT-018 Đại Chiêu lập quốc – chế độ Sắc Phong | EVT-013 | EVT-019, EVT-130 | CHR-704, FAC-01 |  |
+| 1450 | ★ EVT-019 Huyết Sa Chi Biến | EVT-009, EVT-031, EVT-018 | EVT-028, EVT-117, EVT-119 | CHR-705, SEC-01, SEC-02, SEC-06, FAC-01 |  |
+| 1720 | EVT-020 Bắc Cương Băng Kiếp | EVT-013 | EVT-021 | FAC-01 |  |
+| 1722 | EVT-021 Phá Quân Thương Tông lập tông | EVT-020 | EVT-101 | SEC-03, FAC-01 |  |
+| 1860 | EVT-022 Vô Tướng kế vị Giáo chủ | EVT-016 | EVT-027, EVT-028, EVT-101, EVT-120 | CHR-201, FAC-02 |  |
+| 1890 | ★ EVT-029 Tranh chấp Bách Thảo Nguyên | EVT-006, EVT-010 | EVT-114 | CHR-305, SEC-05, SEC-07, FAC-03 |  |
+| 1958 | EVT-023 Lạc Kinh Hồng bị loại khỏi kế vị | EVT-009 | EVT-030, EVT-102, EVT-118 | CHR-203, CHR-301, CHR-401, SEC-01 |  |
+| 1983 | ★ EVT-024 Bắc Cương Địa Chấn – phong ấn rò rỉ, Vô Danh Cốt nứt | EVT-013 | EVT-025, EVT-101 | CHR-001, CHR-108, CHR-201, CHR-406, CHR-603, CHR-801, WPN-D12 |  |
+| 1989 | EVT-025 Tần Mặc Khai Hồn – Không Hồn | EVT-024 | EVT-105 | CHR-001, CHR-108, CHR-603 |  |
+| 1990 | EVT-027 Lệ Thừa Chu bái tướng, mật ước với Giáo | EVT-022 | EVT-026, EVT-111 | CHR-201, CHR-202, CHR-310, FAC-01, FAC-02 |  |
+| 1994 | EVT-030 Hôn ước Lạc – Thạch | EVT-023 | EVT-122 | CHR-002, CHR-102, CHR-301, CHR-306, SEC-01, SEC-06 |  |
+| 1996 | EVT-026 Công chúa Chiêu Nguyệt trốn khỏi cung | EVT-027 | EVT-104 | CHR-004, CHR-202, CHR-305, CHR-310, CHR-404, FAC-01 |  |
+| 1997.11 | EVT-028 Hạ Hầu Tranh phản môn | EVT-019, EVT-022 | EVT-103, EVT-126 | CHR-204, CHR-302, CHR-003, CHR-502, SEC-02, FAC-02 |  |
+| 1998.03 | ★ EVT-101 Thảm sát Sương Khẩu | EVT-024, EVT-022, EVT-021 | EVT-105, EVT-108 | CHR-001, CHR-108, CHR-107, CHR-406, CHR-603, FAC-02, SEC-03, CHR-503 | CH-01 |
+| 1998.03 | EVT-102 Thí luyện kế vị Thiên Phong | EVT-023 | EVT-108, EVT-118 | CHR-002, CHR-301, CHR-203, CHR-401, CHR-501, SEC-01 | CH-01 |
+| 1998.03 | EVT-103 Hạ Hầu Liệt bị nghi đồng lõa, xuất môn truy huynh | EVT-028 | EVT-108, EVT-109 | CHR-003, CHR-302, CHR-402, CHR-502, SEC-02 | CH-01 |
+| 1998.03 | EVT-105 Hiến Hoàn của Bạch Uyên | EVT-101, EVT-025 | EVT-112, EVT-116 | CHR-001, CHR-106, FAC-03 | CH-01 |
+| 1998.04 | EVT-104 Chiêu Nguyệt bị truy lùng tại Vạn Linh Cốc | EVT-026 | EVT-108 | CHR-004, CHR-305, CHR-405, CHR-202, SEC-05, FAC-01 | CH-01 |
+| 1998.05 | ★ EVT-106 Bí cảnh Hồn Triều đầu tiên lộ diện | EVT-004 | EVT-107, EVT-109 | CHR-001, CHR-002, CHR-003, CHR-106, CHR-107, CHR-502, SEC-01, SEC-02, SEC-03, SEC-08, FAC-02 | CH-02 |
+| 1998.06 | EVT-107 Thiên Cơ Lâu công bố Hồn Triều tiền triệu | EVT-106 | EVT-111 | CHR-308, CHR-101, SEC-08 | CH-02 |
+| 1998.07 | ★ EVT-108 Hội ngộ tại đấu giá Cổ Hoàn Vạn Tượng Thành | EVT-101, EVT-102, EVT-103, EVT-104 | EVT-109 | CHR-001, CHR-002, CHR-003, CHR-004, CHR-101, CHR-107, CHR-503, CHR-602, CHR-506, SEC-08, FAC-02 | CH-02 |
+| 1998.09 | ★ EVT-109 Trận chiến Lạc Nhật Cổ Thành | EVT-106, EVT-108, EVT-103 | EVT-110, EVT-120, EVT-126 | CHR-001, CHR-002, CHR-003, CHR-101, CHR-204, CHR-406, CHR-502, FAC-02, SEC-01, SEC-02, SEC-08 | CH-03 |
+| 1998.09 | EVT-110 Phát hiện tàn quyển Thái Hằng | EVT-014, EVT-109 | EVT-112, EVT-122 | CHR-001, CHR-101, CHR-002 | CH-03 |
+| 1998.10 | ★ EVT-111 Chiếu Thập Nhị Quy Triều | EVT-027, EVT-107, EVT-015 | EVT-113, EVT-122 | CHR-202, CHR-310, CHR-301, CHR-303, FAC-01, SEC-01, SEC-02, SEC-03, SEC-04, SEC-05, SEC-06 | CH-04 |
+| 1998.11 | EVT-112 Diêu Quang Bia cộng minh | EVT-105, EVT-110 | EVT-113, EVT-125 | CHR-001, CHR-004, CHR-404, CHR-101, CHR-701 | CH-04 |
+| 1998.12 | ★ EVT-113 Chiêu Kinh chính biến – Hoàng đế băng hà | EVT-111, EVT-112 | EVT-114, EVT-123 | CHR-202, CHR-310, CHR-004, CHR-404, CHR-504, CHR-601, CHR-001, CHR-003, CHR-101, CHR-204, FAC-01, FAC-02, SEC-07, WPN-D10 | CH-04 |
+| 1999.03 | ★ EVT-114 Hội nghị Vạn Linh & thảm sát Thanh Khê | EVT-006, EVT-029, EVT-113 | EVT-115, EVT-116 | CHR-004, CHR-001, CHR-106, CHR-305, CHR-405, CHR-311, CHR-205, CHR-406, CHR-103, CHR-307, CHR-604, SEC-05, SEC-07, FAC-03, FAC-02, CHR-504, CHR-104, CHR-505, SEC-09 | CH-05 |
+| 1999.04 | EVT-115 Xích Vẫn phản Thú Đình | EVT-114 | EVT-128 | CHR-205, CHR-311, FAC-03, FAC-02 | CH-05 |
+| 1999.04 | ★ EVT-116 Ước Mãng Hoang tái lập | EVT-114, EVT-105, EVT-006 | EVT-128, EVT-129 | CHR-004, CHR-106, CHR-305, CHR-311, SEC-05, SEC-07, FAC-03, CHR-001, CHR-103, CHR-307, CHR-604 | CH-05 |
+| 1999.06 | ★ EVT-117 Chân tướng Huyết Sa | EVT-019 | EVT-118, EVT-119 | CHR-002, CHR-003, CHR-402, CHR-401, CHR-301, CHR-302, SEC-01, SEC-02, CHR-501 | CH-06 |
+| 1999.07 | ★ EVT-118 Lạc Kinh Hồng đoạt kiếm thất bại | EVT-023, EVT-117, EVT-102 | EVT-119, EVT-128 | CHR-203, CHR-301, CHR-302, CHR-002, CHR-003, CHR-401, CHR-402, CHR-501, SEC-01, SEC-02, WPN-D01, FAC-02 | CH-06 |
+| 1999.07 | ★ EVT-119 Kiếm – Đao đình chiến | EVT-117, EVT-118, EVT-019 | EVT-122 | CHR-002, CHR-003, CHR-301, CHR-302, CHR-102, CHR-401, CHR-402, SEC-01, SEC-02, WPN-D01, WPN-D02 | CH-06 |
+| 1999.09 | ★ EVT-120 Huyền Thuẫn Tông thất thủ | EVT-109, EVT-022 | EVT-121, EVT-122, EVT-128 | CHR-306, CHR-102, CHR-201, CHR-406, CHR-204, CHR-101, SEC-06, SEC-08, FAC-02, WPN-D06, WPN-D11 | CH-07 |
+| 1999.10 | EVT-121 Thân phận Cơ Huyền và Tô Vấn lộ diện | EVT-017, EVT-014, EVT-120 | EVT-122 | CHR-308, CHR-101, CHR-001, CHR-506, CHR-102, SEC-08 | CH-07 |
+| 2000.01 | ★ EVT-122 Hội Nghị Thiên Công – phá Cấm Ước | EVT-015, EVT-110, EVT-111, EVT-119, EVT-120, EVT-121, EVT-011, EVT-030 | EVT-123, EVT-128 | CHR-001, CHR-002, CHR-003, CHR-004, CHR-301, CHR-302, CHR-303, CHR-304, CHR-305, CHR-307, CHR-308, CHR-309, CHR-102, CHR-403, CHR-105, CHR-101, CHR-103, CHR-104, CHR-505, SEC-01, SEC-02, SEC-03, SEC-04, SEC-05, SEC-06, SEC-07, SEC-08, SEC-09 | CH-08 |
+| 2000.03 | ★ EVT-123 Chiêu Kinh chi chiến | EVT-113, EVT-122 | EVT-124, EVT-130 | CHR-004, CHR-404, CHR-202, CHR-107, CHR-303, CHR-104, CHR-309, CHR-601, FAC-01, SEC-03, SEC-09, CHR-503, CHR-001, CHR-002, CHR-003, WPN-D03, WPN-D09, CHR-506 | CH-08 |
+| 2000.04 | EVT-124 Bắt sống Trình Dĩ – lộ tổng đàn Mê Vụ Trạch | EVT-123 | EVT-125, EVT-128 | CHR-504, CHR-103, CHR-307, CHR-104, FAC-02, SEC-07 | CH-08 |
+| 2000.09 | ★ EVT-125 Diêu Quang Mộng Cảnh | EVT-004, EVT-112, EVT-124, EVT-011 | EVT-127, EVT-129, EVT-126 | CHR-001, CHR-505, CHR-104, CHR-101, CHR-701, CHR-801, SEC-08, SEC-09 | CH-09 |
+| 2000.10 | EVT-126 Huynh đệ Hạ Hầu quyết chiến | EVT-028, EVT-109, EVT-125 | EVT-128, EVT-127 | CHR-003, CHR-204, CHR-502, CHR-406, CHR-106, FAC-02, SEC-02 | CH-09 |
+| 2000.11 | ★ EVT-127 Tần Mặc bị bắt | EVT-125, EVT-126 | EVT-128 | CHR-001, CHR-003, CHR-502, CHR-201, CHR-203, CHR-106, CHR-101, CHR-104, CHR-505, FAC-02 | CH-09 |
+| 2001.03 | ★ EVT-128 Trận Vực Khởi Nguyên – Hồn Triều chí cực | EVT-127, EVT-122, EVT-115, EVT-120, EVT-118, EVT-126, EVT-116, EVT-124 | EVT-129 | CHR-001, CHR-002, CHR-003, CHR-004, CHR-201, CHR-203, CHR-205, CHR-406, CHR-311, CHR-404, CHR-301, CHR-302, CHR-303, CHR-305, CHR-308, CHR-401, CHR-402, CHR-106, FAC-02, FAC-03, SEC-01, SEC-02, SEC-03, SEC-05, SEC-08, CHR-101, CHR-102, CHR-107, CHR-503, CHR-103, CHR-104, CHR-105, CHR-505, CHR-304, CHR-307, CHR-309, CHR-502, FAC-01, SEC-04, SEC-06, SEC-07, SEC-09, WPN-D06, WPN-D10, WPN-D11, WPN-D12 | CH-10 |
+| 2001.03 | ★ EVT-129 Thập Nhị Cộng Minh – Tân Ước | EVT-128, EVT-125, EVT-116 | EVT-130 | CHR-001, CHR-002, CHR-003, CHR-004, CHR-101, CHR-102, CHR-103, CHR-104, CHR-105, CHR-106, CHR-107, CHR-201, CHR-505, CHR-701, WPN-D01, WPN-D02, WPN-D03, WPN-D04, WPN-D05, WPN-D06, WPN-D07, WPN-D08, WPN-D09, WPN-D10, WPN-D11, WPN-D12, SEC-01, SEC-02, SEC-03, SEC-04, SEC-05, SEC-06, SEC-07, SEC-08, SEC-09, FAC-01, FAC-02, FAC-03, CHR-309, CHR-801 | CH-10 |
+| 2001.06 | ★ EVT-130 Tân Ước Kỷ bắt đầu – Thập Nhị Hội thay Sắc Phong | EVT-129, EVT-123, EVT-018 | (mở) | CHR-004, SEC-01, SEC-02, SEC-03, SEC-04, SEC-05, SEC-06, SEC-07, SEC-08, SEC-09, FAC-01, FAC-03, CHR-002, CHR-003, CHR-308, CHR-101 | CH-10 |

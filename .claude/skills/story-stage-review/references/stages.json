@@ -1,0 +1,40 @@
+{
+  "_note": "Giai đoạn review cốt truyện, theo thứ tự thời gian. from/to: năm HL (số) hoặc \"YYYY.MM\". read: nguồn diễn biến phải đọc trọn, dạng \"file\", \"thư-mục/\" hoặc \"file#Đầu đề bắt đầu bằng\" (tính từ story/).",
+  "stages": [
+    {
+      "id": "P1", "name": "Cổ sử – Khai Thiên → các tông lập phái", "from": -40000, "to": 999,
+      "role": "Gieo gốc rễ: Nguyên Linh, phong ấn, Hội Thề, 12 Nguyên Cốt, tông môn đầu tiên. Mọi thứ về sau phải truy được về đây.",
+      "read": ["world/world-history.md#Thời kỳ I –", "world/world-history.md#Thời kỳ II –", "world/world-history.md#Thời kỳ III –"]
+    },
+    {
+      "id": "P2", "name": "Loạn kỷ – Hồn Triều 1000 → Băng Kiếp 1720", "from": 1000, "to": 1859,
+      "role": "Đổ vỡ và viết lại lịch sử: Kiếp Hoàn Nguyên, Cấm Ước, các thế lực mới ra đời, mối thù Huyết Sa. Tạo ra các lời nói dối mà chính truyện sẽ lật lại.",
+      "read": ["world/world-history.md#Thời kỳ IV –"]
+    },
+    {
+      "id": "P3", "name": "Tiền truyện – 1860 → trước CH-01", "from": 1860, "to": "1998.02",
+      "role": "Đặt quân cờ: đưa mọi nhân vật, tông môn, thần khí vào đúng vị trí xuất phát của CH-01, mỗi người có lý do ở đó.",
+      "read": ["world/world-history.md#Thời kỳ V –", "main-story/story-overview.md#1. Bối cảnh", "main-story/story-overview.md#3. Nguyên nhân xung đột"]
+    },
+    {
+      "id": "P4", "name": "Chính truyện I – HL 1998 (CH-01 → CH-04)", "from": "1998.03", "to": "1998.12",
+      "role": "Khởi đầu và tập hợp: bốn tuyến riêng gặp nhau, Hồn Triều tiền triệu, triều đình đổi chủ.",
+      "read": ["main-story/chapter-01.md", "main-story/chapter-02.md", "main-story/chapter-03.md", "main-story/chapter-04.md", "main-story/story-timeline.md#HL 1998"]
+    },
+    {
+      "id": "P5", "name": "Chính truyện II – HL 1999 (CH-05 → CH-07)", "from": "1999.01", "to": "1999.12",
+      "role": "Leo thang: liên minh hình thành từng cặp trong khi phe Giáo giành thắng lợi thật.",
+      "read": ["main-story/chapter-05.md", "main-story/chapter-06.md", "main-story/chapter-07.md", "main-story/story-timeline.md#HL 1999"]
+    },
+    {
+      "id": "P6", "name": "Chính truyện III – HL 2000 → 2001.06 (CH-08 → CH-10)", "from": "2000.01", "to": "2001.06",
+      "role": "Hội tụ và kết: mọi tuyến, thần khí và bí mật đã gieo phải tới đích.",
+      "read": ["main-story/chapter-08.md", "main-story/chapter-09.md", "main-story/chapter-10.md", "main-story/story-timeline.md#HL 2000", "main-story/story-timeline.md#HL 2001", "main-story/story-overview.md#8. Cao trào"]
+    },
+    {
+      "id": "P7", "name": "Tân Ước Kỷ – thế giới mở (HL 2001.07 →)", "from": "2001.07", "to": 99999,
+      "role": "Dư chấn: thế giới vận hành theo kết cục CH-10; mầm truyện mới mọc từ hệ quả cũ. Chỉ xét phần truyện, không xét số liệu gameplay.",
+      "read": ["world/world-history.md#Thời kỳ VI –", "side-stories/", "relationships/faction-relationships.md"]
+    }
+  ]
+}
