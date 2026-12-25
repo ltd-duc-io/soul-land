@@ -1,8 +1,8 @@
 {
  "stats": {
-  "generated": "2026-12-25T08:43:30.131Z",
+  "generated": "2026-12-25T09:04:35.378Z",
   "nodes": 190,
-  "edges": 1944,
+  "edges": 1951,
   "byType": {
    "character": 50,
    "faction": 3,
@@ -432,7 +432,7 @@
    "sect": "SEC-03",
    "status": "alive",
    "species": "human",
-   "degree": 28
+   "degree": 29
   },
   {
    "id": "CHR-304",
@@ -784,7 +784,7 @@
    "sect": "FAC-03",
    "status": "alive",
    "species": "beast",
-   "degree": 35
+   "degree": 36
   },
   {
    "id": "CHR-107",
@@ -800,7 +800,7 @@
    "sect": "SEC-03",
    "status": "alive",
    "species": "human",
-   "degree": 26
+   "degree": 28
   },
   {
    "id": "CHR-108",
@@ -849,7 +849,7 @@
    "founded": -2400,
    "rank": "(hội đồng hồn thú)",
    "emblem": "Cây cổ thụ có rễ là móng vuốt",
-   "degree": 54
+   "degree": 55
   },
   {
    "id": "SEC-01",
@@ -882,7 +882,7 @@
    "founded": 1722,
    "rank": "Đại Tông",
    "emblem": "Ngọn kích chẻ đôi bông tuyết",
-   "degree": 55
+   "degree": 57
   },
   {
    "id": "SEC-04",
@@ -1086,7 +1086,7 @@
     "S3 (chứng cứ): Lệ Thừa Chu sai Trình Dĩ đầu độc hoàng đế",
     "Kế hoạch của Giáo: nghi thức đảo chiều ở chí cực với D06, D10, D11 và Tần Mặc"
    ],
-   "degree": 51
+   "degree": 53
   },
   {
    "id": "CH-09",
@@ -1103,7 +1103,7 @@
     "S10: Diêu Quang là phong ấn; Hoàn Nguyên xóa mọi cá thể",
     "S11: nghi thức có thể thiết kế lại để chia gánh nặng cho 12 dòng truyền thừa"
    ],
-   "degree": 33
+   "degree": 34
   },
   {
    "id": "CH-10",
@@ -2715,8 +2715,8 @@
    "month": 10,
    "era": "hien-tai",
    "chapter": "CH-09",
-   "multi": false,
-   "degree": 14
+   "multi": true,
+   "degree": 16
   },
   {
    "id": "EVT-127",
@@ -2728,7 +2728,7 @@
    "era": "hien-tai",
    "chapter": "CH-09",
    "multi": true,
-   "degree": 16
+   "degree": 18
   },
   {
    "id": "EVT-128",
@@ -8163,6 +8163,18 @@
   },
   {
    "s": "CHR-107",
+   "t": "EVT-126",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "CHR-107",
+   "t": "EVT-127",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "CHR-107",
    "t": "EVT-128",
    "type": "participates",
    "label": "tham gia"
@@ -10147,6 +10159,12 @@
    "label": "tham gia"
   },
   {
+   "s": "SEC-03",
+   "t": "EVT-126",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
    "s": "CH-09",
    "t": "EVT-126",
    "type": "contains",
@@ -10172,6 +10190,12 @@
   },
   {
    "s": "FAC-02",
+   "t": "EVT-127",
+   "type": "participates",
+   "label": "tham gia"
+  },
+  {
+   "s": "SEC-03",
    "t": "EVT-127",
    "type": "participates",
    "label": "tham gia"
@@ -11749,6 +11773,12 @@
    "label": "xuất hiện"
   },
   {
+   "s": "CHR-106",
+   "t": "CH-08",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
    "s": "SEC-01",
    "t": "CH-08",
    "type": "appears",
@@ -11810,6 +11840,12 @@
   },
   {
    "s": "FAC-02",
+   "t": "CH-08",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
+   "s": "FAC-03",
    "t": "CH-08",
    "type": "appears",
    "label": "xuất hiện"
@@ -11924,6 +11960,12 @@
   },
   {
    "s": "CHR-107",
+   "t": "CH-09",
+   "type": "appears",
+   "label": "xuất hiện"
+  },
+  {
+   "s": "CHR-303",
    "t": "CH-09",
    "type": "appears",
    "label": "xuất hiện"

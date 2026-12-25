@@ -32,7 +32,7 @@ relations:
   - {to: CHR-503, kind: subordinate, note: "đối ứng của Vệ Tuyết; lính Thương Tông dưới quyền bà"}
   - {to: CHR-310, kind: superior, note: "đối ứng của Tiêu Hoằng: Mạnh Hàn Sương – Đại tướng trấn biên"}
 events: [EVT-111, EVT-122, EVT-123, EVT-128]
-chapters: [CH-04, CH-08, CH-10]
+chapters: [CH-04, CH-08, CH-09, CH-10]
 status_end: alive
 summary: "Nữ Đại tướng trấn biên Bắc Cương, trung với ngai vàng chứ không trung với người đứng cạnh ngai; dùng một điều khoản 276 năm tuổi để chống lại tể tướng."
 ---
@@ -157,5 +157,6 @@ Sống. Hậu truyện: Mạnh Kình thành người kế vị; Thương Tông n
 | Chương | Vai trò |
 |---|---|
 | [CH-04](../../main-story/chapter-04.md) | Xin hoãn Chiếu Thập Nhị Quy Triều; cuối tháng 12 công bố điều khoản 1722, không công nhận tể tướng, bác cáo trạng nhắm vào Tần Mặc; quân bị thú triều giữ chân |
-| [CH-08](../../main-story/chapter-08.md) | Thuận có điều kiện ở Hội Nghị; nộp Băng Kiếp Mật Lục; dẫn 5 000 quân giải phóng Chiêu Kinh, cùng Vân Hạc bắt sống Lệ Thừa Chu |
+| [CH-08](../../main-story/chapter-08.md) | Thuận có điều kiện ở Hội Nghị; nộp Băng Kiếp Mật Lục, nhờ đó Bạch Uyên mở lối cho bầy thú và ải rảnh tay; dẫn 5 000 quân giải phóng Chiêu Kinh, cùng Vân Hạc bắt sống Lệ Thừa Chu |
+| [CH-09](../../main-story/chapter-09.md) | Đóng quân ở bãi cát phía nam Cốt Sơn chờ tin cửa mộng; bị Vô Tướng mang mặt người lính lừa rằng mọi chuyện vẫn yên |
 | [CH-10](../../main-story/chapter-10.md) | Trao D03 cho Mạnh Kình; cùng Vân Hạc hạ Ách |

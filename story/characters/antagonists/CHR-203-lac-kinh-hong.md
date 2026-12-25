@@ -170,4 +170,4 @@ Chết tại [Vực Khởi Nguyên](../../world/world-map.md) (HL 2001.03). Hạ
 | [CH-04](../../main-story/chapter-04.md) | Bị anh hỏi riêng về viên chấp sự; chối, và được che |
 | [CH-06](../../main-story/chapter-06.md) | Dùng tin đồn đã tung từ 1998.09 kéo Đao Môn tới; bị vạch mặt; đánh trọng thương Thiên Hành; đoạt kiếm thất bại; trốn |
 | [CH-09](../../main-story/chapter-09.md) | Cùng Vô Tướng phục kích, bắt Tần Mặc |
-| [CH-10](../../main-story/chapter-10.md) | Chết dưới đao Hạ Hầu Trấn |
+| [CH-10](../../main-story/chapter-10.md) | Giữ cánh nam; Xích Vẫn đi tìm hắn mà không tới được; chết dưới đao Hạ Hầu Trấn |

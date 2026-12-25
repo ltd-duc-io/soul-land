@@ -88,6 +88,7 @@ Hồn sư của **Thiết Sơn Bang**, một tông nhỏ ở Ngọa Long Lĩnh. 
 - **1999.03:** dàn dựng thảm sát hồn thú ở Thanh Khê ([EVT-114](../../world/timeline.md)), dùng tín vật Dược Cốc do Trình Dĩ cung cấp.
 - **1999.09:** tham gia đánh Huyền Thuẫn Tông ([EVT-120](../../world/timeline.md)). Phệ Hồn Trùng **hút cạn hồn lực** của Tuần Thủ trưởng lão Phương Lũy (R7-T2), giết ông và cho hắn thêm một tầng (R8-T4 → R8-T5). Sau đó hắn chủ trì nghi thức cưỡng ép Thái Hằng với Huyền Quy Thuẫn từ 1999.09 tới 2001.03 nhưng không thành: Thạch Trấn Nhạc đã truyền di mệnh cho Thạch Kiên, và Tô Vấn đã giấu chuyện ấy, nên thuẫn không vô chủ ([divine-weapons §1.1](../../systems/divine-weapons.md)). Giáo không hiểu vì sao.
 - **2000.10:** tới Thái Hằng Di Chỉ trừng phạt Hạ Hầu Tranh vì do dự, định giết Hạ Hầu Liệt. Tranh lấy thân che cho em và trọng thương Ách (CH-09, [EVT-126](../../world/timeline.md)).
+- **2001.02:** thấy D06 và D10 ngân khẽ mỗi đêm, xin dời chúng đi mà Vô Tướng không cho.
 - **2001.03:** chết ở rìa Vực Khởi Nguyên dưới tay Vân Hạc và Mạnh Hàn Sương.
 
 ## 9. Võ hồn

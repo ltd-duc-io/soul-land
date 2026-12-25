@@ -146,6 +146,7 @@ Thiên Phong Kiếm Các. Cô là hiện thân của giá trị "danh dự, ki�
 - **EVT-118:** cô xin cha đừng để chú lại gần, cha chỉ chịu cho Ninh Thu Thủy đứng sau lưng ông ta. Kinh Hồng đoạt kiếm. Cha cô trọng thương; Lâm Tiểu Mãn chặn Hắc Y Vệ định bắt cô làm con tin.
 - **EVT-119:** tại lễ đình chiến, cha cô ngồi cáng đọc to bức thư cô tìm được và cúi đầu tạ tội thay tổ tiên trước Hạ Hầu Trấn. Cô cùng Liệt và Sa Lâm làm chứng về trận Lạc Nhật. Đình chiến. Cha trao nhận chủ Thiên Phong Kiếm cho cô.
 - **EVT-122:** đại diện Kiếm Các bỏ phiếu phá Cấm Ước; hủy hôn với Thạch Kiên.
+- **2000.12:** cùng Liệt đòi đánh ngay để cứu Tần Mặc khi các tông chủ còn dùng được cốt; phải nhận rằng cứu sớm là mất Vô Danh Cốt.
 - **EVT-129:** cầm D01 trong nghi thức Tân Ước.
 
 ## 19. Quá trình phát triển

@@ -54,7 +54,7 @@ FAC-02 bị mọi thế lực coi là tà giáo; phần lớn chỉ biết đế
 | SEC-07 ↔ SEC-09 | `alliance` | Cùng ở Vân Trạch, hỗ trợ y – âm. Năm 1998 là **liên minh danh nghĩa** (hiệp ước Vân Trạch, điểm +50 = Hữu hảo): quyền lợi Liên minh ở §1 chỉ áp từ khi điểm đạt +60 | +50 → +60 |
 | SEC-07 ↔ FAC-03 | `territorial` | Bách Thảo Nguyên | −20 → +10 |
 | SEC-08 ↔ FAC-02 | `blood_feud` (bí mật) | Hai nhánh của Thái Hằng Tông sau EVT-013 | −100 → −100 |
-| SEC-08 ↔ SEC-01, SEC-06 | `betrayal` (lịch sử, bí mật) | Hai tông này dẫn đầu liên quân diệt Thái Hằng và thi hành Phần Thư Lệnh (EVT-014). Thiên Cơ Lâu không quên nhưng không trả thù | 0 → +30; riêng SEC-06 xuống −20 sau [EVT-120](../world/timeline.md) vì cái bẫy của Lâu |
+| SEC-08 ↔ SEC-01, SEC-06 | `betrayal` (lịch sử, bí mật) | Hai tông này dẫn đầu liên quân diệt Thái Hằng và thi hành Phần Thư Lệnh (EVT-014). Thiên Cơ Lâu không quên nhưng không trả thù | 0 → +30; riêng SEC-06 xuống −20 sau [EVT-120](../world/timeline.md) vì cái bẫy của Lâu, lên +10 khi Cơ Huyền xin lỗi ở [EVT-122](../world/timeline.md) |
 | SEC-08 ↔ FAC-01 | `territorial` (tình báo) | Hoàng triều nghi kỵ mạng lưới Thiên Cơ | −20 → +40 |
 | FAC-01 ↔ FAC-03 | `territorial` | Vi phạm vùng săn | −30 → +20 |
 | FAC-03 ↔ FAC-02 | `enemy` → cờ `war` | Thù địch từ đầu game; cờ `war` bật ở [EVT-115](../world/timeline.md) (1999.04) khi Xích Vẫn phản Thú Đình | −100 → −100 (`enemy` ở mốc 1998.03, `war` từ 1999.04) |

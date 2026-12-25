@@ -135,7 +135,7 @@ Rửa danh dự cho Đao Môn mà không phải quỳ trước ai. Sau 2000: gi�
 2. Ông biết Cốt Đà giữ một bí mật về bức thư, và cố ý không hỏi.
 
 ## 18. Những biến cố quan trọng
-1931 kế vị · 1951 Hồn Danh · 1987 nhận nuôi Liệt · 1997.11 Tranh phản môn (EVT-028) · 1998.03 xét xử Liệt ([EVT-103](../../world/timeline.md)) · 1999.06 chân tướng Huyết Sa ([EVT-117](../../world/timeline.md)) · 1999.07 đoạn hậu cho Thiên Hành (EVT-118), đình chiến (EVT-119) · 2000.01 Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)) · 2000.10 nhận tin Tranh chết · 2001.03 chém Kinh Hồng ([EVT-128](../../world/timeline.md)).
+1931 kế vị · 1951 Hồn Danh · 1987 nhận nuôi Liệt · 1997.11 Tranh phản môn (EVT-028) · 1998.03 xét xử Liệt ([EVT-103](../../world/timeline.md)) · 1999.06 chân tướng Huyết Sa ([EVT-117](../../world/timeline.md)) · 1999.07 đoạn hậu cho Thiên Hành (EVT-118), đình chiến (EVT-119) · 2000.01 Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)) · 2000.11 đoàn đưa tang tới Huyết Nham, nhận tin Tranh chết · 2001.03 chém Kinh Hồng ([EVT-128](../../world/timeline.md)).
 
 ## 19. Quá trình phát triển
 Từ người cha coi con là đao thành người cha muộn màng. Ở CH-06 ông chọn không đổ máu dù có lý do chính đáng. Sau cái chết của Tranh, ông thừa nhận sai lầm trước toàn môn và chọn Liệt: *"Đao Môn cần một người cầm đao vì người khác, không vì máu."*

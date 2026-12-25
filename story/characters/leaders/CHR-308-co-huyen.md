@@ -137,6 +137,7 @@ Ngăn Hoàn Nguyên lặp lại, bằng mọi giá. Sau CH-07: đưa dòng Mặc
 4. **Kế hoạch cho D11 ở CH-10.** Liên minh có 11 cốt nếu giành lại D06 và D10; D11 nằm trong tay Vô Tướng. Bà lập hai phương án:
    - **Phương án A:** bà và Mặc Vấn giành Diệt Hồn Liêm ngay trên Cộng Minh Đài, đồng thời thuyết phục Vô Tướng bằng sự thật S10 (Hoàn Nguyên xóa mọi cá thể) mà Mặc Vấn mang từ Mộng Cảnh về. Nhánh 3% nằm trong phương án này: nếu Vô Tướng tin, chính bà ta sẽ đứng vào vị trí D11.
    - **Phương án B:** nếu không có D11, Tần Mặc, người dẫn mang vết khuyết, tự lấp vị trí khuyết và **hóa thành phong ấn** thay Diêu Quang ([world-rules §1.4](../../world/world-rules.md)). Bà biết lời hứa của Tần Mặc khi Tô Vấn thoát về sau CH-09, và nói thẳng phương án này trước mọi người ở tổng động viên. Nghi thức không thất bại vì thiếu D11; cái giá là Tần Mặc.
+5. **Mùa đông 2000.** Khi Thanh Y và Liệt đòi đánh cứu Tần Mặc, bà nói ra điều không ai muốn nghe: chỉ nghi thức của Giáo với cậu làm vật dẫn mới kéo được Vô Danh Cốt lên. Bà cũng bác cách giữ lại một cốt ngoài vòng, vì nhịp dội ngược như năm 1003 sẽ giết cậu và làm lỡ kỳ chí cực; chỉ để nó làm cách cuối.
 
 ## 18. Những biến cố quan trọng
 khoảng 1850 gặp Thanh Hằng · 1900 kế vị · 1921 Hồn Danh · 1981 nhận nuôi Tô Vấn · 1998.06 công bố Hồn Triều ([EVT-107](../../world/timeline.md)) · 1999.09 bẫy Trấn Nhạc Sơn thất bại · 1999.10 lộ thân phận ([EVT-121](../../world/timeline.md)) · 2000.01 trình "Thứ Tự Thập Nhị" ([EVT-122](../../world/timeline.md)) · 2001.03 cầm chân Vô Tướng ([EVT-128](../../world/timeline.md)) · 2001.06 cùng Mặc Vấn trao bản truyền khẩu Thái Hằng cho Thập Nhị Hội ([EVT-130](../../world/timeline.md)).
@@ -165,4 +166,4 @@ Sống. Chính bà đề nghị Thập Nhị Hội bầu người dẫn **luân 
 | [CH-02](../../main-story/chapter-02.md) | Treo Lâu Bảng đặc biệt công bố Hồn Triều |
 | [CH-07](../../main-story/chapter-07.md) | Dựng bẫy Trấn Nhạc Sơn và thất bại; nhận lỗi với Thạch Kiên; nhận ra nhạc phổ trong tàn quyển; kể sự thật Thái Hằng cho Tần Mặc, Tô Vấn, Thạch Kiên |
 | [CH-08](../../main-story/chapter-08.md) | Trình "Thứ Tự Thập Nhị"; công khai gốc Thái Hằng; xin lỗi Huyền Thuẫn |
-| [CH-10](../../main-story/chapter-10.md) | Trao D08 cho Tô Vấn ở buổi tổng động viên tháng 2 (thiết kế Tân Ước); vào trận với Bát Môn Trận Kỳ; theo phương án A cùng Mặc Vấn nhắm vào D11 và cùng Linh Hựu cầm chân Vô Tướng |
+| [CH-10](../../main-story/chapter-10.md) | Trao D08 cho Tô Vấn ở buổi tổng động viên tháng 2 (thiết kế Tân Ước); vào trận với Bát Môn Trận Kỳ; theo phương án A cùng Mặc Vấn nhắm vào D11 và cùng Linh Hựu cầm chân Vô Tướng; bị dòng triều hất khỏi đài khi D12 trồi lên và ngất đi, nên chỉ nghe lời cuối của Thanh Hằng qua Tần Mặc |

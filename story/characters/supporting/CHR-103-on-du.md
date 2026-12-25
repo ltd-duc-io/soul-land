@@ -114,9 +114,9 @@ Cô từng tìm thấy trong phòng Trình Dĩ một bình độc lạ mang ấn
 - **EVT-114:** tại Thanh Khê, nhận ra kim châm trên xác hồn thú là hàng giả, sai kỹ pháp Thanh Hà. Chứng cứ giúp vạch trần âm mưu vu khống. Tín vật Dược Cốc ở hiện trường lại là đồ thật bị đánh cắp; thuộc lô cấp cho ngự y ở kinh. Trước đó, nghe Chiêu Nguyệt tố Trình Dĩ, cô chỉ nhận với mẹ rằng mình cũng từng ngờ hắn, còn bình độc năm 1997 thì vẫn giấu.
 - **EVT-116:** đề xuất điều khoản Dưỡng Hoàn chia sẻ cho Ước tái lập.
 - **EVT-122:** đưa bệnh án "vỏ rỗng" năm 1003 của Dược Cốc làm chứng cứ bổ trợ ở Hội Nghị.
-- **EVT-124:** cùng mẹ và Cầm Vân Khanh truy Trình Dĩ tới Mê Vụ Trạch, hóa giải độc sương. Trình Dĩ thú nhận đã đầu độc hoàng đế và đưa tín vật cho Giáo, rồi bị bắt sống.
+- **EVT-124:** cùng mẹ và Cầm Vân Khanh truy Trình Dĩ tới Mê Vụ Trạch, hóa giải độc sương. Trình Dĩ thú nhận đã đầu độc hoàng đế và đưa tín vật cho Giáo, rồi bị bắt sống. Cô cho hắn thấy Giáo chỉ hứa "hợp nhất", nhận danh sách giải dược, rồi tự nhận với mẹ và Thập Nhị Minh chuyện bình độc năm 1997.
 - **CH-10 (trước trận):** cùng Chiêu Nguyệt chữa cho Bạch Uyên đủ để tham chiến.
-- **EVT-128:** giải độc Phệ Hồn Trùng trên người Tần Mặc ở mép vực.
+- **EVT-128:** giải độc Phệ Hồn Trùng trên người Tần Mặc ở mép vực bằng phương thuốc Trình Dĩ đã trao.
 - **EVT-129:** cầm Thanh Mộc Châm.
 
 ## 19. Quá trình phát triển

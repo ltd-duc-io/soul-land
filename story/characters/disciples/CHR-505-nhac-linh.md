@@ -70,7 +70,7 @@ Sinh năm 1983 ở một làng chài ven Vân Trạch, mù bẩm sinh. Từ nh�
 - **1998 (khoảng tháng 5):** cùng thời điểm bí cảnh Hồn Triều đầu tiên lộ diện, cô bắt đầu nghe thấy một **"tiếng hát dưới đất"** rất xa, từ giữa đại lục. Cô chỉ kể với Cầm Vân Khanh.
 - **1999.03:** theo phái đoàn quan sát viên Huyền Âm do liên minh Vân Trạch cử tới Hội nghị Vạn Linh (CH-05). Ngồi trên Ước Thạch, cô bỗng ôm tai: *"Có ai đang hát dưới đất… rất xa, ở giữa đại lục."* Cầm Vân Khanh nhận ra giai điệu cô ngân giống đoạn mở đầu của **Âm Quyển** (gợi S8). Sau đó cô nói với Tần Mặc: "Tiếng của anh giống bài hát ấy, chỉ là bị cắt mất một nửa."
 - **2000.01:** tại Hội Nghị Thiên Công ([EVT-122](../../world/timeline.md)), Cầm Vân Khanh tấu **Âm Quyển**, còn cô dùng Tâm Âm đối chiếu với ký hiệu nhịp trong tàn quyển Thái Hằng. Hai bên khớp từng nhịp: khúc thiêng là **nhịp dẫn** của Thập Nhị Cộng Minh.
-- **2000.05:** nhận Hoàn Ấn từ một Thanh Âm Hạc của Thú Đình, lên R3.
+- **2000.05:** nhận Hoàn Ấn từ một Thanh Âm Hạc của Thú Đình, lên R3, rồi tập ba tháng cùng Cầm Vân Khanh để dẫn được trọn Âm Quyển.
 - **2000.09:** dẫn nhịp Âm Quyển để mở lối Mộng Cảnh, rồi dẫn đường bằng Tâm Âm trong Diêu Quang Mộng Cảnh ([EVT-125](../../world/timeline.md)), nơi không gian vận hành theo ký ức và chỉ âm thanh mới chỉ đúng hướng. Cô nhận ra "tiếng hát dưới đất" chính là Diêu Quang ngân nhịp để giữ phong ấn.
 - **2001.03:** hát Âm Quyển cạnh Cầm Vân Khanh trong nghi thức Thập Nhị Cộng Minh ([EVT-129](../../world/timeline.md)).
 

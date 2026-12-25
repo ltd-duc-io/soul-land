@@ -155,7 +155,7 @@ Linh Đằng Tiên → Nguyệt Linh Tiêu (sáo ngọc của mẹ). HL 2001.02,
 - **EVT-112:** lẻn vào Khai Hồn Đàn cùng Vân Hạc, chứng kiến Tần Mặc làm bia cộng minh.
 - **EVT-113:** gặp cha lần cuối, từng xin ông bỏ thuốc mà ông suýt chết nên không dám ngừng nữa; ông chết vì độc; cô bị vu tội; thoát qua địa đạo Túy Tiên Lâu.
 - **EVT-114/116:** dùng Hồn Ngữ ngăn bầy hồn thú tàn sát Thanh Khê; làm trung gian tái lập Ước Mãng Hoang.
-- **EVT-122/123:** dẫn liên quân chiếm lại Chiêu Kinh; được tôn làm nhiếp chính; chiếu đầu tiên minh oan cho Đao Môn.
+- **EVT-122/123:** mở Hoàng Gia Kim Bài trước quân Thương Tông, tìm thấy mật chiếu và lệnh Hổ Phù; dẫn liên quân chiếm lại Chiêu Kinh, cứu Phùng Lộc và Tống Bích; được tôn làm nhiếp chính; chiếu đầu tiên minh oan cho Đao Môn.
 - **EVT-129/130:** cầm Chiêu Thiên Ấn trong nghi thức; lên ngôi; xóa Sắc Phong; mời Đao Môn mở phân đường ở Trung Nguyên.
 
 ## 19. Quá trình phát triển
@@ -191,7 +191,7 @@ Chiếu đầu tiên của cô, khi còn là nhiếp chính (HL 2000.03, CH-08),
 | CH-06 | Phần phụ: ở Vạn Linh Cốc, liên lạc bí mật với Thương Tông | R3-T8 |
 | CH-07 | Ở Vạn Linh Cốc nhận Hiến Hoàn Lộc Vương; gom sứ giả các tông | R4-T1 |
 | CH-08 | Chiêu Kinh chi chiến; nhiếp chính | R4-T3 |
-| CH-09 | Vào thâm vực Mãng Hoang, nhận lời hứa Hoàn Ấn của Ngân Nguyệt Hồ; chuẩn bị đại quân | R4-T5 |
+| CH-09 | Để Vân Hạc giữ kinh, mang lời mời vào Thập Nhị Minh tới Thú Đình; ở thâm vực Mãng Hoang, nhận lời hứa Hoàn Ấn của Ngân Nguyệt Hồ; chuẩn bị đại quân | R4-T5 |
 | CH-10 | Nhận ý chí trao D10 của Vân Hạc; giành lại và cầm Chiêu Thiên Ấn; lên ngôi | R4-T6 |
 
 ## Dữ liệu người chơi

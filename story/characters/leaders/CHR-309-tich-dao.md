@@ -153,5 +153,5 @@ Sống. Ở CH-10, bà đứng cạnh Nhạc Linh làm hộ pháp, dùng Lĩnh V
 ## Theo dõi theo chương
 | Chương | Vai trò |
 |---|---|
-| [CH-08](../../main-story/chapter-08.md) | Mang 12 phiến Âm Quyển tới Hội Nghị; dẫn Huyền Âm Các cùng Thương Tông và Vân Hạc giải phóng Chiêu Kinh |
+| [CH-08](../../main-story/chapter-08.md) | Nghe Tần Mặc ngân lại giai điệu thì nhận mình đã nghe nó từ năm 1983; mang 12 phiến Âm Quyển tới Hội Nghị; dẫn Huyền Âm Các cùng Thương Tông và Vân Hạc giải phóng Chiêu Kinh |
 | [CH-10](../../main-story/chapter-10.md) | Trao D09 cho Cầm Vân Khanh; hộ pháp cho Nhạc Linh trong nghi thức |

@@ -27,7 +27,7 @@ relations:
   - {to: FAC-02, kind: enemy, score: -100, note: "Mốc 1998.03: thù địch; thành cờ war từ EVT-115 (1999.04) khi Xích Vẫn phản Thú Đình"}
 prehistory_events: [EVT-002, EVT-005]
 events: [EVT-006, EVT-008, EVT-029, EVT-105, EVT-114, EVT-115, EVT-116, EVT-128, EVT-129, EVT-130]
-chapters: [CH-01, CH-05, CH-09, CH-10]
+chapters: [CH-01, CH-05, CH-08, CH-09, CH-10]
 summary: "Hội đồng các hồn thú cổ từ 50 000 năm tu trở lên canh giữ Mãng Hoang Lâm, gìn giữ ký ức rằng người và thú cùng một nguồn hồn – và chấp thuận để lần đầu một hồn thú (Bạch Uyên) giữ Nguyên Cốt với tư cách cá nhân trong nghi thức Tân Ước."
 ---
 
@@ -133,7 +133,8 @@ Thú Đình là **vết nứt người – thú** mà Giáo khai thác ở CH-05
 |---|---|---|
 | CH-01 | Bạch Uyên trinh sát dấu hiệu Hồn Triều ở Bắc Cương, gặp Tần Mặc sắp chết và trao Hoàn Ấn, trái tập quán ngoài khuôn khổ Ước ([EVT-105](../world/timeline.md)) | Gợi S4 |
 | CH-05 | Hội nghị Vạn Linh về Bách Thảo Nguyên. Thảm sát Thanh Khê ([EVT-114](../world/timeline.md)) bị dàn dựng để vu cho người. Xích Vẫn dẫn hồn thú tấn công. Nhóm chính tìm ra dấu Phệ Hồn Trùng; Chiêu Nguyệt dùng Hồn Ngữ trấn an bầy thú; Thương Ngô xuất hiện trên ranh giới Ước. Xích Vẫn từ chối hòa giải, nói với bầy rằng chứng cứ do loài người bày ra, và phản Thú Đình ([EVT-115](../world/timeline.md)). Ước tái lập ([EVT-116](../world/timeline.md)). Thương Ngô trao Hoàn Ấn 2 000 năm cho Tần Mặc | S4; tranh tài nguyên → liên minh |
-| CH-09 | Bạch Uyên giữ cửa Thái Hằng Di Chỉ, trọng thương khi cản Lạc Kinh Hồng. Ngân Nguyệt Hồ (35 000 năm tu, thành viên Thú Đình) gặp Chiêu Nguyệt ở thâm vực Mãng Hoang và hứa trao nàng Hoàn Ấn 3 000 năm khi nàng đủ Viên Mãn ([CHR-004](../characters/protagonists/CHR-004-tieu-chieu-nguyet.md)). Từ [EVT-116](../world/timeline.md), Thú Đình che chở Tần Mặc (Bạch Uyên theo sát cậu), một lý do khiến Giáo chưa ra tay bắt cậu cho tới 2000.11 ([CHR-201](../characters/antagonists/CHR-201-mac-thanh-hang.md)) | Người – thú cùng giữ cửa |
+| CH-08 | Theo lời xin của Linh Hựu, Thú Đình cử Bạch Uyên lên phương bắc mở lối cho các bầy thú chạy trốn, nhờ đó thú triều ở Thiết Bích Quan lui | Người – thú cùng gỡ một thú triều |
+| CH-09 | Chiêu Nguyệt mang tới lời mời vào Thập Nhị Minh; Thú Đình hứa gửi quân khi chí cực tới. Bạch Uyên giữ cửa Thái Hằng Di Chỉ, trọng thương khi cản Lạc Kinh Hồng. Ngân Nguyệt Hồ (35 000 năm tu, thành viên Thú Đình) gặp Chiêu Nguyệt ở thâm vực Mãng Hoang và hứa trao nàng Hoàn Ấn 3 000 năm khi nàng đủ Viên Mãn ([CHR-004](../characters/protagonists/CHR-004-tieu-chieu-nguyet.md)). Từ [EVT-116](../world/timeline.md), Thú Đình che chở Tần Mặc (Bạch Uyên theo sát cậu), một lý do khiến Giáo chưa ra tay bắt cậu cho tới 2000.11 ([CHR-201](../characters/antagonists/CHR-201-mac-thanh-hang.md)) | Người – thú cùng giữ cửa |
 | CH-10 | Pha chí cực giải phóng lời thề: Thương Ngô ra khỏi rừng, giết Xích Vẫn ở rìa Vực. Bạch Uyên cầm Vạn Linh Ấn trong nghi thức | Tân Ước |
 | Hậu truyện | Thú Đình nhận ghế trong Thập Nhị Hội. Bạch Uyên làm sứ giả thường trú của Thú Đình tại Hội; D05 là trách nhiệm cá nhân của bà. Điều luật "không nhận Cốt" giữ nguyên, thêm ngoại lệ giữ cốt với tư cách cá nhân | Tân Ước Kỷ |
 

@@ -28,7 +28,7 @@ relations:
   - {to: CHR-004, kind: ally}
   - {to: CHR-104, kind: ally}
   - {to: SEC-03, kind: member}
-events: [EVT-101, EVT-106, EVT-108, EVT-123, EVT-128, EVT-129]
+events: [EVT-101, EVT-106, EVT-108, EVT-123, EVT-126, EVT-127, EVT-128, EVT-129]
 chapters: [CH-01, CH-02, CH-08, CH-09, CH-10]
 status_end: alive
 summary: "Bách phu trưởng Phá Quân Thương Tông, cháu của Tông chủ; tới Sương Khẩu chậm một bước và mang món nợ đó suốt cốt truyện."
@@ -109,8 +109,8 @@ Tin báo về Sương Khẩu đến tay anh sớm hơn một canh giờ. Anh ch�
 - **EVT-106 (CH-02):** nhận lệnh đưa Tần Mặc cùng vật chứng (mặt nạ trắng, xác Phệ Hồn Trùng) tới Vạn Tượng Thành; thám sát Băng Tuyền Bí Cảnh trên đường.
 - **EVT-108:** chiến đấu cùng bốn nhân vật chính khi Hắc Y Vệ tập kích buổi đấu giá; sau đó được lệnh về Thiết Bích Quan, giao Tần Mặc cho Thiên Cơ Lâu.
 - **EVT-123:** trong Chiêu Kinh chi chiến, cùng Tần Mặc theo đường hầm Túy Tiên Lâu phá trận nhãn Cửu Trọng Cấm Trận; trong đường hầm, thú nhận với cậu nửa canh giờ chần chừ ở Sương Khẩu.
-- **CH-09 (ngoài màn chính):** dẫn một đội nhỏ Thương Tông canh ngoài vòng Thái Hằng Di Chỉ.
-- **EVT-128:** giữ phòng tuyến Thương Tông ở cánh tây. Khi Ách cạn hồn lực và định rút về Cộng Minh Đài, anh dẫn năm lính (có Vệ Tuyết) lập Phá Quân Trận chặn đường lui; Lôi Bôn Phá Trận ghim Ách lại một nhịp để Mạnh Hàn Sương kết liễu hắn. Nguồn hợp lệ: Phá Áp từng phần ×0,3 của trận ≥ 5 người, và Ách đã trọng thương ([cultivation-realms §4.2](../../systems/cultivation-realms.md)).
+- **EVT-126/127 (CH-09):** dẫn một đội nhỏ Thương Tông canh ngoài vòng Thái Hằng Di Chỉ. Hắc Y Vệ kéo đội anh ra xa lúc Tranh và Ách tới. Anh sai lính về xin quân; Vô Tướng giết người lính, mượn mặt anh ta báo tin giả cho cả hai trại. Anh tìm thấy xác thật khi Tần Mặc đã bị bắt.
+- **EVT-128:** giữ phòng tuyến Thương Tông ở cánh tây, xa đài nhất, với nhiệm vụ mang Phá Quân Kích chạy khỏi vòng nếu nhóm trẻ thất bại. Khi Ách cạn hồn lực và định rút về Cộng Minh Đài, anh dẫn năm lính (có Vệ Tuyết) lập Phá Quân Trận chặn đường lui; Lôi Bôn Phá Trận ghim Ách lại một nhịp để Mạnh Hàn Sương kết liễu hắn. Nguồn hợp lệ: Phá Áp từng phần ×0,3 của trận ≥ 5 người, và Ách đã trọng thương ([cultivation-realms §4.2](../../systems/cultivation-realms.md)).
 - **EVT-129:** cầm Phá Quân Kích.
 
 ## 19. Quá trình phát triển

@@ -163,5 +163,5 @@ Sống. Thú Đình nhận ghế trong Thập Nhị Hội; Cốc trở thành đ
 |---|---|
 | [CH-01](../../main-story/chapter-01.md) | Sau khi Ô Cốt Bà bắt toán sát thủ, báo tin hoàng đế bệnh; trao thư Vân Hạc cho Chiêu Nguyệt |
 | [CH-05](../../main-story/chapter-05.md) | Triệu tập Hội nghị Vạn Linh; nhận trước Xích Vẫn rằng vụ 1960 chưa ai đền (tháng 7, Kiếm Các gửi thư tạ lỗi); cầm chân Xích Vẫn bằng D05; chọn giữ Ước; Ước tái lập |
-| [CH-08](../../main-story/chapter-08.md) | Bỏ phiếu phá Cấm Ước, mang lời hứa Diêu Quang làm chứng cứ bổ trợ |
-| [CH-10](../../main-story/chapter-10.md) | Thuyết phục Thú Đình cho Bạch Uyên cầm D05; cùng Cơ Huyền cầm chân Vô Tướng |
+| [CH-08](../../main-story/chapter-08.md) | Bỏ phiếu phá Cấm Ước, mang lời hứa Diêu Quang làm chứng cứ bổ trợ; nghe Băng Kiếp Mật Lục thì xin Thú Đình cử Bạch Uyên mở lối cho bầy thú phương bắc |
+| [CH-10](../../main-story/chapter-10.md) | Thuyết phục Thú Đình cho Bạch Uyên cầm D05; cùng Cơ Huyền cầm chân Vô Tướng tới khi D12 trồi lên hất cả hai khỏi đài; kéo Cơ Huyền đang ngất ra ngoài |

@@ -61,7 +61,7 @@ Ban trưởng lão gọi là **Thất Huyền** (7 ghế, mỗi người "giữ 
 |---|---|---|---|
 | Nhất Huyền | Lâm Khinh Ca | R7-T3 | Truyền thụ cầm pháp |
 | Tam Huyền | Lục Tri Âm | R6-T7 | Quản Âm Quyển; người duy nhất thuộc lòng toàn khúc ngoài Các chủ |
-| Ngũ Huyền | Tống Bích | R6-T2 | Nhạc sư trưởng ở cung đình Chiêu Kinh; bị Lệ Thừa Chu giam lỏng ở CH-04 làm con tin, vì Các không nộp Tịch Âm Cầm |
+| Ngũ Huyền | Tống Bích | R6-T2 | Nhạc sư trưởng ở cung đình Chiêu Kinh; bị Lệ Thừa Chu giam lỏng ở CH-04 làm con tin, vì Các không nộp Tịch Âm Cầm; được cứu trong Chiêu Kinh chi chiến (CH-08) và chỉ đường tới trận nhãn |
 | Thất Huyền | *(để trống)* | – | Ghế nghi lễ, bỏ trống theo truyền thống, dành cho "người nối dây"; không phải chức trưởng lão nên không đòi cảnh giới, chưa có phiếu tới khi người giữ đạt R6 |
 
 ## 7. Nhân vật chủ chốt

@@ -69,7 +69,7 @@ Thợ săn của một bộ lạc sống trong hang thời Thú Kỷ, khi loài 
 - **-7900 · Phong ấn ([EVT-004](../../world/timeline.md)):** bà hiểu rằng Hồn Triều kế tiếp sẽ xóa sổ văn minh non trẻ. Kỳ ấy còn khoảng chín trăm năm, nhưng một trăm năm đánh thức hồn mảnh cho người khác đã lấy gần hết thọ nguyên của bà (§9), và chưa học trò nào cộng minh được với Nguyên Tâm. Bà đi xuống Vực Khởi Nguyên khi còn đủ sức. Trong cộng minh với Nguyên Tâm, bà nhận Thần Hoàn, đạt Thần Cảnh, và dùng chính ý thức của mình làm phong ấn. Trước đó bà khắc lời gợi "mười hai hợp, một dẫn" ở tầng thứ tám của bia gốc, ai cũng đọc được, và khắc tầng thứ chín (chỉ đọc được khi cộng minh Nguyên Tâm), ghi cách gia cố phong ấn.
 - **-7900 → 2001.03:** tàn niệm ngân nhịp giữ phong ấn. Mỗi Hồn Triều bào mòn bà thêm.
 - **1998.11 ([EVT-112](../../world/timeline.md)):** Diêu Quang Bia cộng minh với Tần Mặc. Tầng thứ chín hé lộ một phần.
-- **2000.09 ([EVT-125](../../world/timeline.md)):** gặp nhóm Tần Mặc trong Mộng Cảnh: *"Ta là phong ấn. Ta đã ở đây gần một vạn năm. Ta sắp hết."* Bà thừa nhận phong ấn một người là sai lầm và gieo ý tưởng **Tân Ước**.
+- **2000.09 ([EVT-125](../../world/timeline.md)):** gặp nhóm Tần Mặc trong Mộng Cảnh: *"Ta là phong ấn. Ta đã ở đây gần một vạn năm. Ta sắp hết."* Bà thừa nhận phong ấn một người là sai lầm và gieo ý tưởng **Tân Ước**. Ở tầng Bờ vực, nhóm thấy tay bà mờ dần sau mỗi lần đánh thức hồn mảnh cho người khác, nên hiểu vì sao bà không đợi được tới kỳ triều.
 - **2001.03 ([EVT-129](../../world/timeline.md)):** Thập Nhị Cộng Minh tiếp nhận gánh nặng phong ấn. Bà mỉm cười với Nhạc Linh rồi tan đi.
 
 ## 9. Võ hồn

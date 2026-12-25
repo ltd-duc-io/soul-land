@@ -112,7 +112,7 @@ Huyền Thuẫn Tông để mất Vô Danh Cốt năm 1003 (S6). Ông nội kể
 - **CH-06 ([EVT-119](../../world/timeline.md)):** ở lễ đình chiến, cậu tự bước ra nhận rằng năm 1450 Huyền Thuẫn đã nghi mà vẫn đứng về phía Kiếm Các, và cúi đầu trước Hạ Hầu Trấn. Thanh Y gặp cậu, nói thẳng rằng nàng không muốn thành hôn vì chính trị; cậu cũng nghĩ vậy. Hai người hẹn hủy hôn khi thời cơ thích hợp.
 - **EVT-120:** Vô Tướng tấn công Trấn Nhạc Sơn. Cậu gục ở cổng phía tây sau ba đòn của Hạ Hầu Tranh, được Tô Vấn kéo theo mật đạo tới phía trong cửa điện vừa sập. Ông nội truyền di mệnh D06 và chuyện năm 1003 rồi chết đứng; Huyền Quy Thuẫn bị cướp. Tô Vấn nói dối Vô Tướng để cậu được đi.
 - **EVT-121:** cãi nhau với Thạch Bàn, người muốn giấu tiếp, rồi bỏ tới Vạn Tượng hỏi ai đã bán ông mình. Cơ Huyền nhận cái bẫy là của bà. Tô Vấn đứng yên cho cậu đánh; cậu hạ tay, kể hết chuyện năm 1003 và đòi Lâu cũng nói hết.
-- **EVT-122:** đứng trước Hội Nghị Thiên Công thú nhận năm 1003; công khai hủy hôn.
+- **EVT-122:** về núi nói riêng với Thạch Bàn về di mệnh, được nhường ghế Hội Nghị với tư cách người kế D06. Nghe Cơ Huyền xin lỗi, rồi trái lời dặn của Thạch Bàn mà thú nhận năm 1003 trước hội trường; công khai hủy hôn.
 - **EVT-128/129:** cùng Liệt giành lại Huyền Quy Thuẫn, nhận chủ theo di mệnh; cầm nó trong nghi thức.
 
 ## 19. Quá trình phát triển

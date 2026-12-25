@@ -72,7 +72,7 @@ Con của hai đệ tử Đao Môn tử trận trong một chuyến hộ tiêu �
 - **1998.03:** được Cốt Đà cử theo dõi Hạ Hầu Liệt trong chuyến truy huynh ([EVT-103](../../world/timeline.md)), với lệnh "nếu nó gặp Tranh mà không ra tay, coi nó là đồng lõa: xử nó tại chỗ, rồi mang dấu của Tranh về cho ta". Ông dặn riêng thêm: gặp kẻ đeo mặt nạ trắng thì đừng đánh, báo về.
 - **1998.09:** ở Lạc Nhật Cổ Thành ([EVT-109](../../world/timeline.md)), chứng kiến Liệt lao vào Tranh, bị đánh bại rồi được **tha**. Lòng thương của Tranh có thể bị coi là bằng chứng đồng lõa, nhưng cô không ra tay với Liệt, và từ đó bắt đầu nghi ngờ chính lệnh của mình. Cô nói thẳng lệnh ấy cho Liệt nghe, để cậu đuổi tiếp, rồi một mình về chịu phạt trước Cốt Đà. Hấp thụ một Cổ Hoàn trong thành, lên R4.
 - **1999.05–07:** đi cùng đoàn Đao Môn tới Thiên Phong Sơn; đấu ngang Thanh Y trong một trận thử đao – kiếm trước khi sự thật Huyết Sa lộ ra. Đêm trước lễ công bố, cô đưa lá thư của Tranh cho Liệt; ở lễ đình chiến, cô làm chứng về trận Lạc Nhật.
-- **2000.10:** chứng kiến trận huynh đệ Hạ Hầu ([EVT-126](../../world/timeline.md)) và cái chết của Tranh. Cô gửi thi thể về trước; sau EVT-127, cô tự mang lời cuối của Tranh về cho Hạ Hầu Trấn.
+- **2000.10:** chứng kiến trận huynh đệ Hạ Hầu ([EVT-126](../../world/timeline.md)) và cái chết của Tranh. Cô cho đoàn đưa tang chở thi thể về trước, hơn một tháng mới tới Huyết Nham; sau EVT-127, cô tự mang lời cuối của Tranh về cho Hạ Hầu Trấn.
 
 ## 9. Võ hồn
 **Bão Cát** (MS-32). Cơ chế **C04 Lĩnh Địa**: tạo vùng bão cát che tầm nhìn, cắt da, đồng minh Đao Môn trong vùng nhận ẩn thân một phần. Điểm mạnh: chiến trường sa mạc, phối hợp với đao cận chiến. Điểm yếu: không gian kín (cát tụ chậm), mưa và Thủy.

@@ -26,7 +26,7 @@ relations:
   - {to: FAC-02, kind: enemy, score: -100}
   - {to: FAC-03, kind: territorial, score: -10, note: "Săn hồn thú băng ở biên ải; Thú Đình không quản Bắc Cương nhưng phản đối săn quá mức"}
 prehistory_events: [EVT-020]
-events: [EVT-021, EVT-101, EVT-106, EVT-111, EVT-122, EVT-123, EVT-128, EVT-129, EVT-130]
+events: [EVT-021, EVT-101, EVT-106, EVT-111, EVT-122, EVT-123, EVT-126, EVT-127, EVT-128, EVT-129, EVT-130]
 chapters: [CH-01, CH-02, CH-04, CH-08, CH-09, CH-10]
 summary: "Vừa là tông môn vừa là quân đội, giữ cửa Hàn Khẩu ba trăm năm – và giữ luôn một bản mật lục mà triều đình cấm mở."
 ---
@@ -138,7 +138,8 @@ Thương Tông là **người cứu đầu tiên và thanh gươm cuối cùng**
 | [CH-02](../main-story/chapter-02.md) | Mạnh Hàn Sương phái Mạnh Kình hộ tống Tần Mặc về Vạn Tượng Thành để Thiên Cơ Lâu giám định "Giáo mặt nạ trắng". Băng Tuyền Bí Cảnh mở; Thương Tông giữ cửa | Thiên Cơ Lâu |
 | (CH-04) | Chiếu "Thập Nhị Quy Triều" ([EVT-111](../world/timeline.md)) đến Thiết Bích Quan. Đồ Lăng muốn tuân, Khương Hòa nghi ngờ. Mạnh Hàn Sương **trì hoãn** bằng cớ "đang mùa thú triều". Sau chính biến, bà công bố điều khoản 1722, không công nhận tể tướng và bác cáo trạng nhắm vào Tần Mặc; thú triều quanh Bắc Cương giữ chân quân bà | Hoàng triều |
 | (CH-05 – CH-07) | Thú triều băng nhỏ do Hồn Triều dâng ([WE-11](../side-stories/world-events/WE-11-thu-trieu.md)); Thương Tông không thể rời ải. Phe Đồ Lăng chia rẽ nội bộ | Bắc Cương |
-| [CH-08](../main-story/chapter-08.md) | Mạnh Hàn Sương bỏ phiếu phá Cấm Ước, nộp Băng Kiếp Mật Lục ([EVT-122](../world/timeline.md)). Thương Tông dẫn 5 000 quân về nam giải phóng Chiêu Kinh ([EVT-123](../world/timeline.md)). Đồ Lăng chọn đi theo Tông chủ | Hoàng triều, Huyền Âm Các |
+| [CH-08](../main-story/chapter-08.md) | Mạnh Hàn Sương bỏ phiếu phá Cấm Ước, nộp Băng Kiếp Mật Lục ([EVT-122](../world/timeline.md)). Tháng 2, Bạch Uyên dẫn các bầy thú phương bắc sang lối khác nên thú triều lui; Lục Chấn Nhạc giữ ải, Thương Tông dẫn 5 000 quân về nam giải phóng Chiêu Kinh ([EVT-123](../world/timeline.md)). Đồ Lăng chọn đi theo Tông chủ | Hoàng triều, Huyền Âm Các |
+| [CH-09](../main-story/chapter-09.md) | Đại quân đóng ở bãi cát phía nam Cốt Sơn, đội Mạnh Kình canh ngoài Thái Hằng Di Chỉ; Vô Tướng mượn mặt người lính đưa tin nên hai bên đều tưởng yên ([EVT-127](../world/timeline.md)) | Giáo |
 | [CH-10](../main-story/chapter-10.md) | Mạnh Hàn Sương cùng Vân Hạc diệt Ách. Mạnh Kình cầm D03 trong nghi thức. Hậu truyện: Mạnh Kình thành người kế vị; Thương Tông nhận ghế trong Thập Nhị Hội và được giảm nghĩa vụ quân lương | [EVT-128](../world/timeline.md), [EVT-130](../world/timeline.md) |
 
 ---

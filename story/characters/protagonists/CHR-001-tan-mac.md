@@ -163,7 +163,7 @@ Thương Tông nhận cậu làm **ký danh đệ tử**: có thân phận, đư
 - **EVT-114–116 Thanh Khê:** truy dấu Phệ Hồn Trùng, chứng minh vụ thảm sát là do Giáo; kể với Thương Ngô người phụ nữ cậu thấy trong bia gốc; nhận Hoàn Ấn của ông.
 - **EVT-121:** nghe Thạch Kiên kể năm 1003 thì nhận ra ngọn núi vỡ trong ảo ảnh là Trấn Nhạc Sơn; ngân giai điệu của Nhạc Linh giúp Cơ Huyền đọc ra nhạc phổ trong tàn quyển. Hỏi thẳng Tô Vấn về con chim giấy, nghe anh nhận hết, và chọn tin. Còn điều anh ngờ về ông mình, cậu bảo bao giờ chắc hãy nói.
 - **EVT-125 Mộng Cảnh:** gặp tàn niệm Diêu Quang; biết cái giá của Hoàn Nguyên và khả năng của Tân Ước.
-- **EVT-127:** bị Vô Tướng bắt.
+- **EVT-127:** bị Vô Tướng bắt. Trước cửa mộng Tô Vấn định kể về Khâu Bá, cậu bảo ra rồi kể; khi Vô Tướng kể trước, cậu hiểu đó là điều bạn mình định nói và không giận. Sau Tân Ước, Tô Vấn kể nốt và đưa cậu trang sổ Tế Tự.
 - **EVT-128/129:** từ cửa Vực, chạm vào D12 trước Vô Tướng và nhận chủ theo con đường 4: suốt bốn tháng bị giam ở rìa Vực, cậu là vật dẫn cho nghi thức cưỡng ép Thái Hằng của Giáo, nên cốt đã đồng nhịp với cậu ([divine-weapons §1.1](../../systems/divine-weapons.md)); cho Vô Tướng thấy sự thật; nắm nhịp nghi thức. Khi vị trí D11 trống, cậu bước lên để lấp, nhưng Vô Tướng đứng vào trước và chết thay cậu. Phong ấn được gia cố.
 
 ## 19. Quá trình phát triển

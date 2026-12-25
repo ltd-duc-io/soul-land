@@ -84,7 +84,7 @@ Sinh khoảng HL −27 000 ở Xích Uyên Đầm, vào đầu thời Thú Kỷ,
 - **-2400 → 1998:** đứng đầu phe chủ chiến trong Thú Đình. Ghi nhận mọi vi phạm, trong đó có vụ **Lạc Kinh Hồng săn trộm Bạch Hồng Điểu năm 1960**, mà loài người không bồi thường. Hắn đem vụ này ra ở Hội nghị Vạn Linh.
 - **1997:** Ách đến Xích Uyên Đầm với lời mời của Giáo: *"Hoàn Nguyên sẽ thu hồi mọi hồn mảnh loài người đã cướp trong hồn hoàn của chúng. Hồn sư sẽ suy yếu. Rừng sẽ lấy lại đất."* Đây là lời nói dối nửa vời: Hoàn Nguyên xóa cả hồn thú.
 - **1999:** Thanh Khê, phản Thú Đình (EVT-114, EVT-115). Giáo nộp cho hắn năm Hắc Y Vệ gọi là những kẻ giết đàn thú non; hắn giết cả năm trước mặt bầy. Tháng 7, Lạc Kinh Hồng cũng chạy sang Giáo; hắn chịu để yên vì Vô Tướng hứa giao kẻ ấy cho hắn ở ngày Hoàn Nguyên.
-- **2001:** chết.
+- **2001.03:** đòi lời hứa về Kinh Hồng đúng ngày Hoàn Nguyên; Vô Tướng bảo đợi xong nghi thức. Hắn bỏ sườn đông tự đi tìm kẻ ấy, bị Thương Ngô chặn giữa đường và chết.
 
 ## 9. Võ hồn → Bản hồn
 Hồn thú không có võ hồn. Bản hồn của hắn là hồn mảnh lớn bậc nhất còn tồn tại ngoài Thú Đình. Thiên phú bản hồn:

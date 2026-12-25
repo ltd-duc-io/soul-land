@@ -140,7 +140,7 @@ Một triều đại yên bình. Cuối đời: xin lỗi con gái và để l�
 Cả đời ông lùi lại trước mọi xung đột. Chỉ một lần duy nhất, trong đêm Vân Hạc đưa con gái vào cung qua mật đạo, ông không lùi: thừa nhận sai lầm và trao kim bài.
 
 ## 20. Kết cục
-Băng hà đêm 12/12 HL 1998 sau liều Tiêu Hồn Tán cuối. Sáng hôm sau, Lệ Thừa Chu vu cho Chiêu Nguyệt tội giết cha. Mật chiếu trong kim bài trở thành một chứng cứ chính danh khi nàng nhiếp chính ([EVT-123](../../world/timeline.md)). **Biến thể:** vạch trần Trình Dĩ trước ngày 12/12 thì ông sống tới CH-08 và tự tay truyền ngôi ([chapter-04](../../main-story/chapter-04.md)).
+Băng hà đêm 12/12 HL 1998 sau liều Tiêu Hồn Tán cuối. Sáng hôm sau, Lệ Thừa Chu vu cho Chiêu Nguyệt tội giết cha. Chiêu Nguyệt mở kim bài trước quân Thương Tông tháng 3/2000; mật chiếu trở thành chứng cứ chính danh khi nàng nhiếp chính ([EVT-123](../../world/timeline.md)). **Biến thể:** vạch trần Trình Dĩ trước ngày 12/12 thì ông sống tới CH-08 và tự tay truyền ngôi ([chapter-04](../../main-story/chapter-04.md)).
 
 ---
 

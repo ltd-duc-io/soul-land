@@ -158,4 +158,4 @@ Sống. Ở CH-10, pha chí cực giải phóng lời thề; ông rời rừng, 
 | Chương | Vai trò |
 |---|---|
 | [CH-05](../../main-story/chapter-05.md) | Rời thâm vực lần thứ hai trong thế kỷ, đứng ngay trên ranh giới Ước ở bìa rừng sát Thanh Khê mà không bước qua; dùng Lĩnh Vực áp chế Xích Vẫn; kể về Diêu Quang, và nghe Tần Mặc nói đã thấy bà trong bia gốc; trao Hoàn Ấn 2 000 năm (Quang/Mộc) cho Tần Mặc; từ ranh giới rừng đặt ấn móng tái lập Ước |
-| [CH-10](../../main-story/chapter-10.md) | Lời thề được giải phóng; dẫn Thú Đình tới Vực Khởi Nguyên; giết Xích Vẫn |
+| [CH-10](../../main-story/chapter-10.md) | Lời thề được giải phóng; dẫn Thú Đình tới Vực Khởi Nguyên; chặn và giết Xích Vẫn khi hắn đi tìm Kinh Hồng; tới đài thì D12 đã trồi lên, chỉ đứng được ngoài màn sáng |

@@ -123,7 +123,8 @@ Hoàn thành nhiệm vụ của Lâu → tìm ra mình là ai ngoài nhiệm v�
 - **EVT-109/110:** dựng trận hộ pháp để Tần Mặc hấp thụ Cổ Hoàn; giữ nửa tàn quyển.
 - **EVT-112/113:** dẫn Tần Mặc vào Khai Hồn Đàn; mở đường thoát khi chính biến.
 - **EVT-120/121:** Huyền Thuẫn thất thủ; Cơ Huyền buộc phải kể thân phận dòng Mặc cho Tần Mặc, Tô Vấn và Thạch Kiên; Tô Vấn thú nhận vai trò của mình. Đêm ấy hắn nói dối Vô Tướng rằng mình và Thạch Kiên tới muộn, nên Giáo không biết có di mệnh. Với Tần Mặc, hắn nhận hết chuyện con chim giấy, nửa thư khố và việc báo về Lâu, và nói còn một điều hắn chỉ ngờ về Khâu Bá.
-- **EVT-125:** máu Mặc là một trong các chìa khóa mở Mộng Cảnh.
+- **EVT-124:** đọc mật tự ở Vô Tướng Điện, thấy tên Khâu Trường Minh trong sổ Tế Tự nên không còn phải ngờ. Hắn giữ trang ấy bốn tháng mà chưa dám nói.
+- **EVT-125:** máu Mặc là một trong các chìa khóa mở Mộng Cảnh. Trước cửa, hắn định kể về Khâu Bá; Tần Mặc bảo ra rồi kể. Cậu bị bắt trước khi hắn kịp nói, và hậu truyện hắn mới kể nốt.
 - **EVT-129:** cầm Thiên Cơ Bàn trong nghi thức.
 
 ## 19. Quá trình phát triển
