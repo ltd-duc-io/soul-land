@@ -28,7 +28,7 @@ story/
 ├── relationships/             ← quan hệ nhân vật, tông môn, sở hữu thần binh, liên kết sự kiện (character-relationships, event-connections, weapon-ownership SINH TỰ ĐỘNG)
 ├── tools/                     ← build-map.mjs, balance-sim.mjs, lib/frontmatter.mjs, examples/ (mô tả ở §5)
 ├── visualization/             ← story-map.html, graph.json (SINH TỰ ĐỘNG – không sửa tay)
-└── reviews/                   ← stages/P1.md … P7.md: review cốt truyện theo giai đoạn (skill story-stage-review)
+└── reviews/                   ← skill story-stage-review, tự review và sửa toàn bộ story/: stages/ (báo cáo 16 giai đoạn L1 → X1), queue.md (hàng đợi), run.json (trạng thái vòng)
 ```
 
 **Nguyên tắc nguồn gốc dữ liệu (single source of truth):**

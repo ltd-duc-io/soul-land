@@ -1,249 +1,149 @@
 ---
 name: story-stage-review
 description: >
-  Review cốt truyện ở story/ (Vạn Hồn Vấn Đạo) theo từng giai đoạn thời gian và sửa theo kết quả review: trình tự
-  thời gian, nhân quả, sự xuất hiện của nhân vật, tông môn, thần khí, bí cảnh, bí mật có chặt chẽ không; giai đoạn
-  sau có nối tiếp đúng giai đoạn trước không. Không bắt lỗi câu chữ. Giai đoạn đã đạt thì khóa, không review lại.
-  Dùng khi người dùng muốn review cốt truyện, kiểm mạch truyện, trình tự thời gian, bối cảnh hay sự kế thừa giữa các
-  giai đoạn, sửa các lỗi cốt truyện đã nêu (F1, SX-1…), hoặc hỏi giai đoạn nào đã đạt và vì sao.
+  Tự động review và sửa toàn bộ story/ (Vạn Hồn Vấn Đạo) cho tới khi thành bản chuẩn: không trái luật, không trái nhau, đủ chi
+  tiết để làm game. Chạy lần lượt 16 giai đoạn: luật nền, cân bằng, cốt truyện P1–P7, thế lực, thần binh, nhân vật, cơ chế người
+  chơi, tổng kết; mỗi giai đoạn đọc trọn, review, sửa hết, kiểm lại bằng subagent độc lập, khóa, commit rồi sang giai đoạn sau,
+  không dừng để hỏi. Bị ngắt thì gọi lại là chạy tiếp. Dùng khi người dùng muốn review, sửa, chuẩn hóa cốt truyện hay tài liệu
+  thiết kế trong story/, kiểm mạch truyện, luật, cân bằng, nhân vật, tông môn, hoặc hỏi giai đoạn nào đã khóa.
   Trigger: /story-stage-review
 metadata:
   based-on: bwv-code-review 0.3.0
-  version: "0.4.0"
+  version: "1.0.0"
 ---
 
 # Story Stage Review
 
-Review **một giai đoạn** của cốt truyện theo 26 quy tắc. Chỉ xét diễn biến: ai, ở đâu, lúc nào, làm gì, vì sao, dẫn
-tới gì. Cốt truyện các giai đoạn trước là chuẩn; giai đoạn đang xét phải theo.
+Đưa `story/` thành bản chuẩn qua một **vòng** gồm 16 giai đoạn, chạy theo thứ tự:
 
-Tham số: `[giai đoạn] [--doc <text|đường dẫn>]... [--fix [ID...]] [--again]`
-Giai đoạn: `P1`…`P7` · `CH-xx` (chỉ xét chương đó) · `EVT-xxx` (cả giai đoạn chứa nó) · `all` · `status` · bỏ trống =
-giai đoạn "Làm tiếp" của `--status`.
+| L1 | L2 | P1–P7 | T1 | T2 | N1–N3 | G1 | X1 |
+|---|---|---|---|---|---|---|---|
+| Luật nền | Cân bằng, chiến đấu | Cốt truyện theo thời gian | Thế lực | Thần binh | Nhân vật | Cơ chế người chơi | Tổng kết |
 
-| P1 | P2 | P3 | P4 | P5 | P6 | P7 |
-|---|---|---|---|---|---|---|
-| Cổ sử → 999 | Loạn kỷ 1000–1859 | Tiền truyện 1860–1998.02 | 1998, CH-01–04 | 1999, CH-05–07 | 2000–2001.06, CH-08–10 | Tân Ước Kỷ |
+P1–P7 dùng bộ quy tắc **C**, các giai đoạn còn lại dùng bộ **D**; cả hai ở [references/rules.md](references/rules.md). Nguồn của
+từng giai đoạn ở [references/stages.json](references/stages.json). Mẫu báo cáo ở
+[references/report-template.md](references/report-template.md). Đọc hai file `.md` này trước khi làm.
 
-Dưới đây `stage.mjs` viết tắt cho `node .claude/skills/story-stage-review/scripts/stage.mjs`, chạy từ thư mục gốc dự án.
+`stage.mjs` dưới đây là `node .claude/skills/story-stage-review/scripts/stage.mjs`, chạy từ thư mục gốc dự án. Nó giữ trạng
+thái trên đĩa (`story/reviews/run.json`, `queue.md`, `stages/`) và từ chối khóa hay commit khi thiếu điều kiện. Bị từ chối thì
+làm nốt việc còn thiếu, không tìm cách lách.
 
-## 0. Bắt đầu từ trạng thái
-Chạy `stage.mjs --status` trước mọi việc. Mỗi giai đoạn chỉ được review trọn **một lần**; sau đó làm theo trạng thái.
-Trạng thái gồm nhiều phần thì làm từ trên xuống:
+## Lệnh
 
-| Trạng thái | Việc làm |
+| Người dùng gõ | Việc làm |
 |---|---|
-| chưa review | Review trọn theo §1–§6 |
-| báo cáo chưa --save | Chạy `stage.mjs --save P<k>`, sửa báo cáo theo chỗ script chỉ. Không review lại |
-| đổi n mục | **Chỉ kiểm phần đổi**: `stage.mjs --changed P<k>`, đọc các mục đó cùng mục liền trước, liền sau |
-| sổ bàn giao giai đoạn trước đã đổi | Chỉ xét lại C2a–C2d với những dòng bàn giao đã đổi |
-| chờ sửa n mục | In lại các mục còn mở và lệnh ở §6 |
-| **ĐÃ KHÓA** | Không đọc lại, không tìm lỗi mới. Báo ngày khóa, vì sao đạt (§9–§10 của báo cáo), mục nên sửa còn lại, lệnh "Làm tiếp" |
+| (trống) | `--status`. Chưa có vòng → `--start`. Rồi chạy vòng lặp tới khi `--next` báo XONG |
+| `<giai đoạn>` | Như trên nhưng dùng `--next <GĐ>`: chỉ làm tới khi giai đoạn đó khóa và commit xong |
+| `status` | Chỉ chạy `--status` rồi tóm tắt. Không làm gì khác |
+| `lại từ đầu` | `--restart`: mở vòng mới, mở khóa tất cả, rồi chạy vòng lặp |
+| `--review-only` | Có thể kèm giai đoạn. Dùng `--next [GĐ] --review-only`: chỉ review và ghi báo cáo (§1), không sửa, không khóa, không commit |
 
-- Kiểm phần đổi: chỉ ghi phát hiện **do chỗ đổi gây ra**; mục không đổi giữ nguyên kết luận. Chỉ đổi câu chữ → không có
-  phát hiện. Viết lại dòng §5, §9 bị ảnh hưởng, sửa sổ bàn giao nếu trạng thái cuối đổi, rồi `--save`.
-- `--again` (người dùng chủ động soi lại từ đầu): đọc báo cáo cũ trước. Ở mục không đổi, kết luận cũ là chuẩn; chỉ lật khi có
-  bằng chứng `file:dòng` mà kết luận cũ bỏ sót **và** lỗi ở mức NGHIÊM TRỌNG. Điều khác ghi vào "Ghi nhận thêm".
-- `CH-xx`: dựng bối cảnh cả giai đoạn nhưng chỉ ghi phát hiện chạm chương đó, trả lời trong chat, không ghi báo cáo. Giai
-  đoạn đã khóa → như trên, chỉ xem lại chương khi có `--again`.
-- `--doc` với giai đoạn đã khóa: chỉ đối chiếu các Rn với truyện, thêm §8 và phát hiện (nếu có) vào báo cáo.
-- `all`: lần lượt P1 → P7, bỏ qua giai đoạn đã khóa; lưu xong giai đoạn này mới sang giai đoạn sau. Không chia giai đoạn cho
-  các agent chạy song song, vì giai đoạn sau cần sổ bàn giao của giai đoạn trước. Xong P7 thì thêm phần **mạch xuyên suốt**:
-  mỗi tuyến nhân vật chính, tông môn, thần khí, bí mật có đứt ở giai đoạn nào không, dẫn `P<k>·Fn`.
+- `--start`, `--restart`, `--next` báo `story/` có thay đổi chưa commit không thuộc vòng → **báo người dùng và dừng**. Không tự
+  commit, stash hay hoàn lại. Riêng file chính bạn vừa sửa mà quên khai: xem `git diff`, rồi khai lại với `--claim`.
+- Vòng đã xong mà người dùng gõ lệnh trống: `--next` chỉ đưa ra giai đoạn đã bị đổi từ lần khóa trước. Không có gì đổi thì nói
+  vậy và nhắc lệnh `lại từ đầu`.
 
-## 1. Đầu vào
-Thiếu `story/world/world-rules.md`, `story/world/timeline.md`, hoặc `stage.mjs` báo lỗi → dừng và báo lỗi; không lấy
-file khác thay thế.
-1. **Bối cảnh**: `stage.mjs P<k>`, đọc hết. Gồm nguồn, trình tự sự kiện, món nợ, nhân vật / tông môn / thần khí / địa điểm ra
-   vào sân khấu, bí mật, dấu hiệu cần soi, danh sách phải kết luận.
-2. **Sổ bàn giao của giai đoạn trước**: §6 của `story/reviews/stages/P<k-1>.md`. Chưa có → chạy `stage.mjs P<k-1>`, đọc trọn
-   các nguồn ở mục 1 của nó, tự dựng trạng thái cuối và ghi ở Độ phủ "sổ đầu vào: tự dựng". Giai đoạn trước còn mục bắt
-   buộc chưa sửa → nói ở đầu báo cáo rằng kết luận về kế thừa phụ thuộc vào chúng.
-3. **Nguồn diễn biến**: đọc trọn mọi file ở mục 1 của bối cảnh, theo thứ tự thời gian.
-4. **Hồ sơ của thực thể có hành động trong giai đoạn**: chỉ phần truyện. Nhân vật: "Lịch sử cá nhân", "Bí mật", "Theo dõi
-   theo chương". Tông môn, thế lực: "Bí mật", "Vai trò trong cốt truyện chính", "Tuyến truyện". Thần khí: `owners`. Địa điểm:
-   mục LOC ở `world/world-map.md`. Mục khác chỉ mở khi một câu hỏi cần tới.
-5. **Quyết định đã có**: §7 trong báo cáo của mọi giai đoạn đã review. Không nêu lại điều đã chấp nhận, không đề xuất ngược
-   với một quyết định đã sửa.
-6. **--doc**: ý đồ của tác giả. Đường dẫn không mở được → hỏi; URL → xin nội dung; thư mục trên 10 file → liệt kê và hỏi dùng
-   file nào. Lập danh sách `Rn` [tài liệu, dòng]. Tài liệu thắng truyện: lệch là phát hiện. Hai tài liệu trái nhau → hỏi.
+## Vòng lặp
 
-## 2. Đi qua giai đoạn
-Trước khi chấm, đi từng sự kiện, từng phân cảnh **theo thứ tự thời gian**, mang theo sổ trạng thái. Tại mỗi bước tự trả
-lời, dựa trên những gì đã xảy ra **tới lúc đó**:
-- Vì sao việc này xảy ra **lúc này**?
-- Mỗi người, thế lực, thần khí, bí cảnh có mặt: tới từ đâu, đã được giới thiệu chưa?
-- Ai đáng lẽ phải có mặt hoặc phải phản ứng mà không thấy?
-- Sau bước này trạng thái nào đổi? Bước sau có dùng đúng không?
-
-Giao **một** subagent chỉ đọc, model `sonnet`, chạy song song, kiểm C8. Bảy chiều còn lại tự làm trọn, vì chia nhỏ sẽ mất
-mạch. Đưa cho nó: bối cảnh, danh sách nguồn, `world/world-rules.md`, `systems/divine-weapons.md` §1,
-`systems/cultivation-realms.md`. Nó trả về vi phạm (`file:dòng · diễn biến · điều luật [file:dòng] · vì sao trái`, hoặc
-`KHÔNG CÓ`) và bằng chứng tuân thủ cho từng mã C8. Mở từng dòng trích, bỏ báo động giả. Không có subagent → tự kiểm, ghi ở
-Độ phủ.
-
-Trước khi viết báo cáo, **quét sót** một lượt: đi lại danh sách phải kết luận, mỗi mục hỏi đủ các mã quy tắc. Đây là lần
-review trọn duy nhất, điều bỏ sót hôm nay sẽ không được tìm lại.
-
-## 3. Quy tắc
-Dùng cho cả phát hiện (vi phạm mã nào) lẫn kết luận đạt (thỏa mã nào). `(KAD)` = được ghi "không áp dụng" khi giai đoạn không
-có thứ đó; ở P1, cả C2 cũng vậy.
-
-**C1 Trình tự thời gian**
-- **C1a** Nguyên nhân xảy ra trước hệ quả; thứ tự phân cảnh khớp `world/timeline.md`.
-- **C1b** Khoảng cách và đường đi đủ thời gian; không ai ở hai nơi cùng lúc.
-- **C1c** (KAD) Sự kiện đúng pha Hồn Triều.
-- **C1d** Không dồn cục; không có khoảng trống mà không phe nào hành động.
-
-**C2 Kế thừa**
-- **C2a** Trạng thái đầu giai đoạn nối đúng sổ bàn giao.
-- **C2b** Mỗi "món nợ" được trả bằng diễn biến thật, không chỉ bằng một dòng `causes`.
-- **C2c** Nhân vật dùng điều mình đã biết, đã chứng kiến; hệ quả lớn không bị quên.
-- **C2d** Không gì đảo ngược cốt truyện trước mà thiếu biến cố giải thích.
-
-**C3 Nhân quả**
-- **C3a** Nguyên nhân đủ sức sinh ra sự kiện, và giải thích được vì sao là lúc này.
-- **C3b** Không dựa vào trùng hợp, vào việc một bên bỗng ngây thơ hoặc bỗng biết điều chưa thể biết.
-- **C3c** Bỏ sự kiện này đi thì phần sau phải đổi.
-
-**C4 Nhân vật**
-- **C4a** Có lý do để có mặt ở đó, lúc đó.
-- **C4b** Động cơ khớp những gì họ đã trải qua; thay đổi có quá trình.
-- **C4c** Không biến mất khi đáng lẽ phải hành động; không hiện ra chỉ để giải quyết tình huống.
-
-**C5 Tông môn và thế lực**
-- **C5a** Ra đời đúng bối cảnh; được giới thiệu trước khi giữ vai quyết định.
-- **C5b** Phản ứng tương xứng với biến cố chạm lợi ích của họ.
-- **C5c** Quan hệ đổi vì sự kiện; mạnh yếu nhất quán với giai đoạn trước.
-
-**C6 Thần khí**
-- **C6a** (KAD) Chuỗi người giữ liền mạch.
-- **C6b** (KAD) Mỗi lần xuất hiện có tác dụng cho truyện; mỗi lần đổi tay có cảnh và cái giá.
-- **C6c** (KAD) Không ai quên dùng thứ đang giữ ở lúc cần nhất mà thiếu lý do.
-
-**C7 Bí cảnh, địa điểm, bí mật**
-- **C7a** (KAD) Bí cảnh: rõ vì sao mở lúc này, ai biết, vào nhờ gì, sau đó ra sao.
-- **C7b** (KAD) Nơi quan trọng được nhắc trước khi dùng.
-- **C7c** (KAD) Bí mật có gieo rồi mới lộ, lộ đúng người; người biết hành động theo điều đã biết.
-
-**C8 Luật thế giới**
-- **C8a** (KAD) Nhận chủ thần khí đúng con đường (`systems/divine-weapons.md` §1).
-- **C8b** (KAD) Thắng thua, đột phá đúng luật cảnh giới (`systems/cultivation-realms.md`).
-- **C8c** Không diễn biến nào trái điều khác trong `world/world-rules.md`.
-
-### Cái gì là phát hiện
-Một phát hiện phải trả lời được: **"Người chơi theo truyện tới đây sẽ vấp ở đâu?"** Nếu chỉ sửa cách diễn đạt mà không đổi
-ai / khi nào / ở đâu / làm gì / vì sao thì hết lỗi, đó là lỗi câu chữ → **bỏ**, chỉ đếm ở Độ phủ. Cùng loại: thuật ngữ, định
-dạng, liên kết, danh sách frontmatter thiếu tên, số phụ lệch, hai file diễn đạt khác nhau về cùng một diễn biến.
-- Hai file kể **khác diễn biến** (khác người ra tay, thứ tự, nguyên nhân) → là phát hiện.
-- Trước khi ghi, tìm lời giải ở nơi khác (`grep` tên thực thể trong `story/`, trừ `reviews/`, `visualization/`). Lời giải giải
-  được trọn chỗ vấp nhưng nằm ngoài chương → hạ một mức và nói rõ.
-- "Dấu hiệu cần soi" là đầu mối của máy: mỗi dòng thành phát hiện, hoặc có lời giải kèm chỗ dẫn.
-- Cùng một gốc nhìn từ nhiều quy tắc → một phát hiện, ghi đủ các mã. Không có phát hiện nào vẫn là kết quả hợp lệ.
-- `SX`: truyện không sai nhưng sắp xếp lại sẽ chặt hơn. Nêu hệ quả cụ thể, dùng chất liệu có sẵn, tối đa 5; chỉ là sở thích →
-  bỏ. `nên-làm-ngay` chỉ khi không chạm giai đoạn khác.
-
-## 4. Mức độ và điều kiện đạt
-Hỏi lần lượt, dừng ở câu đầu tiên đúng, và ghi câu trả lời vào báo cáo:
-1. Sự kiện **không thể** xảy ra như đã kể? → **NGHIÊM TRỌNG**. *Ví dụ: người đã chết ra tay; thần khí ở nơi khác.*
-2. Để nguyên thì một sự kiện về sau **mất nguyên nhân**, hoặc chỉ đứng được vì một bên quên điều họ chắc chắn biết? →
-   **CAO**. *Ví dụ: kế bẫy chỉ thành vì cả hai phe quên một người đã lộ mặt năm trước.*
-3. Còn lại → **TRUNG BÌNH**. *Ví dụ: một tông đáng lẽ lên tiếng mà im, nhưng có lên tiếng thì diễn biến sau vẫn vậy.*
-
-Phân vân giữa hai mức → chọn mức thấp hơn, trừ khi chỉ ra được đúng sự kiện về sau bị mất nguyên nhân.
-
-- Nhãn `KẾ THỪA`: chỗ vấp nằm ở việc giai đoạn này trái với, hoặc bỏ quên, điều **giai đoạn trước** đã cho xảy ra. Quên
-  chuyện của chính giai đoạn này thì vẫn là C2c nhưng không gắn nhãn.
-- Nhãn `LUẬT <điều>`: trái một điều luật đã khóa khiến diễn biến không thể xảy ra như đã kể; thấp nhất là CAO. Lệch luật ở chi
-  tiết phụ, không đổi mạch → chỉ ghi ở Độ phủ.
-
-**Bắt buộc sửa:** NGHIÊM TRỌNG, CAO và mọi phát hiện có nhãn. TRUNG BÌNH không nhãn: nên sửa.
-Hướng sửa luôn nằm ở giai đoạn đang xét. Chỉ khi các giai đoạn trước trái nhau hoặc trái luật, không có cách sửa nào ở đây,
-mới đề xuất sửa giai đoạn trước và nói rõ lý do.
-
-### Đạt phải có lý do, lý do phải theo quy tắc
-"Không tìm thấy lỗi" không phải là đạt. Giai đoạn đạt và khóa khi đủ cả năm:
-1. Mọi mục trong danh sách phải kết luận có dòng ở §5.
-2. Mọi mã quy tắc có dòng ở §9, không mã nào `chưa đạt`.
-3. Mọi dấu hiệu cần soi đã được giải quyết.
-4. Không còn phát hiện bắt buộc sửa đang mở.
-5. Sổ bàn giao viết đủ.
-
-Lý do hợp lệ = **mã quy tắc** + **diễn biến cụ thể làm quy tắc đó thỏa** + **chỗ dẫn** mở ra là thấy đúng. C8 dẫn thêm điều luật.
-- Hợp lệ: "C2c · Liệt về báo tin Tranh theo Tể tướng (CH-04·PC7) nên Đao Môn đã biết trước khi lên núi (CH-06·PC1)."
-- Không hợp lệ: "hợp lý", "không thấy lỗi", "mạch truyện ổn", chép lại câu quy tắc, một câu dùng chung cho nhiều mã.
-- Kết quả mỗi mã ở §9: `đạt` · `lỏng → Fn` (chỉ còn mục nên sửa) · `chưa đạt → Fn` (còn mục bắt buộc sửa) · `không áp dụng`.
-- Không tìm được bằng chứng cho một mã → đó là phát hiện, chấm mức như trên. Không viết lý do cho đủ dòng.
-
-## 5. Báo cáo
-Ghi `story/reviews/stages/P<k>.md` theo [references/report-template.md](references/report-template.md), không sửa file nào
-khác. Rồi chạy `stage.mjs --save P<k>`: script đối chiếu báo cáo với danh sách, bộ quy tắc, phát hiện và chỗ dẫn, và từ
-chối nếu thiếu hoặc mâu thuẫn. Bị từ chối → xét lại mục đó thật, không điền cho qua. Script chỉ kiểm được hình thức; lý do
-có đúng với truyện không là trách nhiệm của người review.
-
-Trong chat chỉ tóm tắt: đạt hay chưa **và vì sao** (mỗi chiều C1–C8 một câu lý do kèm chỗ dẫn), các mục bắt buộc sửa (mỗi
-cái một hai câu), tên các mục nên sửa, các `SX nên-làm-ngay`, rồi §6.
-
-## 6. Hỏi người dùng và đưa sẵn lệnh
-Kết thúc bằng câu hỏi có cần sửa không, kèm lệnh chép chạy được ngay (văn bản thường, không dùng hộp thoại). Điền giai đoạn
-và ID **thật**, bỏ lệnh không có mục nào:
-
-````markdown
-**Bạn có muốn sửa không?** Chép một lệnh dưới đây, hoặc trả lời bằng lời.
-
-Sửa các mục bắt buộc (F1, F3):
 ```
-/story-stage-review P5 --fix
+lặp:  stage.mjs --next   →  làm đúng bước nó nêu, xong bước này sang bước kế tiếp của cùng giai đoạn
+      review → fix → verify ⟲ fix → save → commit   →  --next
+tới khi: XONG, hoặc gặp một trong hai lý do dừng ở "Khi nào dừng"
 ```
-Sửa tất cả:
-```
-/story-stage-review P5 --fix F1 F2 F3 SX-1
-```
-Chỉ sửa vài mục (đổi ID theo ý bạn):
-```
-/story-stage-review P5 --fix F1
-```
-Không sửa, làm tiếp:
-```
-/story-stage-review P6
-```
-````
 
-- Lệnh "làm tiếp" lấy từ dòng "Làm tiếp" của `--status`; không còn giai đoạn nào → `/story-stage-review status`.
-- Còn mục bắt buộc → nói nên sửa trước khi đi tiếp, vì giai đoạn sau dựa vào sổ bàn giao này.
-- Không có gì để sửa → không hỏi, chỉ đưa lệnh làm tiếp.
-- `CH-xx` → hỏi muốn sửa ID nào rồi sửa ngay trong phiên; đưa thêm lệnh review trọn giai đoạn.
-- `all` → hỏi một lần sau P7, mỗi giai đoạn còn mục bắt buộc một lệnh, giai đoạn sớm trước.
-- Trả lời bằng lời ("sửa hết", "trừ F8") → làm như `--fix` với các ID đó. Mục người dùng nói là chủ ý → đóng là
-  `ĐÃ CHẤP NHẬN`, ghi §7, viết lại các dòng §5, §9 trỏ tới nó, rồi `--save`.
-- Không sửa truyện trước khi người dùng trả lời, trừ khi họ đã đưa `--fix`.
+- **Không kết thúc lượt khi `--next` còn việc.** Không hỏi "có làm tiếp không", không tóm tắt rồi chờ. Hết một giai đoạn chỉ báo
+  một hai câu (sửa mấy lỗi, điều gì nay là chuẩn) rồi làm tiếp ngay.
+- Phiên có thể bị rút gọn hoặc ngắt giữa chừng. Đừng tin trí nhớ về giai đoạn trước: lấy lại từ `--next`, báo cáo, `git diff`.
+- Làm tuần tự, không chạy nhiều giai đoạn song song: giai đoạn sau dựa vào kết quả của giai đoạn trước.
 
-## --fix
-Không kèm ID → các mục bắt buộc sửa. Kèm ID → đúng các ID đó, kể cả mục nên sửa và `SX` của một giai đoạn đã khóa. Sửa theo
-báo cáo đã có, **không review lại**; chưa có báo cáo → review trước. Mục nào truyện đã đổi thì mở lại chỗ dẫn, không còn
-đúng thì bỏ qua và nói rõ.
+### 1. review – đọc trọn, review, ghi báo cáo
+1. `stage.mjs <GĐ>`: bối cảnh, nguồn, dấu hiệu cần soi, hàng đợi, danh sách phải kết luận.
+2. **Đọc trọn mọi nguồn**, từ dòng đầu tới dòng cuối; file dài thì đọc nhiều lần. Không review từ kết quả `grep`.
+   - P: thêm §6 (sổ bàn giao) của báo cáo giai đoạn P trước, và phần truyện trong hồ sơ của ai có hành động ở giai đoạn này.
+   - Tài liệu: thêm các luật liên quan và phần đặc tả cùng chủ đề trong `van-hon-van-dao-worldbuilder.md`.
+3. Đọc §7 của các báo cáo đã có: điều đã quyết trong vòng này là chuẩn.
+4. Đi qua từng mục:
+   - P: theo thứ tự thời gian, mang theo sổ trạng thái. Mỗi bước hỏi: vì sao xảy ra **lúc này**; mỗi người, vật, nơi tới từ
+     đâu; ai đáng lẽ phải phản ứng mà không thấy; bước sau có dùng đúng trạng thái vừa đổi không.
+   - Tài liệu: tính lại mọi con số tính lại được; thử đóng vai người chơi muốn lách; thử đóng vai lập trình viên chỉ có tài liệu
+     này; mỗi dữ kiện `grep` nơi khác để đối chiếu.
+5. Trước khi ghi, đi lại danh sách phải kết luận một lượt, mỗi mục hỏi đủ các mã quy tắc. Mỗi dấu hiệu cần soi thành phát hiện
+   hoặc có lời giải kèm chỗ dẫn.
+6. Ghi báo cáo theo mẫu, chạy `--check <GĐ>`.
 
-Trước khi sửa, `git status --short story`: có file đã đổi mà không nằm trong "Nhật ký sửa" của báo cáo nào → hỏi trước.
+Lỗi mà chỗ sửa đúng nằm ở giai đoạn khác → `--queue <GĐ> <mức> "<việc>" "<file:dòng>" <GĐ hiện tại>`, không tự sửa ở đây.
+Chỗ đúng để sửa là file **nguồn gốc** của dữ kiện (`story/README.md` §1).
 
-1. Phương án đổi số phận nhân vật, kết cục sự kiện, hoặc chạm giai đoạn khác → trình hai phương án, hỏi trước.
-2. Trái với một dòng trong "Nhật ký sửa", hoặc chỗ này đã sửa một lần → dừng ở mục đó, trình hai phía cho người dùng chọn, ghi
-   quyết định. Không tự sửa đi sửa lại.
-3. Sửa theo **diễn biến**, không theo câu: chốt chuyện gì đã xảy ra, rồi cập nhật chương → `world/timeline.md` →
-   `main-story/story-timeline.md` → hồ sơ liên quan, `grep` theo ý để không sót bản kể cũ.
-   - Không động tới giai đoạn **khác** đã khóa. Hồ sơ dùng chung: chỉ đổi dòng thuộc thời gian của giai đoạn này.
-   - Địa danh, vật, người, bí mật **mới đưa vào** câu sửa: `grep` trên mọi giai đoạn sau, để không làm lộ sớm hoặc trái
-     điều sẽ xảy ra.
-   - Không sửa tay file do build-map sinh ra: `visualization/`, và `character-relationships.md`, `event-connections.md`,
-     `weapon-ownership.md` trong `relationships/`.
-4. Kiểm **một lượt**: các mục ở `stage.mjs --changed P<k>` cùng mục liền trước, liền sau. Mục đã hết chưa, chỗ sửa có gây
-   vấp mới không; có thì sửa nốt ngay. Không tìm thêm lỗi ở phần không sửa.
-5. `node story/tools/build-map.mjs` rồi `node story/tools/build-map.mjs --check --all`; báo kết quả thật.
-6. Thêm một dòng vào `story/CHANGELOG.md`. Cập nhật báo cáo: đóng mục `ĐÃ SỬA <ngày>`, `blocking`, `verdict`, "Nhật ký sửa",
-   sổ bàn giao, và viết lại các dòng §5, §9 liên quan bằng lý do **mới** dẫn chỗ vừa sửa. `--save P<k>`; script in chỗ dẫn
-   nào bị lệch dòng thì sửa số dòng rồi `--save` lại.
-7. `--status`: giai đoạn đang khóa trước đó phải **vẫn khóa**. Giai đoạn trước mở ra → lần sửa này đã chạm vào nó: hoàn lại phần
-   chạm, tìm cách sửa ở giai đoạn này; không có cách nào → hỏi. Giai đoạn sau báo "sổ bàn giao đã đổi" là đúng: nói cho người dùng.
+### 2. fix – sửa hết
+Sửa **mọi** phát hiện đang mở, kể cả TRUNG BÌNH, và các SX đáng làm (tối đa 5, chỉ dùng chất liệu có sẵn).
+1. Với mỗi phát hiện, nghĩ ít nhất hai cách sửa, chọn cách theo thứ tự ưu tiên: không chạm việc cấm → đúng luật và đặc tả → ít
+   nơi phải đổi theo → làm rõ bản sắc hơn. Cách tốt nhất là sửa một luật đã khóa thì cứ sửa luật.
+2. `--edit <GĐ> <file>…` **trước khi** đụng vào file. Script từ chối công cụ, file sinh tự động và file ngoài `story/`.
+3. Sửa theo **nội dung**, không theo câu: chốt điều gì nay là đúng, sửa ở nguồn gốc, rồi `grep` theo ý để đổi mọi nơi nhắc tới.
+   - P: chương → `world/timeline.md` → `main-story/story-timeline.md` → hồ sơ liên quan.
+   - Luật, số liệu: file nguồn → `node story/tools/balance-sim.mjs --write` nếu đụng số binh khí → mọi ví dụ và bảng dùng số đó.
+   - Nơi phải đổi theo chỉ là đồng bộ thì sửa luôn, kể cả ở giai đoạn đã khóa: script tự mở lại phần đó. Cần phán đoán riêng thì
+     đưa vào hàng đợi.
+   - Người, nơi, vật, bí mật mới đưa vào: `grep` mọi giai đoạn sau để không lộ sớm hay trái điều sắp xảy ra.
+   - "Vấn đề mở" và số "sẽ cân sau": chốt một giá trị dùng ngay, kèm khoảng cho phép và dấu hiệu để chỉnh.
+4. Ghi vào §7 cho từng phát hiện: `Chọn:`, `Bỏ:`, `Vì sao:`. Đóng `ĐÃ SỬA <ngày>`, viết lại các dòng §5, §6, §9 liên quan. Thêm
+   một dòng vào `story/CHANGELOG.md`; đổi luật đã khóa thì nói rõ luật cũ và luật mới. Việc từ hàng đợi thì ghi `xong` ở `queue.md`.
+5. `node story/tools/build-map.mjs`, rồi `--check --all`: phải 0 lỗi, 0 cảnh báo.
+6. Đọc lại đúng những chỗ vừa sửa cùng đoạn liền trước, liền sau.
 
-Chỉ sửa một lượt rồi dừng. Kết thúc bằng: mục đã sửa, mục còn lại, đã khóa chưa, và các lệnh chép sẵn: lưu lại bằng git
-(`git add story` rồi `git commit -m "story: sửa P<k> F1, F3"`; không tự commit khi người dùng chưa yêu cầu),
-`/story-stage-review P<k> --fix <ID còn lại>` nếu còn, và lệnh "Làm tiếp". Không đề nghị review lại giai đoạn vừa khóa.
+### 3. verify – kiểm lại bằng subagent
+1. `--verify <GĐ>` in lời giao. Đưa **nguyên văn phần dưới vạch** cho một subagent **mới**, loại không có công cụ sửa file
+   (`Plan` hoặc `Explore`), `run_in_background: false`. Không thêm nhận xét, không nói đã tìm thấy hay đã sửa gì, không nói đây là lượt mấy;
+   không dùng `fork` hay gọi tiếp subagent cũ, vì chúng đã biết.
+2. Trong lúc nó đọc, không sửa `story/`; sửa thì lượt đó bị hủy.
+3. Mở từng chỗ nó dẫn. Báo động giả chỉ được bỏ khi chỉ ra được chỗ dẫn cho thấy nó sai. Nộp kết quả nguyên văn:
+   `--verdict <GĐ> <file|-> [--bo <số>,…] [--chuyen <số>:<GĐ>,…]`, rồi thêm dòng vào §11 với lý do bỏ hay chuyển từng cái.
+   `--chuyen` đưa lỗi có chỗ sửa đúng ở giai đoạn khác vào hàng đợi.
+4. Còn lỗi được nhận → thêm vào §3, quay lại **fix**, rồi `--verify` với subagent mới. Lặp tới khi sạch.
+5. **Từ lượt 4** của một giai đoạn trong vòng, chỉ lỗi NGHIÊM TRỌNG và CAO mới được nhận; lỗi TRUNG BÌNH ghi vào "Ghi nhận
+   thêm". Các lượt kiểm phần đổi về sau cũng tính tiếp số này. Không hạ mức một lỗi để được sạch.
+
+Không gọi được subagent → đó là lỗi công cụ: dừng và báo. Không tự kiểm thay.
+
+### 4. save và commit
+`--save <GĐ>` chỉ khóa khi báo cáo đủ, mọi phát hiện đã đóng, hàng đợi của giai đoạn trống, lượt kiểm lại cuối sạch **trên đúng
+nội dung hiện tại**, và các công cụ của `story/` đều đạt. X1 còn đòi mọi giai đoạn khác đã khóa và commit, không file nào bị sót.
+Sau đó `--commit <GĐ>` tạo một commit chỉ gồm file trong `story/` của giai đoạn đó, trên nhánh hiện tại. Không bao giờ push.
+Không tự chạy `git add`, `git commit` thay script.
+
+### delta, queue – giai đoạn đã khóa bị đổi
+`--next` tự đưa giai đoạn đó trở lại. **Chỉ kiểm phần đổi**: `--changed <GĐ>`, đọc các mục đó, mục liền trước, liền sau và việc
+trong hàng đợi. Sổ bàn giao giai đoạn trước đổi thì chỉ xét lại C2. Mục không đổi giữ nguyên kết luận. Viết lại dòng §5, §9 bị ảnh
+hưởng; sau đó vẫn qua verify (script tự thu hẹp phạm vi), save, commit.
+
+## Quyền hạn
+**Tự quyết:** chọn phương án, sửa luật đã khóa, thêm chi tiết, đổi số liệu, sắp xếp lại diễn biến. Luôn ghi đã chọn gì, bỏ gì, vì sao.
+
+**Không được làm**, dù để sửa lỗi nào:
+- Đổi điều người dùng đã chốt: `van-hon-van-dao-worldbuilder.md`; mục ghi "Người dùng đã xác nhận" ở `story/README.md` §7; "Đã
+  chấp nhận" ở §7 các báo cáo; lời họ nói trong phiên. (Đặc tả §15–§16 bảo chờ duyệt trước khi sửa: người dùng đã cho phép sửa
+  thẳng trong skill này.)
+- Đổi kết cục, sống chết hay phe của nhân vật. Hai file nói khác nhau về các điều này → theo chương và `main-story/story-overview.md` §8.
+- Xóa file. Bỏ hẳn nhân vật, tông môn, thần binh, cơ chế.
+- Hạ chuẩn để qua kiểm: nới tiêu chí hay dung sai, sửa `story/tools/` hoặc skill này, hạ mức lỗi, gắn cờ miễn kiểm (`anomaly`,
+  `custody`, `open`, `realm_drop_reason`…) khi truyện không có chuyện đó.
+- Push.
+
+Script chặn được một phần (xóa file, đổi `status_end`, `sect`, `died`, làm mất ID, sửa công cụ); phần còn lại tự giữ.
+
+**Tránh sửa qua sửa lại:** quyết định đã ghi trong vòng này là chuẩn cho các giai đoạn sau; lỗi mới trái với nó thì sửa bên kia.
+Chỉ lật khi giữ nó gây lỗi NGHIÊM TRỌNG hoặc CAO, và ghi rõ đã lật quyết định nào. Mỗi quyết định chỉ được lật một lần: lần sau chọn
+theo thứ tự luật nền → chương → timeline → hồ sơ, rồi giữ nguyên.
+
+## Khi nào dừng
+Chỉ hai trường hợp, ngoài việc `story/` có thay đổi lạ:
+1. **Không có cách sửa nào ngoài các việc cấm.** Gắn `CHỜ NGƯỜI DÙNG` vào phát hiện, rồi hỏi: chỗ vấp, từng cách sửa đã xét và việc
+   cấm nó chạm phải, cách bạn đề xuất. Trước khi dừng, sửa xong các phát hiện khác của giai đoạn. Người dùng cho phép một việc mà
+   script chặn → `--allow <mục> "<lời họ>"`. Họ nói đó là chủ ý → `ĐÃ CHẤP NHẬN`, ghi §7.
+2. **Công cụ lỗi**: script, `story/tools/`, git hoặc subagent không chạy được, sau khi đã thử lại một lần. Báo nguyên văn lỗi.
+
+Khó chọn, nhiều việc, đổi luật lớn, đã chạy lâu: đều **không** phải lý do dừng.
+
+## Báo cáo cuối
+Khi `--next` báo XONG: chạy `--status` lần cuối, rồi tóm tắt: mỗi giai đoạn sửa bao nhiêu lỗi và mấy lượt kiểm lại; các quyết định
+lớn (nhất là luật đã đổi) kèm phương án đã bỏ; điều trong "Ghi nhận thêm" đáng để ý; các commit đã tạo; nhắc là chưa push.

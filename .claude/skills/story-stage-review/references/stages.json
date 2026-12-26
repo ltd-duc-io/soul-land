@@ -1,40 +1,170 @@
 {
-  "_note": "Giai đoạn review cốt truyện, theo thứ tự thời gian. from/to: năm HL (số) hoặc \"YYYY.MM\". read: nguồn diễn biến phải đọc trọn, dạng \"file\", \"thư-mục/\" hoặc \"file#Đầu đề bắt đầu bằng\" (tính từ story/).",
+  "_note": "Các giai đoạn, theo thứ tự chạy. read: nguồn phải đọc trọn, dạng \"file\", \"thư-mục/\" hoặc \"file#Đầu đề bắt đầu bằng\" (tính từ story/). commit: phần tên trong commit message. Giai đoạn cốt truyện (không có kind) dùng bộ quy tắc C; from/to là năm HL (số) hoặc \"YYYY.MM\". Giai đoạn tài liệu (kind: doc) dùng bộ D; checks: mục kiểm xuyên suốt, phải kết luận ngoài các mục của nguồn.",
   "stages": [
     {
-      "id": "P1", "name": "Cổ sử – Khai Thiên → các tông lập phái", "from": -40000, "to": 999,
+      "id": "L1",
+      "kind": "doc",
+      "name": "Luật nền – vũ trụ quan, cảnh giới, võ hồn, hồn hoàn, hồn kỹ, công pháp",
+      "commit": "L1 luật nền",
+      "role": "Nền mà mọi tài liệu khác phải theo. Sai ở đây thì sai khắp nơi, nên chạy trước.",
+      "read": [
+        "world/world-rules.md",
+        "world/world-overview.md",
+        "systems/cultivation-realms.md",
+        "systems/martial-souls.md",
+        "systems/soul-rings.md",
+        "systems/soul-skills.md",
+        "systems/cultivation-techniques.md"
+      ]
+    },
+    {
+      "id": "L2",
+      "kind": "doc",
+      "name": "Cân bằng, chiến đấu – ngân sách, binh khí, thần binh, pháp bảo",
+      "commit": "L2 cân bằng, chiến đấu",
+      "role": "Số liệu và công thức chiến đấu: tính lại được, không có lựa chọn trội tuyệt đối.",
+      "read": ["systems/power-balance.md", "systems/weapons.md", "systems/divine-weapons.md", "systems/artifacts.md"]
+    },
+    {
+      "id": "P1",
+      "name": "Cổ sử – Khai Thiên → các tông lập phái",
+      "from": -40000,
+      "to": 999,
       "role": "Gieo gốc rễ: Nguyên Linh, phong ấn, Hội Thề, 12 Nguyên Cốt, tông môn đầu tiên. Mọi thứ về sau phải truy được về đây.",
-      "read": ["world/world-history.md#Thời kỳ I –", "world/world-history.md#Thời kỳ II –", "world/world-history.md#Thời kỳ III –"]
+      "read": ["world/world-history.md#Thời kỳ I –", "world/world-history.md#Thời kỳ II –", "world/world-history.md#Thời kỳ III –"],
+      "commit": "P1 cổ sử"
     },
     {
-      "id": "P2", "name": "Loạn kỷ – Hồn Triều 1000 → Băng Kiếp 1720", "from": 1000, "to": 1859,
+      "id": "P2",
+      "name": "Loạn kỷ – Hồn Triều 1000 → Băng Kiếp 1720",
+      "from": 1000,
+      "to": 1859,
       "role": "Đổ vỡ và viết lại lịch sử: Kiếp Hoàn Nguyên, Cấm Ước, các thế lực mới ra đời, mối thù Huyết Sa. Tạo ra các lời nói dối mà chính truyện sẽ lật lại.",
-      "read": ["world/world-history.md#Thời kỳ IV –"]
+      "read": ["world/world-history.md#Thời kỳ IV –"],
+      "commit": "P2 loạn kỷ"
     },
     {
-      "id": "P3", "name": "Tiền truyện – 1860 → trước CH-01", "from": 1860, "to": "1998.02",
+      "id": "P3",
+      "name": "Tiền truyện – 1860 → trước CH-01",
+      "from": 1860,
+      "to": "1998.02",
       "role": "Đặt quân cờ: đưa mọi nhân vật, tông môn, thần khí vào đúng vị trí xuất phát của CH-01, mỗi người có lý do ở đó.",
-      "read": ["world/world-history.md#Thời kỳ V –", "main-story/story-overview.md#1. Bối cảnh", "main-story/story-overview.md#3. Nguyên nhân xung đột"]
+      "read": ["world/world-history.md#Thời kỳ V –", "main-story/story-overview.md#1. Bối cảnh", "main-story/story-overview.md#3. Nguyên nhân xung đột"],
+      "commit": "P3 tiền truyện"
     },
     {
-      "id": "P4", "name": "Chính truyện I – HL 1998 (CH-01 → CH-04)", "from": "1998.03", "to": "1998.12",
+      "id": "P4",
+      "name": "Chính truyện I – HL 1998 (CH-01 → CH-04)",
+      "from": "1998.03",
+      "to": "1998.12",
       "role": "Khởi đầu và tập hợp: bốn tuyến riêng gặp nhau, Hồn Triều tiền triệu, triều đình đổi chủ.",
-      "read": ["main-story/chapter-01.md", "main-story/chapter-02.md", "main-story/chapter-03.md", "main-story/chapter-04.md", "main-story/story-timeline.md#HL 1998"]
+      "read": [
+        "main-story/chapter-01.md",
+        "main-story/chapter-02.md",
+        "main-story/chapter-03.md",
+        "main-story/chapter-04.md",
+        "main-story/story-timeline.md#HL 1998"
+      ],
+      "commit": "P4 chính truyện HL 1998"
     },
     {
-      "id": "P5", "name": "Chính truyện II – HL 1999 (CH-05 → CH-07)", "from": "1999.01", "to": "1999.12",
+      "id": "P5",
+      "name": "Chính truyện II – HL 1999 (CH-05 → CH-07)",
+      "from": "1999.01",
+      "to": "1999.12",
       "role": "Leo thang: liên minh hình thành từng cặp trong khi phe Giáo giành thắng lợi thật.",
-      "read": ["main-story/chapter-05.md", "main-story/chapter-06.md", "main-story/chapter-07.md", "main-story/story-timeline.md#HL 1999"]
+      "read": ["main-story/chapter-05.md", "main-story/chapter-06.md", "main-story/chapter-07.md", "main-story/story-timeline.md#HL 1999"],
+      "commit": "P5 chính truyện HL 1999"
     },
     {
-      "id": "P6", "name": "Chính truyện III – HL 2000 → 2001.06 (CH-08 → CH-10)", "from": "2000.01", "to": "2001.06",
+      "id": "P6",
+      "name": "Chính truyện III – HL 2000 → 2001.06 (CH-08 → CH-10)",
+      "from": "2000.01",
+      "to": "2001.06",
       "role": "Hội tụ và kết: mọi tuyến, thần khí và bí mật đã gieo phải tới đích.",
-      "read": ["main-story/chapter-08.md", "main-story/chapter-09.md", "main-story/chapter-10.md", "main-story/story-timeline.md#HL 2000", "main-story/story-timeline.md#HL 2001", "main-story/story-overview.md#8. Cao trào"]
+      "read": [
+        "main-story/chapter-08.md",
+        "main-story/chapter-09.md",
+        "main-story/chapter-10.md",
+        "main-story/story-timeline.md#HL 2000",
+        "main-story/story-timeline.md#HL 2001",
+        "main-story/story-overview.md#8. Cao trào"
+      ],
+      "commit": "P6 chính truyện HL 2000–2001"
     },
     {
-      "id": "P7", "name": "Tân Ước Kỷ – thế giới mở (HL 2001.07 →)", "from": "2001.07", "to": 99999,
-      "role": "Dư chấn: thế giới vận hành theo kết cục CH-10; mầm truyện mới mọc từ hệ quả cũ. Chỉ xét phần truyện, không xét số liệu gameplay.",
-      "read": ["world/world-history.md#Thời kỳ VI –", "side-stories/", "relationships/faction-relationships.md"]
+      "id": "P7",
+      "name": "Tân Ước Kỷ – thế giới mở (HL 2001.07 →)",
+      "from": "2001.07",
+      "to": 99999,
+      "role": "Dư chấn: thế giới vận hành theo kết cục CH-10; mầm truyện mới mọc từ hệ quả cũ. Chỉ xét phần truyện; số liệu gameplay của các WE thuộc G1.",
+      "read": ["world/world-history.md#Thời kỳ VI –", "side-stories/", "relationships/faction-relationships.md"],
+      "commit": "P7 Tân Ước Kỷ HL 2001 →"
+    },
+    {
+      "id": "T1",
+      "kind": "doc",
+      "name": "Thế lực – tông môn, hoàng triều, lãnh địa, quan hệ",
+      "commit": "T1 thế lực",
+      "role": "Mỗi thế lực có bản sắc, lợi ích, cơ chế riêng; đứng đúng chỗ trong cốt truyện và trên bản đồ.",
+      "read": ["factions/", "relationships/faction-relationships.md", "world/world-map.md"]
+    },
+    {
+      "id": "T2",
+      "kind": "doc",
+      "name": "Thần binh – 12 Nguyên Cốt",
+      "commit": "T2 thần binh",
+      "role": "Mỗi cốt có lịch sử, cách dùng, cái giá riêng; chỉ số đúng ngân sách, chuỗi chủ đúng truyện.",
+      "read": ["weapons/divine/", "relationships/weapon-holders-canon.md"]
+    },
+    {
+      "id": "N1",
+      "kind": "doc",
+      "name": "Nhân vật 1 – nhân vật chính, đồng hành",
+      "commit": "N1 nhân vật chính, đồng hành",
+      "role": "Người chơi điều khiển hoặc đi cùng họ suốt truyện.",
+      "read": ["characters/protagonists/", "characters/supporting/"]
+    },
+    {
+      "id": "N2",
+      "kind": "doc",
+      "name": "Nhân vật 2 – phản diện, tông chủ, thủ lĩnh",
+      "commit": "N2 phản diện, thủ lĩnh",
+      "role": "Người tạo ra và giữ các xung đột lớn.",
+      "read": ["characters/antagonists/", "characters/leaders/"]
+    },
+    {
+      "id": "N3",
+      "kind": "doc",
+      "name": "Nhân vật 3 – trưởng lão, đệ tử, NPC, lịch sử, thần cấp",
+      "commit": "N3 các nhân vật còn lại",
+      "role": "Người làm thế giới đầy đặn; mỗi người vẫn phải có việc của mình.",
+      "read": ["characters/elders/", "characters/disciples/", "characters/npcs/", "characters/historical/", "characters/divine/"]
+    },
+    {
+      "id": "G1",
+      "kind": "doc",
+      "name": "Cơ chế người chơi – chuyển nhân vật, chuyển tông, lập tông, đệ tử, thời gian, sự kiện động",
+      "commit": "G1 cơ chế người chơi",
+      "role": "Đủ để lập trình được và không lách được, kể cả khi ghép nhiều cơ chế.",
+      "read": ["player-progression/", "side-stories/world-events/"]
+    },
+    {
+      "id": "X1",
+      "kind": "doc",
+      "name": "Tổng kết – mục lục, sổ ID, tổng quan, mạch xuyên suốt",
+      "commit": "X1 tổng kết",
+      "role": "Kiểm các tài liệu tổng hợp và những mạch chạy qua nhiều giai đoạn. Chỉ khóa được khi mọi giai đoạn khác đã khóa.",
+      "read": ["README.md", "registry.md", "world/timeline.md", "main-story/story-overview.md", "main-story/story-timeline.md", "side-stories/README.md"],
+      "checks": [
+        {"id": "X-NHÂN-VẬT", "name": "Tuyến từng nhân vật chính và phản diện liền mạch từ P3 tới P7, khớp hồ sơ N1–N3"},
+        {"id": "X-THẾ-LỰC", "name": "Vị thế, quan hệ từng thế lực liền mạch từ P1 tới P7, khớp T1"},
+        {"id": "X-THẦN-KHÍ", "name": "Chuỗi người giữ và năng lực của từng cốt khớp giữa cốt truyện, T2 và L2"},
+        {"id": "X-BÍ-MẬT", "name": "Mỗi bí mật S… gieo, lộ đúng thứ tự; hồ sơ không làm lộ trái chương"},
+        {"id": "X-SỐ-LIỆU", "name": "Số liệu ở G1, T1, N1–N3 khớp luật và công thức ở L1, L2"},
+        {"id": "X-QUYẾT-ĐỊNH", "name": "Các quyết định ở §7 của mọi báo cáo trong vòng không đá nhau và đều đã vào tài liệu"},
+        {"id": "X-ĐẶC-TẢ", "name": "Đủ 15 nguyên tắc ở §12 và các kết quả ở §17 của van-hon-van-dao-worldbuilder.md"}
+      ]
     }
   ]
 }

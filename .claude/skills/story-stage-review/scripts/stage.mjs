@@ -1,26 +1,38 @@
 #!/usr/bin/env node
-// Dựng bối cảnh một giai đoạn từ dữ liệu có cấu trúc (frontmatter) của story/: trạng thái đầu vào, trình tự
-// sự kiện, ai/thế lực/thần khí/địa điểm nào ra vào sân khấu, bí mật, và các dấu hiệu đáng soi.
-// Kết quả chỉ chỉ chỗ cần xem; phán đoán cốt truyện là việc của người review.
+// Điều phối vòng review story/: biết giai đoạn nào còn phải làm gì, dựng bối cảnh cho người review, kiểm báo cáo,
+// và chỉ cho khóa khi đủ điều kiện. Phán đoán nội dung là việc của người review.
 //
-// Chạy từ thư mục gốc dự án:
-//   node stage.mjs <P4 | CH-05 | EVT-120>   # bối cảnh giai đoạn chứa mục đó
-//   node stage.mjs --status                 # giai đoạn nào đã khóa, giai đoạn nào còn phải làm
-//   node stage.mjs --save P4                # kiểm báo cáo P4 rồi chụp lại nội dung; từ chối nếu báo cáo thiếu lý do, bằng chứng
-//   node stage.mjs --changed P4             # mục nào đã đổi kể từ lần --save gần nhất
+// Chạy từ thư mục gốc dự án. <GĐ> = L1, L2, P1…P7, T1, T2, N1…N3, G1, X1.
+//   stage.mjs --status                      # bảng trạng thái, hàng đợi, file chưa thuộc giai đoạn nào
+//   stage.mjs --start | --restart           # mở vòng đầu | mở vòng mới, mở khóa tất cả
+//   stage.mjs --next [GĐ] [--review-only]   # việc phải làm tiếp, tính từ trạng thái trên đĩa
+//   stage.mjs <GĐ | CH-05 | EVT-120> [--blind]   # bối cảnh; --blind bỏ những gì làm lộ lỗi đã tìm thấy
+//   stage.mjs --check <GĐ>                  # kiểm hình thức báo cáo, chưa khóa
+//   stage.mjs --edit <GĐ> <file>… [--claim] # khai file sắp sửa; --claim nhận file đã sửa mà quên khai
+//   stage.mjs --queue <GĐ> <mức> <việc> <chỗ dẫn> <từ GĐ>   # ghi việc cho giai đoạn khác
+//   stage.mjs --verify <GĐ>                 # mở một lượt kiểm lại, in lời giao cho subagent
+//   stage.mjs --verdict <GĐ> <file|-> [--bo 1,3] [--chuyen 2:P5]   # nhận kết quả của subagent; bỏ báo động giả, chuyển lỗi của giai đoạn khác vào hàng đợi
+//   stage.mjs --save <GĐ>                   # khóa; từ chối nếu còn thiếu bất cứ điều kiện nào
+//   stage.mjs --commit <GĐ>                 # commit riêng giai đoạn vừa khóa, chỉ file trong story/
+//   stage.mjs --changed <GĐ>                # mục nào đã đổi kể từ lần khóa gần nhất
+//   stage.mjs --allow <mục> <lời người dùng> # chỉ khi người dùng đã cho phép một việc cấm
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { RUN, GENERATED, die, loadRun, saveRun, ensureQueue, loadQueue, addQueue, changes, foreign, listFiles, declare, guard, runTools, treeHash, commit } from './lib/round.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const STORY = path.resolve('story');
 const REPORTS = path.join(STORY, 'reviews/stages');
-const die = (m) => { throw Object.assign(new Error(m), { known: true }); };
 process.on('uncaughtException', (e) => { console.error(e.known ? e.message : e.stack); process.exit(1); });
 if (!fs.existsSync(path.join(STORY, 'world/timeline.md'))) die('Không thấy story/world/timeline.md: hãy chạy từ thư mục gốc dự án.');
 const { parseFrontmatter } = await import(pathToFileURL(path.join(STORY, 'tools/lib/frontmatter.mjs')).href);
-const { stages } = JSON.parse(fs.readFileSync(path.join(HERE, '../references/stages.json'), 'utf8'));
+// ALL: mọi giai đoạn theo thứ tự chạy; stages: riêng các giai đoạn cốt truyện, theo thứ tự thời gian.
+const ALL = JSON.parse(fs.readFileSync(path.join(HERE, '../references/stages.json'), 'utf8')).stages;
+const stages = ALL.filter((s) => s.kind !== 'doc'), IDS = ALL.map((s) => s.id);
+const LAST = ALL.at(-1); // giai đoạn tổng kết: chỉ khóa sau mọi giai đoạn khác
+const find = (x) => ALL.find((s) => s.id === String(x ?? '').toUpperCase()) ?? die(`Không có giai đoạn "${x ?? ''}". Dùng ${IDS.join(', ')}.`);
 
 // ---------- thời gian: số tháng tính từ HL 0
 const at = (y, m) => y * 12 + ((m || 1) - 1);
@@ -38,7 +50,8 @@ stages.forEach((s, i) => {
 const stageOf = (t) => stages.find((s) => t >= s.lo && t <= s.hi);
 
 // ---------- nạp dữ liệu
-const read = (f) => fs.readFileSync(path.join(STORY, f), 'utf8').replace(/\r\n/g, '\n');
+const read = (f) => (fs.existsSync(path.join(STORY, f)) ? fs.readFileSync(path.join(STORY, f), 'utf8').replace(/\r\n/g, '\n')
+  : die(`Thiếu story/${f}. File bị xóa hay đổi tên thì lấy lại từ git; không được xóa file trong vòng.`));
 const walk = (d) => fs.readdirSync(path.join(STORY, d), { withFileTypes: true })
   .flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : e.name.endsWith('.md') ? [`${d}/${e.name}`] : []));
 const ent = {};
@@ -83,7 +96,23 @@ const evHash = (e) => hash(JSON.stringify([e.year, e.month, e.location, e.tide, 
   (e.effects || []).filter((x) => byId[x] && stageOf(byId[x].t) === stageOf(e.t))]));
 const META = /^(characters|factions|locations|events|prev|next|summary|title|name|id|type|number):.*$/gm;
 const clean = (h) => h.replace(/^#+ /, '').replace(/\(\[.*$/, '').trim();
+// File tài liệu: tách theo đầu đề, bỏ qua dòng # nằm trong khối dữ liệu đầu file và khối mã.
+function docSections(file) {
+  const lines = read(file).split('\n'), out = [];
+  let h2 = null, head = '(đầu file)', buf = [], fence = false, fm = lines[0] === '---';
+  const flush = () => { if (buf.join('').trim()) out.push({ file, h2, head, text: buf.join('\n'), hash: hash(buf.join('\n')) }); buf = []; };
+  lines.forEach((l, i) => {
+    if (fm) { if (i && l === '---') fm = false; } else if (/^(```|~~~)/.test(l)) fence = !fence;
+    else if (!fence && /^#{2,3} /.test(l)) { flush(); head = clean(l); if (/^## /.test(l)) h2 = head; }
+    buf.push(l);
+  });
+  flush();
+  return out;
+}
+const docFiles = (s) => [...new Set(sources(s).map((x) => x.ref))];
+const ENTITY = new Set(['character', 'sect', 'faction', 'weapon', 'world-event']);
 function sections(s) {
+  if (s.kind === 'doc') return docFiles(s).flatMap(docSections);
   const out = [];
   for (const { ref, text } of sources(s)) {
     const file = ref.replace(/:\d+-\d+$/, '');
@@ -101,7 +130,22 @@ function sections(s) {
   return out;
 }
 // Những gì báo cáo phải kết luận từng mục: phân cảnh, sự kiện thế giới động, sự kiện – kèm dấu vết nội dung.
+// Giai đoạn tài liệu: mỗi file thực thể một mục, mỗi đầu đề ## của file luật một mục, cộng các mục kiểm xuyên suốt.
+function docChecklist(s) {
+  const items = [];
+  for (const f of docFiles(s)) {
+    const secs = docSections(f), d = parseFrontmatter(read(f))?.data, join = (xs) => hash(xs.map((x) => x.hash).join());
+    if (ENTITY.has(d?.type)) { items.push({ id: d.id, name: d.name, hash: join(secs) }); continue; }
+    const base = f.replace(/\.md$/, '');
+    if (!secs.some((x) => x.h2)) { items.push({ id: base, name: 'cả file', hash: join(secs) }); continue; }
+    if (d) items.push({ id: `${base}§dữ-liệu`, name: 'khối dữ liệu đầu file', hash: join(secs.filter((x) => !x.h2)) });
+    for (const h2 of new Set(secs.map((x) => x.h2).filter(Boolean)))
+      items.push({ id: `${base}§${h2.match(/^(\d+)\./)?.[1] ?? h2}`, name: h2, hash: join(secs.filter((x) => x.h2 === h2)) });
+  }
+  return [...items, ...(s.checks ?? []).map((c) => ({ ...c, hash: '' }))];
+}
 function checklist(s) {
+  if (s.kind === 'doc') return docChecklist(s);
   const items = [], secs = sections(s), join = (xs) => hash(xs.map((x) => x.hash).join());
   for (const x of secs) {
     const ch = x.file.match(/chapter-(\d+)\.md/)?.[1], m = x.head.match(/^(?:Phân cảnh (\d+)|Mở đầu ([A-Z])) – (.*)$/);
@@ -117,9 +161,12 @@ function checklist(s) {
 }
 
 // ---------- báo cáo
-// Bộ mã quy tắc lấy thẳng từ SKILL.md để không có hai nguồn; dấu "(KAD)" = được phép ghi "không áp dụng".
-const RULES = [...fs.readFileSync(path.join(HERE, '../SKILL.md'), 'utf8').matchAll(/^- \*\*(C\d[a-z])\*\*( \(KAD\))?/gm)].map((m) => ({ id: m[1], na: !!m[2] }));
+// Bộ mã quy tắc lấy thẳng từ rules.md để không có hai nguồn; dấu "(KAD)" = được phép ghi "không áp dụng".
+const RULE_FILE = '.claude/skills/story-stage-review/references/rules.md';
+const ALL_RULES = [...fs.readFileSync(path.join(HERE, '../references/rules.md'), 'utf8').matchAll(/^- \*\*([CD]\d[a-z])\*\*( \(KAD\))?/gm)].map((m) => ({ id: m[1], na: !!m[2] }));
+const rulesOf = (s) => ALL_RULES.filter((r) => r.id[0] === (s.kind === 'doc' ? 'D' : 'C'));
 const REQUIRED = { 1: 'Độ phủ', 2: 'Mạch giai đoạn', 3: 'Phát hiện', 5: 'Bối cảnh theo thời gian', 6: 'Sổ bàn giao', 7: 'Quyết định', 9: 'Đối chiếu quy tắc', 10: 'Kết luận' };
+const titleOf = (s, n) => (s.kind === 'doc' && { 2: 'Tóm tắt tài liệu', 5: 'Kết luận từng mục', 6: 'Dữ kiện chuẩn' }[n]) || REQUIRED[n];
 const part = (text, n) => text.replace(/\r\n/g, '\n').match(new RegExp(`^## ${n}\\. [^\\n]*\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))`, 'm'))?.[1] ?? '';
 const reportFile = (s) => path.join(REPORTS, `${s.id}.md`);
 const snapFile = (s) => path.join(REPORTS, `${s.id}.json`);
@@ -130,8 +177,8 @@ function report(s) {
   const findings = [...part(text, 3).matchAll(/^### (F\d+) · (.*)$/gm)].map((m) => {
     const segs = m[2].replace(/[*`[\]]/g, '').split(' · '), head = segs.slice(0, -1).join(' · ');
     const level = segs[0].trim(), tagged = /KẾ THỪA|LUẬT/.test(head);
-    return { id: m[1], level, codes: head.match(/C\d[a-z]/g) || [], law: /LUẬT/.test(head),
-      open: !/ĐÃ (SỬA|CHẤP NHẬN)/.test(head), must: tagged || /^(NGHIÊM TRỌNG|CAO)$/.test(level) };
+    return { id: m[1], level, codes: head.match(/\b[CD]\d[a-z]\b/g) || [], law: /LUẬT/.test(head),
+      open: !/ĐÃ (SỬA|CHẤP NHẬN)/.test(head), fixed: /ĐÃ SỬA/.test(head), accepted: /ĐÃ CHẤP NHẬN/.test(head), waiting: /CHỜ NGƯỜI DÙNG/.test(head), must: tagged || /^(NGHIÊM TRỌNG|CAO)$/.test(level) };
   });
   return { ...(parseFrontmatter(text)?.data ?? {}), text, findings };
 }
@@ -153,7 +200,7 @@ const linesOf = (f) => fs.readFileSync(f, 'utf8').split(/\r?\n/);
 
 // Lý do phải nói về thứ cụ thể: có tên riêng, mã thần khí, mốc năm; không có thì phải kể đủ dài sau khi bỏ lời chung chung.
 const NAMES = new Set(Object.values(ent).filter((e) => e.type !== 'chapter').flatMap((e) => String(e.name).split(/[\s–-]+/)).filter((w) => /^\p{Lu}\p{L}+$/u.test(w)));
-const plain = (x) => x.replace(/C\d[a-z]|\S*\.md(:[\d-]+)?|(CH|EVT|WE)-\d+(·\w+)?|[()[\],;:·]/g, ' ').replace(/\s+/g, ' ').trim();
+const plain = (x) => x.replace(/\b[CD]\d[a-z]\b|\S*\.md(:[\d-]+)?|(CH|EVT|WE)-\d+(·\w+)?|[()[\],;:·]/g, ' ').replace(/\s+/g, ' ').trim();
 const FILLER = /mọi thứ|đoạn này|phân cảnh này|mạch truyện|(rất |đều |khá )?(hợp lý|hợp lệ|ổn thỏa|ổn|chặt chẽ|logic)|đã kiểm( tra)?|đúng quy tắc|không (thấy|có|phát hiện)( ra)? (lỗi|vấn đề|bất thường)( nào| gì)?/gi;
 const vague = (x) => {
   const p = plain(x).replace(FILLER, ' ').replace(/\s+/g, ' ').trim();
@@ -161,17 +208,28 @@ const vague = (x) => {
   return p.length < (concrete ? 12 : 60);
 };
 
-// Báo cáo chỉ được lưu khi mọi kết luận có lý do theo quy tắc và khớp với nhau. Trả về danh sách chỗ sai.
+// Mục "**Tên** – …" của §7, kể cả các dòng gạch đầu dòng bên dưới nó.
+const decision = (r, label) => part(r.text, 7).match(new RegExp(`\\*\\*${label}\\*\\*([\\s\\S]*?)(?=^\\*\\*(?:Đã chấp nhận|Nhật ký sửa|Ghi nhận thêm)|(?![\\s\\S]))`, 'm'))?.[1] ?? '';
+const passesOf = (s) => run?.passes[s.id] ?? [];
+
+// Báo cáo phải có lý do theo quy tắc cho mọi kết luận và khớp với nhau. Trả về danh sách chỗ sai.
 function audit(s, r, old) {
-  const errs = [], F = Object.fromEntries(r.findings.map((f) => [f.id, f])), items = checklist(s);
-  for (const [n, t] of Object.entries(REQUIRED)) if (!part(r.text, n).trim()) errs.push(`thiếu hoặc trống mục "## ${n}. ${t}"`);
+  const errs = [], F = Object.fromEntries(r.findings.map((f) => [f.id, f])), items = checklist(s), RULES = rulesOf(s), doc = s.kind === 'doc';
+  for (const n of Object.keys(REQUIRED)) if (!part(r.text, n).trim()) errs.push(`thiếu hoặc trống mục "## ${n}. ${titleOf(s, n)}"`);
+  if (Object.keys(F).length !== r.findings.length) errs.push('§3: có hai phát hiện trùng ID');
+  const log = decision(r, 'Nhật ký sửa').split(/^(?=- )/m), accepted = decision(r, 'Đã chấp nhận').split(/^(?=- )/m);
+  const about = (xs, id) => xs.filter((x) => new RegExp(`^- \\W*${id}\\b`).test(x)).join('\n');
   for (const f of r.findings) {
     if (!/^(NGHIÊM TRỌNG|CAO|TRUNG BÌNH)$/.test(f.level)) errs.push(`${f.id}: mức "${f.level}" không hợp lệ`);
     if (!f.codes.length) errs.push(`${f.id}: chưa ghi mã quy tắc bị vi phạm`);
+    for (const c of f.codes) if (!RULES.some((x) => x.id === c)) errs.push(`${f.id}: mã ${c} không thuộc bộ quy tắc của ${s.id}`);
     if (f.law && f.level === 'TRUNG BÌNH') errs.push(`${f.id}: nhãn LUẬT phải từ mức CAO`);
+    const why = about(log, f.id), missing = ['Chọn:', 'Bỏ:', 'Vì sao:'].filter((k) => !why.includes(k));
+    if (f.fixed && missing.length) errs.push(`${f.id}: ĐÃ SỬA nhưng Nhật ký sửa ở §7 thiếu ${why ? missing.map((x) => `"${x}"`).join(', ') : 'dòng của nó'}`);
+    if (f.accepted && !/người dùng/i.test(about(accepted, f.id))) errs.push(`${f.id}: ĐÃ CHẤP NHẬN chỉ dùng khi người dùng nói vậy; §7 "Đã chấp nhận" phải có dòng ${f.id} dẫn lời người dùng`);
   }
   const must = r.findings.filter((f) => f.open && f.must).map((f) => f.id);
-  if (must.length !== r.blocking) errs.push(`blocking: ${r.blocking} nhưng §3 còn ${must.length} mục bắt buộc sửa đang mở${must.length ? ` (${must.join(', ')})` : ''}`);
+  if (must.length !== r.blocking) errs.push(`blocking: ${r.blocking} nhưng §3 còn ${must.length} mục NGHIÊM TRỌNG, CAO hoặc có nhãn đang mở${must.length ? ` (${must.join(', ')})` : ''}`);
   const pointed = (where, text) => {
     const ids = text.match(/\bF\d+/g) || [];
     for (const id of ids) if (!F[id]) errs.push(`${where}: trỏ tới ${id} không có ở §3`); else if (!F[id].open) errs.push(`${where}: ${id} đã đóng, viết lại kết luận kèm lý do mới`);
@@ -179,29 +237,30 @@ function audit(s, r, old) {
   };
   const rows = rowsOf(part(r.text, 5)), rules = rowsOf(part(r.text, 9)), used = {};
   const reuse = (where, why, max) => ((used[max + plain(why)] ||= { max, at: [] }).at.push(where));
+  const [good, bad] = doc ? ['đạt', 'chưa đạt'] : ['chặt', 'lỏng'];
   for (const { id, name: n, hash: hv } of items) {
     const last = rows[id]?.at(-1);
     if (last === undefined) { errs.push(`${id} ${n}: chưa có dòng kết luận ở §5`); continue; }
     if (old?.items?.[id] && old.items[id] !== hv && old.rows?.[id] === hash(rows[id].join('|'))) errs.push(`${id} ${n}: nội dung đã đổi mà dòng §5 còn nguyên – xét lại, viết lại hoặc thêm "(xét lại <ngày>)"`);
-    if (/^lỏng/i.test(last)) { if (!pointed(id, last).length) errs.push(`${id}: "lỏng" phải trỏ tới Fn`); continue; }
-    if (!/^chặt/i.test(last)) { errs.push(`${id}: kết luận phải bắt đầu bằng "chặt" hoặc "lỏng → Fn"`); continue; }
+    if (last.toLowerCase().startsWith(bad)) { if (!pointed(id, last).length) errs.push(`${id}: "${bad}" phải trỏ tới Fn`); continue; }
+    if (!last.toLowerCase().startsWith(good)) { errs.push(`${id}: kết luận phải bắt đầu bằng "${good}" hoặc "${bad} → Fn"`); continue; }
     if (!RULES.some((x) => last.includes(x.id))) errs.push(`${id}: kết luận không dẫn mã quy tắc`);
-    const why = last.replace(/^chặt/i, '');
-    if (vague(why)) errs.push(`${id}: lý do chung chung, chưa nói diễn biến cụ thể`); else reuse(id, why, 3);
+    const why = last.slice(good.length);
+    if (vague(why)) errs.push(`${id}: lý do chung chung, chưa nói điều cụ thể`); else reuse(id, why, 3);
   }
   for (const { id, na } of RULES) {
     const row = rules[id];
     if (!row || row.length < 4) { errs.push(`${id}: chưa có dòng ở §9 (Mã · Kết quả · Lý do · Chỗ dẫn)`); continue; }
     const [, result, why, cite] = row, hit = r.findings.filter((f) => f.open && f.codes.includes(id));
-    if (vague(why)) errs.push(`${id}: lý do chung chung, chưa nói diễn biến cụ thể`); else reuse(id, why, 2);
-    if (/^không áp dụng/i.test(result)) { if (!na && !(s.i === 0 && id.startsWith('C2'))) errs.push(`${id}: quy tắc này luôn áp dụng`); }
+    if (vague(why)) errs.push(`${id}: lý do chung chung, chưa nói điều cụ thể`); else reuse(id, why, 2);
+    if (/^không áp dụng/i.test(result)) { if (!na && !(s.id === 'P1' && id.startsWith('C2'))) errs.push(`${id}: quy tắc này luôn áp dụng`); }
     else if (/^(lỏng|chưa đạt)/i.test(result)) {
       const fs_ = pointed(id, result), hard = fs_.some((x) => F[x].must);
       if (!fs_.length) errs.push(`${id}: "${result}" phải trỏ tới Fn`);
-      else if (hard !== /^chưa/i.test(result)) errs.push(`${id}: ${hard ? 'còn mục bắt buộc sửa, phải ghi "chưa đạt"' : 'chỉ còn mục TRUNG BÌNH, phải ghi "lỏng"'}`);
+      else if (hard !== /^chưa/i.test(result)) errs.push(`${id}: ${hard ? 'còn mục NGHIÊM TRỌNG, CAO hoặc có nhãn, phải ghi "chưa đạt"' : 'chỉ còn mục TRUNG BÌNH, phải ghi "lỏng"'}`);
     } else if (/^đạt/i.test(result)) {
-      if (!/(CH|EVT|WE)-\d+|\.md\b/.test(cite)) errs.push(`${id}: thiếu chỗ dẫn`);
-      if (id.startsWith('C8') && !/(world-rules|systems\/|divine-weapons|cultivation-realms|soul-rings|martial-souls)/.test(cite)) errs.push(`${id}: chưa dẫn điều luật`);
+      if (!/(CH|EVT|WE|CHR|SEC|FAC)-\d+|\.md\b/.test(cite)) errs.push(`${id}: thiếu chỗ dẫn`);
+      if (/^(C8|D1)/.test(id) && !/(world-rules|systems\/|divine-weapons|cultivation-|soul-|martial-souls|power-balance|worldbuilder)/.test(cite)) errs.push(`${id}: chưa dẫn điều luật`);
       if (hit.length) errs.push(`${id}: ghi "đạt" nhưng ${hit.map((f) => f.id).join(', ')} đang vi phạm mã này`);
     } else errs.push(`${id}: kết quả "${result}" không hợp lệ`);
   }
@@ -212,19 +271,30 @@ function audit(s, r, old) {
     else if (c.b > linesOf(f).length || c.b < c.a) errs.push(`chỗ dẫn ${c.ref}: file chỉ có ${linesOf(f).length} dòng`);
   }
   for (const id of new Set(r.text.match(/\b(EVT-\d{3}|CH-\d{2})\b/g))) if (!byId[id] && !ent[id]) errs.push(`chỗ dẫn ${id}: không tồn tại`);
+  // Mỗi lượt kiểm lại đã xong phải có dòng ở §11, đúng số lỗi được nêu và được nhận.
+  const log11 = rowsOf(part(r.text, 11));
+  for (const p of passesOf(s).filter((x) => x.kept !== undefined)) {
+    const row = log11[p.n];
+    if (!row || row.length < 5) { errs.push(`§11: chưa có dòng cho lượt kiểm lại ${p.n} (Lượt · Ngày · Nêu · Nhận · Bỏ, vì sao)`); continue; }
+    if (+row[2] !== p.raw || +row[3] !== p.kept) errs.push(`§11 lượt ${p.n}: ghi nêu ${row[2]}, nhận ${row[3]} nhưng kết quả đã nộp là nêu ${p.raw}, nhận ${p.kept}`);
+    if (p.raw > p.kept && row[4].length < 30) errs.push(`§11 lượt ${p.n}: bỏ ${p.raw - p.kept} lỗi mà chưa nói vì sao`);
+  }
   return errs;
 }
 
 // ---------- trạng thái
-// Giai đoạn sau phụ thuộc giai đoạn trước qua đúng một thứ: sổ bàn giao (§6) của báo cáo trước.
-const handover = (s) => { const r = s.i ? report(stages[s.i - 1]) : null; return r ? hash(part(r.text, 6).replace(/(\.md):[\d-]+/g, '$1')) : null; };
+// Giai đoạn cốt truyện sau phụ thuộc giai đoạn trước qua đúng một thứ: sổ bàn giao (§6) của báo cáo trước.
+const prevOf = (s) => (s.kind === 'doc' ? null : stages[s.i - 1] ?? null);
+const handover = (s) => { const p = prevOf(s), r = p ? report(p) : null; return r ? hash(part(r.text, 6).replace(/(\.md):[\d-]+/g, '$1')) : null; };
+const ownOf = (s) => ({ ...(s.kind === 'doc' ? {} : Object.fromEntries(events.filter((e) => stageOf(e.t) === s).map((e) => [e.id, evHash(e)]))),
+  ...sections(s).reduce((o, x) => { const k = `${x.file} § ${x.head}`; o[k] = o[k] ? hash(o[k] + x.hash) : x.hash; return o; }, {}) });
+// Dấu vết nội dung một giai đoạn: lượt kiểm lại chỉ có giá trị với đúng nội dung nó đã đọc.
+const fingerprint = (s) => hash([...Object.values(ownOf(s)).sort(), handover(s)].join());
 function snapshot(s, r) {
   const items = checklist(s), rows = rowsOf(part(r.text, 5));
   const cites = citations(r.text).filter((c) => c.a).map((c) => [c.ref, hash(linesOf(resolveFile(c.file))[c.a - 1] ?? '')]);
   return {
-    report: hash(r.text), handover: handover(s),
-    own: { ...Object.fromEntries(events.filter((e) => stageOf(e.t) === s).map((e) => [e.id, evHash(e)])),
-      ...sections(s).reduce((o, x) => { const k = `${x.file} § ${x.head}`; o[k] = o[k] ? hash(o[k] + x.hash) : x.hash; return o; }, {}) },
+    round: run.round, report: hash(r.text), handover: handover(s), own: ownOf(s),
     items: Object.fromEntries(items.map((x) => [x.id, x.hash])),
     rows: Object.fromEntries(items.filter((x) => rows[x.id]).map((x) => [x.id, hash(rows[x.id].join('|'))])),
     cites: Object.fromEntries(cites),
@@ -240,65 +310,316 @@ function diff(old, now) {
 }
 function loadSnap(s) {
   if (!fs.existsSync(snapFile(s))) return null;
-  try { return JSON.parse(fs.readFileSync(snapFile(s), 'utf8')); } catch { return die(`${s.id}.json hỏng: xóa file này rồi --save lại`); }
-}
-function state(s) {
-  const r = report(s);
-  if (!r) return { label: 'chưa review' };
-  if (!Number.isInteger(r.blocking)) return { r, label: 'báo cáo thiếu "blocking: <số>"' };
-  const old = loadSnap(s);
-  if (!old || old.report !== hash(r.text)) return { r, label: 'báo cáo chưa --save' };
-  const own = diff(old.own, snapshot(s, r).own), up = old.handover !== handover(s);
-  const todo = [r.blocking && `chờ sửa ${r.blocking} mục bắt buộc`, own.length && `đổi ${own.length} mục`, up && 'sổ bàn giao giai đoạn trước đã đổi'].filter(Boolean);
-  const locked = !todo.length, soft = r.findings.filter((f) => f.open && !f.must).map((f) => f.id);
-  return { r, own, up, locked, label: (locked ? '**ĐÃ KHÓA**' : todo.join(' · ')) + (soft.length ? ` (còn nên sửa: ${soft.join(', ')})` : '') };
+  try { return JSON.parse(fs.readFileSync(snapFile(s), 'utf8')); } catch { return die(`${s.id}.json hỏng: lấy lại bản ở commit gần nhất`); }
 }
 
-const arg = process.argv[2];
-if (arg === '--status') {
-  console.log('| Giai đoạn | Review | Kết luận | Trạng thái |\n|---|---|---|---|');
-  let next = null, moved = null;
-  for (const s of stages) {
-    let st; try { st = state(s); } catch (e) { st = { label: `LỖI: ${e.message}` }; }
-    if (!next && !st.locked) next = s.id;
-    const wait = st.locked && moved ? ` – chờ ${moved} kiểm xong phần đổi` : '';
-    if (st.own?.length || st.up) moved ||= s.id;
-    console.log(`| ${s.id} ${s.name} | ${st.r?.date ?? '–'} | ${st.r?.verdict ?? '–'} | ${st.label}${wait} |`);
+const run = loadRun(), queue = loadQueue(IDS), openFor = (s) => queue.filter((q) => q.open && q.to === s.id);
+const STRICT = 4; // từ lượt kiểm lại này chỉ nhận NGHIÊM TRỌNG và CAO, để vòng lặp có điểm dừng
+// Bước phải làm tiếp của một giai đoạn, suy từ đĩa chứ không từ trí nhớ của phiên.
+function state(s, ch) {
+  const r = report(s), old = loadSnap(s);
+  if (!run) {
+    if (!r) return { step: 'review', label: 'chưa review' };
+    const same = old && old.report === hash(r.text) && !diff(old.own, ownOf(s)).length && old.handover === handover(s) && !r.blocking;
+    return { r, step: 'review', label: same ? '**ĐÃ KHÓA** (trước khi có vòng)' : 'đã đổi sau lần review cũ' };
   }
-  console.log('\nChỉ theo dõi sự kiện và nguồn diễn biến; sửa riêng hồ sơ nhân vật, tông môn không làm mở khóa.');
-  console.log(`Làm tiếp: ${next ?? 'không còn giai đoạn nào'}`);
-  process.exit(0);
+  const q = openFor(s), wait = q.length ? ` · hàng đợi ${q.map((x) => x.id).join(', ')}` : '';
+  if (!r || r.round !== run.round) return { step: 'review', r: null, label: `chưa review${wait}` };
+  const relock = old?.round === run.round, own = relock ? diff(old.own, ownOf(s)) : [], up = relock && old.handover !== handover(s);
+  const base = { r, old, relock, own, up }, delta = [own.length && `đổi ${own.length} mục`, up && 'sổ bàn giao giai đoạn trước đã đổi'].filter(Boolean).join(' · ');
+  const at_ = (step, label) => ({ ...base, step, label: (delta ? `${delta} · ` : '') + label + wait });
+  const asked = r.findings.filter((f) => f.open && f.waiting), open = r.findings.filter((f) => f.open);
+  if (asked.length) return at_('ask', `**CHỜ NGƯỜI DÙNG** ${asked.map((f) => f.id).join(', ')}`);
+  if (!Number.isInteger(r.blocking)) return at_('report', 'báo cáo thiếu "blocking: <số>"');
+  if (open.length) return at_('fix', `chờ sửa ${open.map((f) => f.id).join(', ')}`);
+  if (q.length) return at_('queue', 'còn việc');
+  const last = passesOf(s).filter((p) => p.kept !== undefined).at(-1);
+  // Lượt vừa rồi còn lỗi mà story/ chưa đổi gì: các lỗi đó chưa được sửa, có thể chưa vào báo cáo.
+  if (last && !last.clean && last.tree === treeHash()) return { ...at_('fix', `lượt kiểm lại ${last.n} còn ${last.kept} lỗi chưa sửa`), found: last.found };
+  const errs = audit(s, r, old);
+  if (errs.length) return { ...at_(delta ? 'delta' : 'report', `báo cáo còn ${errs.length} chỗ phải sửa`), errs };
+  if (!last?.clean || last.fp !== fingerprint(s)) return at_('verify', `chờ kiểm lại lượt ${(last?.n ?? 0) + 1}`);
+  if (!relock || delta || old.report !== hash(r.text)) return at_('save', 'kiểm lại đã sạch, chờ khóa');
+  const mine = (ch ?? changes()).filter((x) => run.files[x.file] === s.id || new RegExp(`^story/reviews/stages/${s.id}\\.`).test(x.file));
+  return mine.length ? { ...at_('commit', '**ĐÃ KHÓA**, chưa commit'), locked: true } : { ...at_('done', '**ĐÃ KHÓA**'), locked: true };
 }
-if (arg === '--save' || arg === '--changed') {
-  const s = stages.find((x) => x.id === (process.argv[3] || '').toUpperCase()) ?? die(`Dùng: ${arg} P1…P7`);
-  if (arg === '--changed') {
-    // Dùng được cả khi báo cáo đang sửa dở, vì so với lần --save gần nhất.
-    const r = report(s) ?? die(`Chưa có báo cáo ${s.id}.md`), old = loadSnap(s) ?? die(`${s.id}: báo cáo chưa --save lần nào`);
-    const own = diff(old.own, snapshot(s, { ...r, text: '' }).own);
+
+// ---------- độ phủ: mọi file .md phải thuộc ít nhất một giai đoạn; file chỉ được đọc một phần thì nêu phần còn sót
+function uncovered() {
+  const whole = new Set(), partial = {};
+  for (const s of ALL) for (const x of sources(s)) {
+    const m = x.ref.match(/^(.*\.md):(\d+)-(\d+)$/);
+    if (m) (partial[m[1]] ||= []).push([+m[2], +m[3]]); else whole.add(x.ref);
+  }
+  const skip = (f) => f === 'CHANGELOG.md' || f.startsWith('reviews/') || GENERATED.includes(`story/${f}`);
+  return walk('.').map((f) => f.replace(/^\.\//, '')).filter((f) => !skip(f) && !whole.has(f)).flatMap((f) => {
+    if (!partial[f]) return [f];
+    return read(f).split('\n').flatMap((l, i) => (/^## /.test(l) && !partial[f].some(([a, b]) => i + 1 >= a && i + 1 <= b) ? [`${f}:${i + 1} ${l}`] : []));
+  });
+}
+
+// ---------- lời giao cho người kiểm lại: không chứa gì về các lỗi đã tìm thấy
+const neutral = (x) => x.replace(/\((?:chờ|đã sửa|sửa theo)[^)]*\)/gi, '').replace(/\b(?:P\d·)?(?:F\d+|SX-\d+|Q\d+)\b/g, '').replace(/ĐÃ (SỬA|CHẤP NHẬN)( [\d-]+)?/g, '').trim();
+const settled = () => ALL.flatMap((s) => { const r = report(s); return r ? decision(r, 'Đã chấp nhận').split('\n').map((l) => l.replace(/^[\s–*-]+/, '').trim()).filter((l) => l && !/^chưa có/i.test(l)).map((l) => `- ${neutral(l)}`) : []; });
+function brief(s, p) {
+  const prev = prevOf(s), pr = prev && report(prev), doc = s.kind === 'doc', set = doc ? 'D' : 'C', chosen = settled();
+  return `Bạn là người review độc lập bộ tài liệu thiết kế game ở story/. CHỈ ĐỌC: không tạo, sửa, xóa file nào, không chạy lệnh nào ghi ra đĩa.
+Thư mục gốc: ${process.cwd()}
+
+Tự đọc và tự kết luận. KHÔNG mở story/reviews/, story/CHANGELOG.md, story/visualization/, và không xem lịch sử git (log, diff, show, blame, status):
+những chỗ đó chứa nhận xét của người khác.
+
+1. Đọc ${RULE_FILE}: bộ quy tắc ${set}, "Cái gì là phát hiện", "Mức độ".
+2. Đọc luật để đối chiếu: story/world/world-rules.md${doc ? ', story/README.md §1–§4 và §7, van-hon-van-dao-worldbuilder.md §12, cùng file systems/ liên quan' : ', story/systems/divine-weapons.md §1, story/systems/cultivation-realms.md'}.
+3. ${p.scope === 'delta' ? `Giai đoạn ${s.id} (${s.name}) đã được kiểm trọn trước đây; nay chỉ kiểm PHẦN ĐỔI dưới đây. Đọc trọn từng mục, mục liền trước và liền sau, và những nơi khác trong story/ dùng cùng dữ kiện. Chỉ nêu lỗi nằm ở các mục này hoặc do chúng gây ra:
+${p.changed.map((x) => `   - ${x}`).join('\n')}` : `Chạy \`node .claude/skills/story-stage-review/scripts/stage.mjs ${s.id} --blind\` để lấy bối cảnh giai đoạn ${s.id} (${s.name}), rồi đọc TRỌN từng nguồn, từ dòng đầu tới dòng cuối; file dài thì đọc nhiều lần:`}
+${p.sources.map((x) => `   - ${x}`).join('\n')}
+4. ${doc ? `Đi từng mục, từng thực thể ${p.scope === 'delta' ? 'đã đổi' : 'trong danh sách phải kết luận'}. Tính lại số; thử lách từng cơ chế; mỗi con số, năm, tên người giữ thì grep nơi khác trong story/ để đối chiếu.` : `Đi từng sự kiện, từng phân cảnh${p.scope === 'delta' ? ' đã đổi' : ''} theo thứ tự thời gian. Ở mỗi bước hỏi: vì sao lúc này, mỗi người tới từ đâu, ai đáng lẽ phải phản ứng, bước sau có dùng đúng trạng thái không.`} Xét đủ mọi mã quy tắc ${set}.
+5. Trước khi nêu một lỗi, tìm lời giải ở nơi khác trong story/. Không nêu lỗi câu chữ.${p.n >= STRICT ? ' Lần này chỉ nêu lỗi mức NGHIÊM TRỌNG và CAO.' : ''} Không có lỗi là kết quả hợp lệ; đừng nêu cho có.
+${chosen.length ? `\nTác giả đã chốt những điều sau, không nêu lại:\n${chosen.join('\n')}\n` : ''}${pr && part(pr.text, 6).trim() ? `\nTrạng thái cuối giai đoạn trước (${prev.id}), dùng làm trạng thái đầu vào:\n${neutral(part(pr.text, 6))}\n` : ''}
+Trả lời đúng dạng này, không thêm phần nào khác:
+ĐÃ ĐỌC
+- <từng nguồn ở bước 3 đã đọc trọn, mỗi dòng một đường dẫn>
+LỖI
+1. <NGHIÊM TRỌNG|CAO|TRUNG BÌNH> · <mã quy tắc> · <file:dòng> · <vấp ở đâu> · <trái với gì, file:dòng> · <câu trả lời phép thử mức>
+2. …
+Không có lỗi nào thì thay cả phần LỖI bằng một dòng: KHÔNG CÓ LỖI`;
+}
+
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const needRun = () => run ?? die('Chưa có vòng nào: chạy --start trước.');
+const mdFiles = () => walk('.').map((f) => f.replace(/^\.\//, '')).filter((f) => !f.startsWith('reviews/'));
+const forbid = () => {
+  const { bad, warn } = guard(run, parseFrontmatter, mdFiles());
+  if (bad.length) die(`VIỆC CẤM – hoàn lại rồi chọn cách sửa khác; không có cách nào khác thì gắn CHỜ NGƯỜI DÙNG và hỏi:\n${bad.map((x) => '- ' + x).join('\n')}`);
+  if (warn.length) console.log(`Tự xem lại, phải chắc chỉ đổi chi tiết chứ không đổi kết cục hay bỏ cơ chế:\n${warn.map((x) => '- ' + x).join('\n')}\n`);
+};
+const STEP = {
+  review: (s) => `Đọc trọn nguồn, review, ghi story/reviews/stages/${s.id}.md (round: ${run?.round ?? 1}), rồi --check ${s.id}. Bối cảnh: stage.mjs ${s.id}`,
+  report: (s, st) => `Sửa báo cáo theo các chỗ dưới đây (xét lại thật, không điền cho qua):\n${(st.errs ?? []).map((x) => '- ' + x).join('\n')}`,
+  delta: (s, st) => `Chỉ xét phần đổi (--changed ${s.id}) rồi cập nhật báo cáo:\n${(st.errs ?? []).map((x) => '- ' + x).join('\n')}`,
+  fix: (s, st) => `Sửa hết các phát hiện đang mở. Khai file trước khi sửa: --edit ${s.id} <file>…${st.found ? `\nCác lỗi người kiểm lại nêu, phải có ở §3:\n${st.found.map((x) => '- ' + x).join('\n')}` : ''}`,
+  queue: (s) => `Giải quyết hàng đợi: mỗi việc mở một phát hiện ở §3, sửa, rồi ghi "xong" trong queue.md.\n${openFor(s).map((q) => `- ${q.id} · ${q.level} · ${q.text} · ${q.cite} · từ ${q.from}`).join('\n')}`,
+  verify: (s) => `Kiểm lại bằng một subagent mới: --verify ${s.id}`,
+  save: (s) => `Khóa: --save ${s.id}`,
+  commit: (s) => `Commit riêng giai đoạn này: --commit ${s.id}`,
+  ask: () => 'DỪNG: hỏi người dùng về các phát hiện CHỜ NGƯỜI DÙNG, mỗi cái kèm các cách sửa và việc cấm mà từng cách chạm phải.',
+};
+
+const argv = process.argv.slice(2), arg = argv[0];
+const COMMANDS = {
+  '--status'() {
+    const ch = changes(), sts = ALL.map((s) => { try { return state(s, ch); } catch (e) { return { label: `LỖI: ${e.message}` }; } });
+    const n = sts.filter((x) => x.locked).length;
+    console.log(run ? `Vòng ${run.round}, bắt đầu ${run.started}: đã khóa ${n}/${ALL.length} giai đoạn.\n` : 'Chưa có vòng nào. Vòng đầu sẽ mở khóa và review lại tất cả.\n');
+    console.log('| Giai đoạn | Review | Kết luận | Lượt kiểm lại | Trạng thái |\n|---|---|---|---|---|');
+    ALL.forEach((s, i) => console.log(`| ${s.id} ${s.name} | ${sts[i].r?.date ?? '–'} | ${sts[i].r?.verdict ?? '–'} | ${passesOf(s).filter((p) => p.kept !== undefined).length || '–'} | ${sts[i].label} |`));
+    const left = queue.filter((q) => q.open), miss = uncovered(), other = foreign(run, ch);
+    console.log(`\nHàng đợi: ${left.length ? '\n' + left.map((q) => `- ${q.id} cho ${q.to} · ${q.level} · ${q.text}`).join('\n') : 'trống'}`);
+    console.log(`File .md chưa thuộc giai đoạn nào (trừ CHANGELOG.md, reviews/ và file sinh tự động): ${miss.length ? '\n' + miss.map((x) => `- ${x}`).join('\n') : 'không có'}`);
+    console.log(`Thay đổi chưa commit không thuộc vòng này: ${other.length ? '\n' + listFiles(other) : 'không có'}`);
+    const k = sts.findIndex((x) => !x.locked || x.step === 'commit');
+    console.log(`Làm tiếp: ${!run ? '/story-stage-review để bắt đầu vòng 1' : k < 0 ? 'không còn gì, story/ đã qua trọn vòng' : `${ALL[k].id} – ${sts[k].label}`}`);
+  },
+  '--start'() {
+    if (run) die(`Vòng ${run.round} đã có: dùng --next để chạy tiếp, hoặc --restart để làm lại từ đầu.`);
+    open_(1, {});
+  },
+  '--restart'() { open_((run?.round ?? 0) + 1, run?.files ?? {}); },
+  '--next'() {
+    needRun();
+    const only = argv.includes('--review-only'), pick = argv.slice(1).find((x) => !x.startsWith('--')), ch = changes(), other = foreign(run, ch);
+    if (other.length) { console.log(`DỪNG: story/ có thay đổi chưa commit không thuộc vòng này. Của vòng mà quên khai thì --edit … --claim; không phải thì báo người dùng.\n${listFiles(other)}`); process.exit(3); }
+    // Giai đoạn đang sửa dở làm cho xong trước, rồi mới tới giai đoạn sớm nhất còn việc. Giai đoạn tổng kết luôn sau cùng.
+    const busy = ALL.filter((s) => s !== LAST && ch.some((x) => run.files[x.file] === s.id || new RegExp(`^story/reviews/stages/${s.id}\\.`).test(x.file)));
+    for (const s of pick ? [find(pick)] : [...busy, ...ALL.filter((x) => !busy.includes(x))]) {
+      const st = state(s, ch);
+      if (st.step === 'done' || (only && !['review', 'report'].includes(st.step))) continue;
+      if (only && st.step === 'report' && st.relock) continue;
+      console.log(`Vòng ${run.round} · ${s.id} ${s.name}\nBước: ${st.step} – ${st.label}\n${STEP[st.step](s, st)}`);
+      const mine = ch.filter((x) => run.files[x.file] === s.id);
+      if (mine.length) console.log(`Đang sửa dở (xem git diff trước khi làm tiếp):\n${listFiles(mine)}`);
+      return;
+    }
+    console.log(`XONG: ${only ? `${pick ? find(pick).id : 'mọi giai đoạn'} đã có báo cáo của vòng ${run.round}` : pick ? `${find(pick).id} đã khóa và đã commit` : `cả ${ALL.length} giai đoạn đã khóa và đã commit`}.`);
+  },
+  '--check'() {
+    needRun();
+    const s = find(argv[1]), r = report(s) ?? die(`Chưa có báo cáo ${s.id}.md`);
+    if (r.round !== run.round) die(`${s.id}.md phải có "round: ${run.round}" ở frontmatter.`);
+    if (!Number.isInteger(r.blocking)) die('Báo cáo thiếu "blocking: <số>" ở frontmatter.');
+    const errs = audit(s, r, loadSnap(s));
+    if (errs.length) die(`${s.id} – ${errs.length} chỗ phải sửa trong báo cáo:\n${errs.map((x) => '- ' + x).join('\n')}`);
+    console.log(`Báo cáo ${s.id} đúng dạng. Đang mở: ${r.findings.filter((f) => f.open).map((f) => f.id).join(', ') || 'không có'}.`);
+  },
+  '--edit'() {
+    needRun();
+    const s = find(argv[1]), files = argv.slice(2).filter((x) => x !== '--claim');
+    if (!files.length) die('Thiếu tên file.');
+    const done = declare(run, s.id, files, argv.includes('--claim'));
+    saveRun(run);
+    console.log(`Đã khai cho ${s.id}: ${done.join(', ')} (kèm CHANGELOG.md)`);
+    const reopen = ALL.filter((x) => x !== s && state(x, []).locked && sources(x).some((y) => done.includes(`story/${y.ref.replace(/:\d+-\d+$/, '')}`)));
+    if (reopen.length) console.log(`Sẽ mở lại phần đổi của giai đoạn đã khóa: ${reopen.map((x) => x.id).join(', ')}`);
+  },
+  '--queue'() {
+    needRun();
+    const [, to, level, text, cite, from] = argv;
+    if (argv.length !== 6) die('Dùng: --queue <GĐ> <mức> "<việc>" "<file:dòng>" <từ GĐ>');
+    console.log(`Đã ghi ${addQueue(IDS, find(to).id, level, text, cite, find(from).id)} cho ${find(to).id}.`);
+  },
+  '--verify'() {
+    needRun();
+    const s = find(argv[1]), st = state(s);
+    if (st.step !== 'verify') die(`${s.id} chưa tới bước kiểm lại. Đang ở bước ${st.step}: ${st.label}`);
+    forbid();
+    const list = run.passes[s.id] ||= [], changed = st.relock ? [...st.own, ...(st.up ? [`trạng thái đầu vào (cuối ${prevOf(s).id}) đã đổi: soi các mã C2`] : [])] : [];
+    if (list.at(-1) && list.at(-1).kept === undefined) list.pop(); // lượt mở dở, chưa có kết quả
+    const scope = changed.length ? 'delta' : 'full', touched = new Set(st.own.map((x) => x.replace(/^\S+ /, '').split(' § ')[0]).map((x) => (byId[x] ? 'world/timeline.md' : x)));
+    const src = scope === 'full' ? sources(s).map((x) => `story/${x.ref}`) : [...touched].filter((f) => fs.existsSync(path.join(STORY, f))).map((f) => `story/${f}`);
+    if (!src.length) src.push(`story/${sources(s)[0].ref}`); // chỉ trạng thái đầu vào đổi: soi chỗ mở đầu giai đoạn
+    const p = { n: (list.at(-1)?.n ?? 0) + 1, date: today(), scope, fp: fingerprint(s), tree: treeHash(), sources: src, changed };
+    list.push(p); saveRun(run);
+    console.log(`Lượt ${p.n} của ${s.id} (${scope === 'full' ? 'đọc trọn' : 'chỉ phần đổi'}). Giao NGUYÊN VĂN phần dưới vạch cho một subagent MỚI, chỉ đọc; không thêm gì.\nKhông sửa story/ tới khi nộp kết quả bằng --verdict ${s.id} <file|->.\n${'-'.repeat(20)}\n${brief(s, p)}`);
+  },
+  '--verdict'() {
+    needRun();
+    const s = find(argv[1]), list = passesOf(s), p = list.at(-1);
+    if (!p || p.kept !== undefined) die(`${s.id}: không có lượt kiểm lại nào đang mở. Chạy --verify ${s.id} trước.`);
+    if (p.tree !== treeHash() || p.fp !== fingerprint(s)) { list.pop(); saveRun(run); die(`Lượt ${p.n} bỏ: story/ đã đổi trong lúc kiểm. Xem git diff, rồi --verify ${s.id} lại.`); }
+    const text = fs.readFileSync(argv[2] === '-' || !argv[2] ? 0 : argv[2], 'utf8'), none = /^\W*KHÔNG CÓ LỖI/m.test(text);
+    const miss = p.sources.filter((x) => !text.includes(x.replace(/^story\/|:\d+-\d+$/g, '')));
+    if (!/ĐÃ ĐỌC/.test(text) || miss.length) die(`Kết quả chưa dùng được: subagent chưa xác nhận đã đọc ${miss.join(', ') || 'nguồn nào'}. Giao lại lượt này cho một subagent mới.`);
+    const raw = [...text.matchAll(/^\W*(\d+)\.\s*\W*(NGHIÊM TRỌNG|CAO|TRUNG BÌNH)\W.*$/gm)].map((m) => ({ no: +m[1], level: m[2], line: m[0].replace(/^\W*\d+\.\s*/, '').replace(/\*\*/g, '').trim() }));
+    if (none === raw.length > 0) die('Kết quả không đọc được: phải có danh sách lỗi đánh số "1. CAO · …", hoặc đúng một dòng KHÔNG CÓ LỖI.');
+    if (new Set(raw.map((x) => x.no)).size !== raw.length) die('Kết quả có hai lỗi trùng số thứ tự.');
+    const opt = (k) => (argv.includes(k) ? (argv[argv.indexOf(k) + 1] ?? '').split(',').filter(Boolean) : []), known = (n) => raw.find((x) => x.no === +n) ?? die(`Không có lỗi số ${n}`);
+    const drop = opt('--bo').map((n) => known(n).no), move = opt('--chuyen').map((x) => { const [n, to] = x.split(':'); return { ...known(n), to: find(to) }; });
+    if (move.some((x) => x.to === s || drop.includes(x.no))) die('--chuyen: phải sang giai đoạn khác, và không trùng với --bo');
+    const out_ = new Set([...drop, ...move.map((x) => x.no)]), low = p.n >= STRICT ? raw.filter((x) => x.level === 'TRUNG BÌNH' && !out_.has(x.no)) : [];
+    const kept = raw.filter((x) => !out_.has(x.no) && !low.includes(x));
+    for (const x of move) {
+      const cell = x.line.split(' · ');
+      console.log(`Lỗi số ${x.no} → ${addQueue(IDS, x.to.id, x.level, cell.filter((_, i) => i && i !== 2).join(' · ') || x.line, cell[2] || 'xem Việc', s.id)} cho ${x.to.id}`);
+    }
+    Object.assign(p, { raw: raw.length, kept: kept.length, clean: !kept.length, found: kept.map((x) => x.line.slice(0, 700)) });
+    for (const k of ['sources', 'changed', ...(p.clean ? ['tree', 'found'] : [])]) delete p[k];
+    for (const x of list.slice(0, -1)) { delete x.found; delete x.tree; }
+    saveRun(run);
+    console.log(`Lượt ${p.n}: nêu ${raw.length}, nhận ${kept.length}, bỏ ${drop.length}, chuyển ${move.length}${low.length ? `, ${low.length} lỗi TRUNG BÌNH không nhận vì đã từ lượt ${STRICT} (ghi vào "Ghi nhận thêm")` : ''}.\nThêm vào §11: | ${p.n} | ${p.date} | ${raw.length} | ${kept.length} | <từng số bị bỏ hay chuyển và vì sao, kèm chỗ dẫn; không có thì –> |`);
+    console.log(p.clean ? `SẠCH. Cập nhật báo cáo rồi --save ${s.id}.` : `Đưa các lỗi số ${kept.map((x) => x.no).join(', ')} vào §3, sửa hết, rồi --verify ${s.id} lại bằng subagent mới.`);
+  },
+  '--save'() {
+    needRun();
+    const s = find(argv[1]), r = report(s) ?? die(`Chưa có báo cáo ${s.id}.md`), errs = [];
+    if (r.round !== run.round) errs.push(`báo cáo không phải của vòng này: cần "round: ${run.round}"`);
+    if (!Number.isInteger(r.blocking)) errs.push('thiếu "blocking: <số>" ở frontmatter');
+    const old = loadSnap(s), open = r.findings.filter((f) => f.open);
+    errs.push(...audit(s, r, old));
+    if (open.length) errs.push(`còn phát hiện chưa đóng: ${open.map((f) => f.id).join(', ')}`);
+    for (const q of openFor(s)) errs.push(`hàng đợi còn ${q.id}: ${q.text}`);
+    const last = passesOf(s).at(-1);
+    if (last?.clean !== true) errs.push(last ? `lượt kiểm lại ${last.n} ${last.kept === undefined ? 'chưa có kết quả' : `còn ${last.kept} lỗi`}: phải có lượt sạch sau lần sửa cuối` : 'chưa kiểm lại bằng subagent lần nào');
+    else if (last.fp !== fingerprint(s)) errs.push(`nội dung đã đổi sau lượt kiểm lại ${last.n}: phải --verify lại`);
+    if (s === LAST) {
+      const ch = changes(), wait = ALL.filter((x) => x !== s && state(x, ch).step !== 'done');
+      if (wait.length) errs.push(`giai đoạn tổng kết chỉ khóa sau cùng; còn ${wait.map((x) => x.id).join(', ')} chưa khóa hoặc chưa commit`);
+      for (const x of uncovered()) errs.push(`chưa thuộc giai đoạn nào: ${x}`);
+    }
+    if (!errs.length) errs.push(...runTools()); // công cụ chỉ chạy khi báo cáo đã đủ
+    if (errs.length) die(`CHƯA KHÓA ${s.id} – ${errs.length} chỗ phải sửa:\n${errs.map((x) => '- ' + x).join('\n')}`);
+    forbid();
+    const snap = snapshot(s, r);
+    for (const [ref, h0] of Object.entries(old?.cites ?? {})) if (snap.cites[ref] && snap.cites[ref] !== h0) {
+      const at_ = linesOf(resolveFile(ref.split(':')[0])).findIndex((l) => hash(l) === h0) + 1;
+      console.log(`Xem lại chỗ dẫn ${ref}: ${at_ ? `dòng cũ nay ở ${at_}` : 'dòng này đã được viết lại'}`);
+    }
+    fs.writeFileSync(snapFile(s), JSON.stringify(snap, null, 1) + '\n');
+    console.log(`Đã khóa ${s.id}. Tiếp theo: --commit ${s.id}`);
+  },
+  '--commit'() {
+    needRun();
+    const s = find(argv[1]), ch = changes(), st = state(s, ch);
+    if (st.step !== 'commit') die(st.step === 'done' ? `${s.id} không có gì để commit.` : `${s.id} chưa khóa (bước ${st.step}: ${st.label}), không commit.`);
+    const other = foreign(run, ch);
+    if (other.length) die(`Có thay đổi trong story/ không thuộc vòng này. Của vòng mà quên khai thì --edit ${s.id} <file> --claim; không phải thì dừng và báo người dùng:\n${listFiles(other)}`);
+    const content = ch.filter((x) => run.files[x.file] === s.id && x.file !== 'story/CHANGELOG.md');
+    if (content.length && !ch.some((x) => x.file === 'story/CHANGELOG.md')) die('Đã sửa nội dung mà story/CHANGELOG.md chưa có dòng mới.');
+    forbid();
+    const errs = runTools();
+    if (errs.length) die(`Công cụ báo lỗi, không commit:\n${errs.map((x) => '- ' + x).join('\n')}`);
+    const again = passesOf(s).filter((p) => p.clean).length > 1, { files, id } = commit(run, s.id, `docs(story): ${again ? 'kiểm phần đổi' : 'review'} ${s.commit}${run.round > 1 ? ` (vòng ${run.round})` : ''}`);
+    console.log(`Đã commit ${id} cho ${s.id}: ${files.length} file, đều trong story/. Chưa push.`);
+  },
+  '--changed'() {
+    // Dùng được cả khi báo cáo đang sửa dở, vì so với lần khóa gần nhất.
+    const s = find(argv[1]), old = loadSnap(s) ?? die(`${s.id}: chưa khóa lần nào`), own = diff(old.own, ownOf(s));
     console.log(own.length ? own.map((x) => `- ${x}`).join('\n') : 'Nội dung giai đoạn không đổi.');
-    if (old.handover !== handover(s)) console.log(`- sổ bàn giao của ${stages[s.i - 1].id} ${old.handover ? 'đã đổi' : 'nay đã có (lần trước tự dựng)'}`);
-    process.exit(0);
-  }
-  const r = report(s) ?? die(`Chưa có báo cáo ${s.id}.md`);
-  if (!Number.isInteger(r.blocking)) die('Báo cáo thiếu "blocking: <số>" ở frontmatter.');
-  const old = loadSnap(s), errs = audit(s, r, old);
-  if (errs.length) die(`CHƯA LƯU ${s.id} – ${errs.length} chỗ phải sửa trong báo cáo:\n${errs.map((x) => '- ' + x).join('\n')}`);
-  const snap = snapshot(s, r);
-  for (const [ref, h0] of Object.entries(old?.cites ?? {})) if (snap.cites[ref] && snap.cites[ref] !== h0) {
-    const at_ = linesOf(resolveFile(ref.split(':')[0])).findIndex((l) => hash(l) === h0) + 1;
-    console.log(`Xem lại chỗ dẫn ${ref}: ${at_ ? `dòng cũ nay ở ${at_}` : 'dòng này đã được viết lại'}`);
-  }
-  fs.writeFileSync(snapFile(s), JSON.stringify(snap, null, 1) + '\n');
-  console.log(`Đã lưu ${s.id}: ${state(s).label}`);
+    if (old.handover !== handover(s)) console.log(`- sổ bàn giao của ${prevOf(s).id} ${old.handover ? 'đã đổi' : 'nay đã có'}`);
+  },
+  '--allow'() {
+    needRun();
+    if (argv.length !== 3 || argv[2].length < 10) die('Dùng: --allow <mục trong ngoặc vuông của thông báo VIỆC CẤM> "<nguyên lời người dùng cho phép>"');
+    (run.allowed ||= {})[argv[1]] = `${today()}: ${argv[2]}`; saveRun(run);
+    console.log(`Đã ghi: người dùng cho phép ${argv[1]}.`);
+  },
+};
+function open_(round, files) {
+  const keep = { round, files }, other = foreign(round > 1 || run ? { files } : null);
+  if (other.length) { console.log(`CHƯA BẮT ĐẦU: story/ có thay đổi chưa commit không thuộc vòng này. Báo người dùng, không tự commit hay hoàn lại.\n${listFiles(other)}`); process.exit(3); }
+  const miss = uncovered();
+  if (miss.length) die(`Chưa thuộc giai đoạn nào, thêm vào read trong stages.json trước:\n${miss.map((x) => '- ' + x).join('\n')}`);
+  const errs = runTools();
+  if (errs.length) console.log(`Công cụ đang báo lỗi, phải sửa trong vòng này:\n${errs.map((x) => '- ' + x).join('\n')}\n`);
+  ensureQueue();
+  saveRun({ ...keep, started: today(), passes: {}, allowed: {} });
+  console.log(`Đã mở vòng ${round}: ${ALL.length} giai đoạn đều chưa review. Tiếp theo: --next`);
+}
+if (arg?.startsWith('--')) {
+  (COMMANDS[arg] ?? die(`Không hiểu ${arg}. Dùng ${Object.keys(COMMANDS).join(', ')}.`))();
   process.exit(0);
 }
 
 // ---------- chọn giai đoạn
 const key = (arg || '').toUpperCase().replace(/^CH-?0*(\d+)$/, (_, n) => `CH-${n.padStart(2, '0')}`);
+const blind = argv.includes('--blind');
+// ---------- bối cảnh giai đoạn tài liệu
+if (IDS.includes(key) && find(key).kind === 'doc') { console.log(docContext(find(key))); process.exit(0); }
+function docContext(s) {
+  const out = [`# ${s.id} · ${s.name}`, '', `Vai trò: ${s.role}`], files = docFiles(s), items = checklist(s);
+  if (!blind) out.push(`Trạng thái: ${state(s).label}`);
+  out.push('', '## 1. Nguồn – đọc trọn, theo thứ tự này', '', ...files.map((f) => `- story/${f} (${read(f).split('\n').length} dòng)`));
+  out.push('', '## 2. Đối chiếu với', '', '- story/world/world-rules.md; bảng nguồn gốc dữ liệu ở story/README.md §1; mẫu nội dung ở story/README.md §4',
+    '- van-hon-van-dao-worldbuilder.md: phần đặc tả cùng chủ đề, và §12', '- story/world/timeline.md và cốt truyện P1–P7 cho mọi năm, chức vụ, người giữ thần binh',
+    '- `node story/tools/balance-sim.mjs` (thêm `--tier linh|bao|thanh`) cho số liệu binh khí; `node story/tools/build-map.mjs --check --all`');
+  const flag = [], bodies = {};
+  for (const f of files) {
+    const d = parseFrontmatter(read(f))?.data, secs = docSections(f), heads = secs.map((x) => x.head);
+    read(f).split('\n').forEach((l, i) => {
+      if (/TODO|cần (được )?(cân chỉnh|kiểm thử|kiểm bằng|kiểm tra mô phỏng)|sẽ cân|là đề xuất|chưa (chốt|quyết định)|^#+ .*Vấn đề mở/i.test(l)) flag.push(`CHƯA CHỐT · ${f}:${i + 1} · ${l.trim().slice(0, 110)}`);
+    });
+    if (!ENTITY.has(d?.type)) continue;
+    const need = { character: [20, /^Tuyến truyện riêng/, /^Theo dõi theo chương/], sect: [18, /^Tuyến truyện/, /^Dữ liệu gameplay/], faction: [18, /^Tuyến truyện/, /^Dữ liệu gameplay/], weapon: [11], 'world-event': [6] }[d.type];
+    const nums = new Set(heads.map((x) => +x.match(/^(\d+)\./)?.[1]).filter(Boolean)), lost = Array.from({ length: need[0] }, (_, i) => i + 1).filter((n) => !nums.has(n));
+    if (lost.length) flag.push(`THIẾU MỤC · ${d.id}: ${lost.join(', ')}`);
+    for (const re of need.slice(1)) if (!heads.some((x) => re.test(x))) flag.push(`THIẾU MỤC · ${d.id}: ${re.source.slice(1)}`);
+    for (const l of new Set(read(f).split('\n').map((x) => x.trim()).filter((x) => x.length > 90 && !/^[|>]/.test(x)))) (bodies[l] ||= []).push(d.id);
+  }
+  for (const [l, ids] of Object.entries(bodies)) if (ids.length > 1) flag.push(`TRÙNG ĐOẠN · ${ids.join(', ')}: "${l.slice(0, 80)}…"`);
+  const size = (f) => read(f).length;
+  for (const type of ENTITY) {
+    const xs = files.filter((f) => parseFrontmatter(read(f))?.data?.type === type).sort((a, b) => size(a) - size(b)), mid = xs.length > 2 && size(xs[xs.length >> 1]);
+    for (const f of xs) if (mid && size(f) < mid * 0.6) flag.push(`MỎNG · ${f}: ${size(f)} ký tự, trung vị của nhóm là ${mid}`);
+  }
+  out.push('', '## 3. Dấu hiệu cần soi (chưa phải lỗi)', '', ...(flag.length ? flag.map((x) => `- ${x}`) : ['(không có)']));
+  if (!blind) out.push('', '## 4. Hàng đợi cho giai đoạn này', '', ...(openFor(s).length ? openFor(s).map((q) => `- ${q.id} · ${q.level} · ${q.text} · ${q.cite} · từ ${q.from}`) : ['(trống)']));
+  out.push('', `## 5. Danh sách phải kết luận (bảng §5 của báo cáo, ${items.length} mục, mỗi mã một dòng)`, '', ...items.map((x) => `- ${x.id} · ${x.name}`));
+  return out.join('\n');
+}
 const S = stages.find((s) => s.id === key)
   || (ent[key]?.type === 'chapter' && stageOf(ent[key].t))
   || (byId[key] && stageOf(byId[key].t));
-if (!S) die(`Không hiểu "${arg ?? ''}". Dùng ${stages.map((s) => s.id).join(', ')}, CH-xx, EVT-xxx hoặc --status.`);
+if (!S) die(`Không hiểu "${arg ?? ''}". Dùng ${IDS.join(', ')}, CH-xx, EVT-xxx hoặc --status.`);
 
 const evs = events.filter((e) => stageOf(e.t) === S);
 const chs = chapters.filter((c) => c.t <= S.hi && c.tEnd >= S.lo);
@@ -320,7 +641,7 @@ const table = (head, rows) => rows.length
   ? out.push(`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map((r) => `| ${r.map((c) => String(c ?? '–').replace(/\|/g, '/')).join(' | ')} |`))
   : out.push('(không có)');
 
-out.push(`# ${S.id} · ${S.name}`, '', `Vai trò trong toàn truyện: ${S.role}`, `Trạng thái: ${state(S).label}`,
+out.push(`# ${S.id} · ${S.name}`, '', `Vai trò trong toàn truyện: ${S.role}`, ...(blind ? [] : [`Trạng thái: ${state(S).label}`]),
   `Giai đoạn trước: ${stages[S.i - 1]?.id ?? 'không có'} · Giai đoạn sau: ${stages[S.i + 1]?.id ?? 'không có'}`);
 
 h('1. Nguồn diễn biến – đọc trọn, theo thứ tự này');
@@ -345,7 +666,7 @@ table(['Sự kiện', 'Hứa dẫn tới'], evs.map((e) => [`${when(e)} ${name(e
   .filter(([, x]) => x.length).map(([a, x]) => [a, x.join('; ')]));
 
 const activeAt = (list) => (list || []).filter((o) => (o.from ?? -Infinity) < S.y0 && (o.to == null || o.to >= S.y0));
-const changes = (list) => (list || []).filter((o) => (o.from >= S.y0 && o.from <= S.y1) || (o.to != null && o.to >= S.y0 && o.to <= S.y1 && o.from < S.y0));
+const handoffs = (list) => (list || []).filter((o) => (o.from >= S.y0 && o.from <= S.y1) || (o.to != null && o.to >= S.y0 && o.to <= S.y1 && o.from < S.y0));
 const life = (o) => `${o.from ?? '?'}→${o.to ?? 'nay'}`;
 
 const cast = (test) => Object.keys(seen).filter((id) => ent[id] && test(ent[id]) && inStage(id).length)
@@ -361,7 +682,7 @@ table(['Nhân vật', 'Tuổi đầu GĐ', 'Tông đầu GĐ → đổi trong G�
   cast((e) => e.type === 'character').map((id) => {
     const c = ent[id], age = typeof c.born === 'number' ? S.y0 - c.born : null;
     const sect = activeAt(c.sect_history).map((o) => o.sect).join('+') || '–';
-    const moved = changes(c.sect_history).filter((o) => o.from >= S.y0).map((o) => `${o.sect} ${o.from}`).join(', ');
+    const moved = handoffs(c.sect_history).filter((o) => o.from >= S.y0).map((o) => `${o.sect} ${o.from}`).join(', ');
     return [name(id), S.i < 2 || age === null ? '–' : age < 0 ? `sinh ${c.born}` : age, sect + (moved ? ` → ${moved}` : ''),
       refs(inStage(id)), isNew(id), refs(after(id).slice(0, 1)) + (typeof c.died === 'number' ? ` · mất ${c.died}` : '')];
   }));
@@ -375,7 +696,7 @@ table(['Thần khí', 'Đầu giai đoạn', 'Đổi trong giai đoạn', 'Sự 
   Object.values(ent).filter((e) => e.type === 'weapon' && e.forged <= S.y1).sort((a, b) => a.id.localeCompare(b.id)).map((w) => {
     const label = (o) => `${ent[o.owner]?.name ?? o.owner} ${life(o)}${o.custody || o.anomaly ? ' (chiếm/giữ hộ)' : ''}`;
     return [name(w.id), activeAt(w.owners).map(label).join('; ') || (w.forged >= S.y0 ? 'chưa rèn' : 'KHÔNG GHI AI GIỮ'),
-      changes(w.owners).filter((o) => o.from >= S.y0).map(label).join('; ') || 'không', refs(inStage(w.id))];
+      handoffs(w.owners).filter((o) => o.from >= S.y0).map(label).join('; ') || 'không', refs(inStage(w.id))];
   }));
 
 h('7. Địa điểm và bí cảnh');
@@ -433,4 +754,5 @@ flag.sort((a, b) => rank(a) - rank(b));
 out.push(...(flag.length ? flag.map((f) => `- ${f}`) : ['(không có)']));
 h('10. Danh sách phải kết luận (bảng §5 của báo cáo, mỗi mã một dòng)');
 out.push(...checklist(S).map((x) => `- ${x.id} ${x.name}`));
+if (!blind) { h('11. Hàng đợi cho giai đoạn này'); out.push(...(openFor(S).length ? openFor(S).map((q) => `- ${q.id} · ${q.level} · ${q.text} · ${q.cite} · từ ${q.from}`) : ['(trống)'])); }
 console.log(out.join('\n'));
